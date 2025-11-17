@@ -1,0 +1,316 @@
+﻿11/15/2025 11:37:50 Central European Standard Time : Information : Local timezone is (UTC+01:00) Central European Time (Copenhagen)
+11/15/2025 11:37:50 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 109
+
+{"jsonrpc":"2.0","id":2,"method":"UpdateClientInfoAsync","params":[{"clientName":"VsHubClient","pid":11161}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 505
+
+{"jsonrpc":"2.0","id":2,"result":{"ClientWatchServerName":"net.pipe://111984FE96","ControllerConfig":{"Executable":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-controller.linux-x64/Microsoft.VisualStudio.Code.ServiceController","Args":["5bccc34cca"],"PipeName":"5bccc34cca"},"HostsConfig":{"AggressiveProcessConsolidation":false,"ServiceHostRedirects":{},"RootDir":".","AppConfigFallback":""}}}
+11/15/2025 11:37:51 Central European Standard Time : Information : Connected to Hub Controller's client watch 'net.pipe://111984FE96
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 109
+
+{"jsonrpc":"2.0","id":2,"method":"UpdateClientInfoAsync","params":[{"clientName":"VsHubClient","pid":11161}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 505
+
+{"jsonrpc":"2.0","id":2,"result":{"ClientWatchServerName":"net.pipe://111984FE96","ControllerConfig":{"Executable":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-controller.linux-x64/Microsoft.VisualStudio.Code.ServiceController","Args":["5bccc34cca"],"PipeName":"5bccc34cca"},"HostsConfig":{"AggressiveProcessConsolidation":false,"ServiceHostRedirects":{},"RootDir":".","AppConfigFallback":""}}}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 11126
+
+
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: {"jsonrpc":"2.0","id":3,"method":"RegisterServicesAsync","params":[{"Microsoft.VisualStudio.CpsProjectIconSourceService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectIconSourceServiceFactory"}},"Microsoft.VisualStudio.LaunchConfigurationService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.LaunchConfigurationServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.CompositionService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.CompositionServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectInitializationStatusServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectTreeProviderFactory"}},"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/CPS/platforms/linux-x64/node_modules/@microsoft/visualstudio-projectsystem-server.linux-x64/Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.QueryExecutionServiceFactory"}},"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/VSUnitTesting/platforms/linux-x64/node_modules/@microsoft/visualstudio-testwindow-vscode-service.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/VSUnitTesting/platforms/linux-x64/node_modules/@microsoft/visualstudio-testwindow-vscode-service.linux-x64/Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory"}},"Microsoft.VisualStudio.TestWindow.VSCode.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/VSUnitTesting/platforms/linux-x64/node_modules/@microsoft/visualstudio-testwindow-vscode-service.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/VSUnitTesting/platforms/linux-x64/node_modules/@microsoft/visualstudio-testwindow-vscode-service.linux-x64/Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.Service.TestWindowVSCodeServiceFactory"}},"Microsoft.VisualStudio.AspireRunSettingService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services/Microsoft.WebTools.Aspire.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireRunSettingServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.AspireServer":{"host":"dotnet.aspireServer","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services/Microsoft.WebTools.AspireServer.dll","fullClassName":"Microsoft.WebTools.AspireServer.ServiceFactory"}},"Microsoft.VisualStudio.AspireService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services/Microsoft.WebTools.Aspire.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.AspireService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Services/Microsoft.WebTools.Aspire.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireDebugServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.WebTools.CssVisualDiagnosticsService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/WebTools/node_modules/@microsoft/vscode.webtools/Microsoft.WebTools.ProjectSystem.VSCode.dll","fullClassName":"Microsoft.WebTools.ProjectSystem.VSCode.VisualDiagnostics.CssVisualDiagnosticsFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/dnpsv/platforms/linux-x64/node_modules/@microsoft/vscode.projectsystem.managed.linux-x64/Services","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/dnpsv/platforms/linux-x64/node_modules/@microsoft/vscode.projectsystem.managed.linux-x64/Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Services.DebugTargetFrameworkServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.ProjectQueryTestService":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-server-samples-sayhello.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-server-samples-sayhello.linux-x64/Microsoft.VisualStudio.Samples.SayHello.dll","fullClassName":"Microsoft.VisualStudio.Samples.SayHello.ProjectQueryTestServiceFactory"}},"helloServiceHubDotNetHost":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-server-samples-sayhello.linux-x64","entryPoint":{"assemblyPath":"/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-server-samples-sayhello.linux-x64/Microsoft.VisualStudio.Samples.SayHello.dll","fullClassName":"Microsoft.VisualStudio.Samples.SayHello.HelloWorldFactory"}}}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 38
+
+{"jsonrpc":"2.0","id":3,"result":null}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 329
+
+{"jsonrpc":"2.0","id":6,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.LaunchConfigurationService"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/f6329e9ac6"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 367
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/cd3efa964a"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 352
+
+{"jsonrpc":"2.0","id":5,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/42175fdcb1"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 344
+
+{"jsonrpc":"2.0","id":4,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.TestWindow.VSCode.Service","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/cbd153cb05"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:51 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 367
+
+{"jsonrpc":"2.0","id":7,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/f1f0be74c0"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 160
+
+{"jsonrpc":"2.0","id":6,"result":{"RequestId":"dc1ea300-7179-4f99-9435-a209c355b1d6","PipeName":"/home/velo/.ServiceHub/5bccc34cca/fd48c6a491","IsEmpty":false}}Content-Length: 160
+
+{"jsonrpc":"2.0","id":7,"result":{"RequestId":"65df1ced-628f-42b3-b2af-426f2b25568b","PipeName":"/home/velo/.ServiceHub/5bccc34cca/6a1be7a19d","IsEmpty":false}}Content-Length: 160
+
+{"jsonrpc":"2.0","id":3,"result":{"RequestId":"d7fbdad6-f061-481e-8dd2-3fed0ad86420","PipeName":"/home/velo/.ServiceHub/5bccc34cca/073815e15f","IsEmpty":false}}Content-Length: 160
+
+{"jsonrpc":"2.0","id":5,"result":{"RequestId":"4d288445-8548-49a4-8679-73453b37b0d8","PipeName":"/home/velo/.ServiceHub/5bccc34cca/8bec3168c6","IsEmpty":false}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/f6329e9ac6'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/42175fdcb1'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/cd3efa964a'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/f1f0be74c0'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 160
+
+{"jsonrpc":"2.0","id":4,"result":{"RequestId":"aeddc7ae-fd67-461f-9e82-2597a5b75949","PipeName":"/home/velo/.ServiceHub/5bccc34cca/81d32340bd","IsEmpty":false}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/cbd153cb05'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.Service-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.Service-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 203
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectSystem.CompositionService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 351
+
+{"jsonrpc":"2.0","id":8,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.CompositionService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/37615034c0"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 160
+
+{"jsonrpc":"2.0","id":8,"result":{"RequestId":"0c47f8f7-4e01-40ab-8cdf-234fba10a913","PipeName":"/home/velo/.ServiceHub/5bccc34cca/2737292c42","IsEmpty":false}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 144
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"0c47f8f7-4e01-40ab-8cdf-234fba10a913","pipeName":"/home/velo/.ServiceHub/5bccc34cca/2737292c42"}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/37615034c0'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 197
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":4,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ComponentExportsService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"464d43f2-922c-4dd6-afaf-633801d68bb3","pipeName":"/tmp/19ed34b731fd4c71a3643b56a4a2debe"}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":4,"result":{"requestId":"3cb9c25e-9d1f-4eb4-9950-e078902cfdfb","pipeName":"/tmp/8cc9b1ad9ab44db9b949ef5677f09bf1"}}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 366
+
+{"jsonrpc":"2.0","id":9,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/7f22d1c34f"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 160
+
+{"jsonrpc":"2.0","id":9,"result":{"RequestId":"3434f405-467d-408c-9a1d-b9383a8f38ec","PipeName":"/home/velo/.ServiceHub/5bccc34cca/f752d3fc98","IsEmpty":false}}
+11/15/2025 11:37:52 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/7f22d1c34f'.
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:52 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer read: Content-Length: 293
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","version":"0.3"},{"clientCulture":"en-US","clientUICulture":"en-US"}],"traceparent":"00-d9828cfbbefde24088c2e17e131a0d45-7bcf944d8e664347-00"}
+11/15/2025 11:37:53 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 370
+
+{"jsonrpc":"2.0","id":10,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","Version":"0.3"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/237618b972"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:53 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":10,"result":{"RequestId":"44f4eabf-1670-4359-b398-b501a338aa23","PipeName":"/home/velo/.ServiceHub/5bccc34cca/f3a3b39327","IsEmpty":false}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer write: Content-Length: 144
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"44f4eabf-1670-4359-b398-b501a338aa23","pipeName":"/home/velo/.ServiceHub/5bccc34cca/f3a3b39327"}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/237618b972'.
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 242
+
+{"jsonrpc":"2.0","id":5,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NuGetSolutionRestoreService","version":"0.1"},{"activationArguments":{"needEvents":"True"},"clientCulture":"en-US","clientUICulture":"en-US"}]}Content-Length: 204
+
+{"jsonrpc":"2.0","id":6,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ActiveDocumentsInformationService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":5,"result":{"requestId":"25ffc0f0-a041-491b-b348-aeea8bcc7100","pipeName":"/tmp/c596cc4aa7654a16836ce01b3eb259e8"}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":6,"result":{"requestId":"28557615-5635-4fe0-924d-fbd600f96025","pipeName":"/tmp/ed0a84e294354503a1bd1d4060ef14f9"}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 270
+
+{"jsonrpc":"2.0","id":7,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.CpsProjectIconSourceService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}],"traceparent":"00-ac454f7159109646b8516f69348aa89d-ac404ce5015a1342-00"}
+11/15/2025 11:37:53 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 347
+
+{"jsonrpc":"2.0","id":11,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.CpsProjectIconSourceService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/e01e18f478"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:53 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":11,"result":{"RequestId":"85b6aa91-7a95-46bb-b757-6680d1c26cf9","PipeName":"/home/velo/.ServiceHub/5bccc34cca/6f309d7b62","IsEmpty":false}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 144
+
+{"jsonrpc":"2.0","id":7,"result":{"requestId":"85b6aa91-7a95-46bb-b757-6680d1c26cf9","pipeName":"/home/velo/.ServiceHub/5bccc34cca/6f309d7b62"}}
+11/15/2025 11:37:53 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/e01e18f478'.
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.CpsProjectIconSourceService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:53 Central European Standard Time : Information : Microsoft.VisualStudio.CpsProjectIconSourceService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 197
+
+{"jsonrpc":"2.0","id":8,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":8,"result":{"requestId":"91f7498d-db0b-443a-86f0-48d029110104","pipeName":"/tmp/61a1a45078c14a06a549f6f6fc41010b"}}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 202
+
+{"jsonrpc":"2.0","id":9,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.LanguageServices.WorkspaceProjectFactoryService"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:54 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 368
+
+{"jsonrpc":"2.0","id":12,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/9c997a95ff"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 185
+
+{"jsonrpc":"2.0","id":10,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.OptionService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":10,"result":{"requestId":"aaa9a575-5e59-4e86-86ad-91f6028d40c5","pipeName":"/tmp/87d8e3e07d3a4f09943730d69101e391"}}
+11/15/2025 11:37:54 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":12,"result":{"RequestId":"b1f95f69-3d51-48a2-9d88-aca9d57b3d8f","PipeName":"/home/velo/.ServiceHub/5bccc34cca/eca1591595","IsEmpty":false}}
+11/15/2025 11:37:54 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/9c997a95ff'.
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:54 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 137
+
+{"jsonrpc":"2.0","id":9,"result":{"requestId":"0afbb28b-a2c5-4a10-88b9-c10921e3c1a7","pipeName":"/tmp/fac94cf8e19e4c3aa7f5c1effa1ca3ac"}}
+11/15/2025 11:37:56 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 199
+
+{"jsonrpc":"2.0","id":11,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NuGetSolutionRestoreService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:56 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":11,"result":{"requestId":"0104bd1e-dcfe-418c-b626-e319cce1c9d5","pipeName":"/tmp/3b569f5955a443119d8c8d6c2990c4ec"}}
+11/15/2025 11:37:56 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 250
+
+{"jsonrpc":"2.0","id":12,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.LogOutputChannelService","version":"0.1"},{"activationArguments":{"outputChannelName":"Projects"},"clientCulture":"en-US","clientUICulture":"en-US"}]}
+11/15/2025 11:37:56 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":12,"result":{"requestId":"1d21e37a-60f1-4f7a-baa5-5a7bb8ba911b","pipeName":"/tmp/bddb3b0779de43e0908d33e5e7a1412a"}}
+11/15/2025 11:37:57 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 361
+
+{"jsonrpc":"2.0","id":13,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/35a9f7d9f9"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:57 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 370
+
+{"jsonrpc":"2.0","id":14,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","Version":"0.3"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/d3be6a684e"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 11:37:57 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":13,"result":{"RequestId":"62cb0807-d2de-49ac-9081-c3dc74b029bb","PipeName":"/home/velo/.ServiceHub/5bccc34cca/3a5ac7b230","IsEmpty":false}}
+11/15/2025 11:37:57 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":14,"result":{"RequestId":"6273a0c6-9cf4-4dda-a64b-497bdb633828","PipeName":"/home/velo/.ServiceHub/5bccc34cca/dce11f4fc8","IsEmpty":false}}
+11/15/2025 11:37:57 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/35a9f7d9f9'.
+11/15/2025 11:37:57 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/d3be6a684e'.
+11/15/2025 11:37:57 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:57 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 11:37:57 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 11:37:57 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 12:22:42 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 330
+
+{"jsonrpc":"2.0","id":15,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.LaunchConfigurationService"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/4f68ea0823"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 12:22:42 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":15,"result":{"RequestId":"a4cb8085-343f-47bb-845e-22a84dc4ae83","PipeName":"/home/velo/.ServiceHub/5bccc34cca/77c64c275b","IsEmpty":false}}
+11/15/2025 12:22:42 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/4f68ea0823'.
+11/15/2025 12:22:42 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 12:22:42 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 12:22:42 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 368
+
+{"jsonrpc":"2.0","id":16,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/1d40259a0f"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 12:22:42 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":16,"result":{"RequestId":"737f80ff-8216-4e23-9769-9af5978f673c","PipeName":"/home/velo/.ServiceHub/5bccc34cca/38f12442df","IsEmpty":false}}
+11/15/2025 12:22:42 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/1d40259a0f'.
+11/15/2025 12:22:42 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 12:22:42 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 12:22:49 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 268
+
+{"jsonrpc":"2.0","id":13,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.Debugger.HotReloadLogger","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}],"traceparent":"00-b2878f807cba6041a6c3d0051f8c6adf-70201b5e1f827f44-00"}
+11/15/2025 12:22:49 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":13,"result":{"requestId":"2549e033-c96d-4469-835e-4f513e7c9109","pipeName":"/tmp/f0154ffa45774a77af123f46b3ce17be"}}
+11/15/2025 12:22:49 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 288
+
+{"jsonrpc":"2.0","id":14,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.Debugger.HotReloadSessionNotificationService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}],"traceparent":"00-b2878f807cba6041a6c3d0051f8c6adf-2d9775379404b64b-00"}
+11/15/2025 12:22:49 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":14,"result":{"requestId":"1d7e7eea-0bd4-438e-ad33-11064478ffc1","pipeName":"/tmp/c0dd62acf0c84174935db86e3e07391f"}}
+11/15/2025 12:22:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 288
+
+{"jsonrpc":"2.0","id":15,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.Debugger.ManagedHotReloadAgentManagerService","version":"0.1"},{"clientCulture":"en-US","clientUICulture":"en-US"}],"traceparent":"00-c752f5de0955fe4fa60dbe875174dcfd-55b8c7f7f8c2a349-00"}
+11/15/2025 12:22:52 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 138
+
+{"jsonrpc":"2.0","id":15,"result":{"requestId":"dcaf4ce2-0eaf-43eb-a77a-74ddd6e60c64","pipeName":"/tmp/0bb4b79a29e248c39ede2de281120af6"}}
+11/15/2025 12:26:53 Central European Standard Time : Information : VsHubClient-hubController write: Content-Length: 330
+
+{"jsonrpc":"2.0","id":17,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.LaunchConfigurationService"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"/home/velo/.ServiceHub/5bccc34cca/7cf76b498b"},"ClientCredentials":{},"ClientCulture":"en-US","ClientUICulture":"en-US"}]}
+11/15/2025 12:26:53 Central European Standard Time : Information : VsHubClient-hubController read: Content-Length: 161
+
+{"jsonrpc":"2.0","id":17,"result":{"RequestId":"b79ac3de-49bf-4773-a7ae-1be5f8113853","PipeName":"/home/velo/.ServiceHub/5bccc34cca/9e3aca87fe","IsEmpty":false}}
+11/15/2025 12:26:53 Central European Standard Time : Information : Disposing ServiceBroker server '/home/velo/.ServiceHub/5bccc34cca/7cf76b498b'.
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":1,"processArchitecture":1,"runtime":2,"runtimeVersion":"9.0.11"}}]}
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/15/2025 12:26:53 Central European Standard Time : Information : VsHubClient-hubController JSON RPC has been disposed
+11/15/2025 12:26:53 Central European Standard Time : Information : VsHubClient-hubController read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.Service-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: end of stream
+11/15/2025 12:26:53 Central European Standard Time : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer read: end of stream

@@ -1,0 +1,832 @@
+2025-11-15 11:24:04.151 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-15 11:24:04.151 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-15 11:24:04.151 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-15 11:24:04.151 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-15 11:24:04.589 [info] Logged in as Velo1725
+2025-11-15 11:24:04.594 [info] Using the Electron fetcher.
+2025-11-15 11:24:05.048 [info] Got Copilot token for Velo1725
+2025-11-15 11:24:05.048 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-15 11:24:05.065 [info] activationBlocker from 'languageModelAccess' took for 990ms
+2025-11-15 11:24:05.141 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-15 11:24:05.141 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-15 11:24:05.149 [info] Registering default platform agent...
+2025-11-15 11:24:05.150 [info] activationBlocker from 'conversationFeature' took for 1089ms
+2025-11-15 11:24:05.194 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-15 11:24:05.753 [info] Fetched model metadata in 1638ms a6f48dc8-96c4-4c18-abd2-d67678f7d632
+2025-11-15 11:24:05.922 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-15 11:24:05.923 [info] ccreq:7080fb2b.copilotmd | markdown
+2025-11-15 11:24:06.096 [info] ccreq:4e9400ee.copilotmd | markdown
+2025-11-15 11:24:06.276 [info] Fetched auto model in 177ms.
+2025-11-15 11:24:11.759 [info] Refetch model metadata: Succeeded in 645ms 8af7199f-6a85-4718-b786-033558c1030b (416A:1AB690:964FEF:D5E71B:691854CB) using electron-fetch with status 200.
+2025-11-15 11:24:15.645 [info] Refetch model metadata: Succeeded in 3886ms 2f160dcb-1abf-4d46-8b31-5d836e57348c (1831:182FC2:910282:D0B033:691854CD) using node-fetch with status 200.
+2025-11-15 11:24:16.045 [info] Refetch model metadata: Succeeded in 400ms 3df4550d-b6d3-427d-b483-0631e462453e (6C4A:62B34:A6B9EC:EAA89C:691854CF) using node-http with status 200.
+2025-11-15 11:32:18.330 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-15 11:32:18.330 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-15 11:32:18.330 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-15 11:32:18.330 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-15 11:32:18.412 [error] Error getting a session: Canceled: Canceled
+2025-11-15 11:32:20.637 [info] Logged in as Velo1725
+2025-11-15 11:32:20.639 [info] Using the Electron fetcher.
+2025-11-15 11:32:21.156 [info] Got Copilot token for Velo1725
+2025-11-15 11:32:21.156 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-15 11:32:21.165 [info] activationBlocker from 'languageModelAccess' took for 2673ms
+2025-11-15 11:32:21.431 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-15 11:32:21.432 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-15 11:32:21.441 [info] Registering default platform agent...
+2025-11-15 11:32:21.443 [info] activationBlocker from 'conversationFeature' took for 2954ms
+2025-11-15 11:32:21.496 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-15 11:32:21.550 [info] Fetched model metadata in 433ms f76839d5-218f-44e7-ac9c-d97663477793
+2025-11-15 11:32:21.646 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-15 11:32:21.647 [info] ccreq:94bdcfb0.copilotmd | markdown
+2025-11-15 11:32:21.876 [info] ccreq:d4e56015.copilotmd | markdown
+2025-11-15 11:32:22.259 [info] Fetched auto model in 381ms.
+2025-11-15 11:37:18.809 [info] ccreq:b0fca94e.copilotmd | markdown
+2025-11-15 11:37:18.873 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:18.873 [info] request done: requestId: [e2e469df-b9e0-4a1a-af71-5c60d114944f] model deployment ID: []
+2025-11-15 11:37:18.944 [info] ccreq:e777b242.copilotmd | success | copilot-nes-oct | 601ms | [XtabProvider]
+2025-11-15 11:37:19.729 [info] ccreq:b26d934b.copilotmd | markdown
+2025-11-15 11:37:20.978 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:20.978 [info] request done: requestId: [ed9d2464-a5b5-4e6b-af2c-ac675eb818bf] model deployment ID: []
+2025-11-15 11:37:20.980 [info] ccreq:08916373.copilotmd | success | copilot-nes-oct | 448ms | [XtabProvider]
+2025-11-15 11:37:21.666 [info] ccreq:15e305bd.copilotmd | markdown
+2025-11-15 11:37:22.242 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:22.242 [info] request done: requestId: [34a7c1ed-1b9e-490f-9559-e9eb5a34c435] model deployment ID: []
+2025-11-15 11:37:22.243 [info] ccreq:440c779d.copilotmd | success | copilot-nes-oct | 349ms | [XtabProvider]
+2025-11-15 11:37:22.243 [info] ccreq:0a68cf23.copilotmd | markdown
+2025-11-15 11:37:23.196 [info] ccreq:3868d637.copilotmd | markdown
+2025-11-15 11:37:23.757 [info] ccreq:8c3417a0.copilotmd | markdown
+2025-11-15 11:37:24.040 [info] ccreq:ec8e643a.copilotmd | markdown
+2025-11-15 11:37:24.476 [info] ccreq:edd6e9bd.copilotmd | markdown
+2025-11-15 11:37:25.126 [info] ccreq:145f696b.copilotmd | markdown
+2025-11-15 11:37:26.110 [info] ccreq:40b51e82.copilotmd | markdown
+2025-11-15 11:37:27.219 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:27.219 [info] request done: requestId: [e8d81a31-fd59-48aa-9937-b105c1930b15] model deployment ID: []
+2025-11-15 11:37:27.220 [info] ccreq:fa85b845.copilotmd | success | copilot-nes-oct | 388ms | [XtabProvider]
+2025-11-15 11:37:27.281 [info] ccreq:0162264a.copilotmd | markdown
+2025-11-15 11:37:28.289 [info] ccreq:12d1863d.copilotmd | markdown
+2025-11-15 11:37:29.601 [info] ccreq:45132406.copilotmd | markdown
+2025-11-15 11:37:30.525 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:30.525 [info] request done: requestId: [a522bc2d-4a13-491f-82d3-567e33ef4b16] model deployment ID: []
+2025-11-15 11:37:30.526 [info] ccreq:211586b6.copilotmd | success | copilot-nes-oct | 424ms | [XtabProvider]
+2025-11-15 11:37:30.529 [info] ccreq:17e481b7.copilotmd | markdown
+2025-11-15 11:37:30.530 [info] ccreq:a7b450f3.copilotmd | markdown
+2025-11-15 11:37:31.061 [info] ccreq:e3e5f0b1.copilotmd | markdown
+2025-11-15 11:37:31.237 [info] ccreq:65d01a06.copilotmd | markdown
+2025-11-15 11:37:31.468 [info] ccreq:27e78731.copilotmd | markdown
+2025-11-15 11:37:32.357 [info] ccreq:09f456d2.copilotmd | markdown
+2025-11-15 11:37:32.809 [info] ccreq:f8eff79d.copilotmd | markdown
+2025-11-15 11:37:33.275 [info] ccreq:cc5cfad6.copilotmd | markdown
+2025-11-15 11:37:33.854 [info] ccreq:1fe72fb7.copilotmd | markdown
+2025-11-15 11:37:35.515 [info] ccreq:0eb6bdf7.copilotmd | markdown
+2025-11-15 11:37:39.729 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:37:39.729 [info] request done: requestId: [3418bab5-aa01-47ca-9c53-ebfd1ba4670c] model deployment ID: []
+2025-11-15 11:37:39.731 [info] ccreq:5654602e.copilotmd | success | copilot-nes-oct | 338ms | [XtabProvider]
+2025-11-15 11:37:39.958 [info] ccreq:1e8be9a1.copilotmd | markdown
+2025-11-15 11:37:49.159 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-15 11:37:49.159 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-15 11:37:49.159 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-15 11:37:49.159 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-15 11:37:49.621 [info] Logged in as Velo1725
+2025-11-15 11:37:49.623 [info] Using the Electron fetcher.
+2025-11-15 11:37:50.133 [info] Got Copilot token for Velo1725
+2025-11-15 11:37:50.133 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-15 11:37:50.151 [info] activationBlocker from 'languageModelAccess' took for 1473ms
+2025-11-15 11:37:50.249 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-15 11:37:50.249 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-15 11:37:50.258 [info] Registering default platform agent...
+2025-11-15 11:37:50.259 [info] activationBlocker from 'conversationFeature' took for 1585ms
+2025-11-15 11:37:50.289 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-15 11:37:50.644 [info] Fetched model metadata in 1104ms 57432c92-3c8a-494d-bb9f-6c457f2e42af
+2025-11-15 11:37:50.678 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-15 11:37:50.679 [info] ccreq:51f68870.copilotmd | markdown
+2025-11-15 11:37:50.802 [info] ccreq:887176e9.copilotmd | markdown
+2025-11-15 11:37:50.926 [info] Fetched auto model in 122ms.
+2025-11-15 11:40:06.446 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:40:06.446 [info] request done: requestId: [209844e9-1309-461f-beec-65eee93bd0b8] model deployment ID: []
+2025-11-15 11:40:06.716 [info] ccreq:c12c63ee.copilotmd | success | copilot-nes-oct | 618ms | [XtabProvider]
+2025-11-15 11:40:06.721 [info] ccreq:d49c2f39.copilotmd | markdown
+2025-11-15 11:40:06.721 [info] ccreq:01cc6745.copilotmd | markdown
+2025-11-15 11:40:09.665 [info] ccreq:592e1930.copilotmd | markdown
+2025-11-15 11:40:09.771 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:40:09.771 [info] request done: requestId: [81311096-8162-4333-a691-30a83557ac2d] model deployment ID: []
+2025-11-15 11:40:09.772 [info] ccreq:ba090ec6.copilotmd | success | copilot-nes-oct | 338ms | [XtabProvider]
+2025-11-15 11:40:11.126 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:40:11.126 [info] request done: requestId: [b913bb79-c4db-48db-98dd-ec60930f9ce4] model deployment ID: []
+2025-11-15 11:40:11.127 [info] ccreq:63964f87.copilotmd | success | copilot-nes-oct | 295ms | [XtabProvider]
+2025-11-15 11:40:11.128 [info] ccreq:9c468fb6.copilotmd | markdown
+2025-11-15 11:40:11.260 [info] ccreq:ecbeb877.copilotmd | markdown
+2025-11-15 11:40:11.401 [info] ccreq:fd45005e.copilotmd | markdown
+2025-11-15 11:40:12.124 [info] ccreq:d8aa32f7.copilotmd | markdown
+2025-11-15 11:40:12.136 [info] ccreq:ba887f57.copilotmd | markdown
+2025-11-15 11:40:16.340 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:40:16.340 [info] request done: requestId: [329a876b-737a-449c-b796-b730344e603e] model deployment ID: []
+2025-11-15 11:40:16.341 [info] ccreq:32508957.copilotmd | success | copilot-nes-oct | 303ms | [XtabProvider]
+2025-11-15 11:40:17.343 [info] ccreq:9aa510ac.copilotmd | markdown
+2025-11-15 11:40:19.003 [info] ccreq:176ef13a.copilotmd | markdown
+2025-11-15 11:41:33.310 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:41:33.310 [info] request done: requestId: [d5f6c6ca-e622-497a-b7d3-266bfe4fb57d] model deployment ID: []
+2025-11-15 11:41:33.399 [info] ccreq:18397d45.copilotmd | success | copilot-nes-oct | 492ms | [XtabProvider]
+2025-11-15 11:41:33.401 [info] ccreq:aab7f750.copilotmd | markdown
+2025-11-15 11:41:36.371 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:41:36.371 [info] request done: requestId: [98dce7c0-6598-448e-816b-cbb3740fee45] model deployment ID: []
+2025-11-15 11:41:36.372 [info] ccreq:c02d98f9.copilotmd | success | copilot-nes-oct | 366ms | [XtabProvider]
+2025-11-15 11:41:36.373 [info] ccreq:9630708a.copilotmd | markdown
+2025-11-15 11:41:36.445 [info] ccreq:85c89aa1.copilotmd | markdown
+2025-11-15 11:41:37.163 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:41:37.163 [info] request done: requestId: [4a339b53-8a8a-4131-a853-0713c3bf437d] model deployment ID: []
+2025-11-15 11:41:37.164 [info] ccreq:8385c778.copilotmd | success | copilot-nes-oct | 296ms | [XtabProvider]
+2025-11-15 11:41:38.165 [info] ccreq:dc795ac9.copilotmd | markdown
+2025-11-15 11:41:41.268 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:41:41.268 [info] request done: requestId: [9fe0f562-a4db-41e9-a6fb-c36ec27ce2da] model deployment ID: []
+2025-11-15 11:41:41.269 [info] ccreq:bd6ede25.copilotmd | success | copilot-nes-oct | 395ms | [XtabProvider]
+2025-11-15 11:41:41.270 [info] ccreq:25af6bfe.copilotmd | markdown
+2025-11-15 11:42:11.779 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:11.779 [info] request done: requestId: [c7ae995b-4e69-4ef5-80e2-218edf42a970] model deployment ID: []
+2025-11-15 11:42:11.808 [info] ccreq:66cb9256.copilotmd | success | copilot-nes-oct | 461ms | [XtabProvider]
+2025-11-15 11:42:11.809 [info] ccreq:b253253c.copilotmd | markdown
+2025-11-15 11:42:12.283 [info] ccreq:f6c0e728.copilotmd | markdown
+2025-11-15 11:42:12.844 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:12.844 [info] request done: requestId: [04c05ff3-eb13-408d-891e-b522ccafbd4a] model deployment ID: []
+2025-11-15 11:42:12.845 [info] ccreq:c1d59d18.copilotmd | success | copilot-nes-oct | 305ms | [XtabProvider]
+2025-11-15 11:42:13.282 [info] ccreq:04c07556.copilotmd | markdown
+2025-11-15 11:42:13.767 [info] ccreq:ba666b32.copilotmd | markdown
+2025-11-15 11:42:13.934 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:13.934 [info] request done: requestId: [6d998553-2d62-4c82-a374-beb5df2ee4d0] model deployment ID: []
+2025-11-15 11:42:13.935 [info] ccreq:355ce686.copilotmd | success | copilot-nes-oct | 449ms | [XtabProvider]
+2025-11-15 11:42:14.475 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:14.475 [info] request done: requestId: [b2bf28f0-2b12-4833-81f5-7360a5e344d4] model deployment ID: []
+2025-11-15 11:42:14.476 [info] ccreq:dc14ea24.copilotmd | success | copilot-nes-oct | 344ms | [XtabProvider]
+2025-11-15 11:42:15.477 [info] ccreq:2e6ac310.copilotmd | markdown
+2025-11-15 11:42:16.224 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:16.224 [info] request done: requestId: [6939d9cb-eebd-46e8-8ecf-948552e04b00] model deployment ID: []
+2025-11-15 11:42:16.225 [info] ccreq:6e3a43a9.copilotmd | success | copilot-nes-oct | 409ms | [XtabProvider]
+2025-11-15 11:42:16.230 [info] ccreq:8abc7d83.copilotmd | markdown
+2025-11-15 11:42:17.934 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:17.934 [info] request done: requestId: [4d24fdb7-4b86-425f-ace3-535ae7c39371] model deployment ID: []
+2025-11-15 11:42:17.934 [info] ccreq:209a0bf6.copilotmd | success | copilot-nes-oct | 394ms | [XtabProvider]
+2025-11-15 11:42:18.935 [info] ccreq:a9109b8d.copilotmd | markdown
+2025-11-15 11:42:20.138 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:20.138 [info] request done: requestId: [011261d3-ed11-411e-846c-e8c3e3424d41] model deployment ID: []
+2025-11-15 11:42:20.139 [info] ccreq:31d67794.copilotmd | success | copilot-nes-oct | 372ms | [XtabProvider]
+2025-11-15 11:42:21.140 [info] ccreq:2ea2b03e.copilotmd | markdown
+2025-11-15 11:42:22.300 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:22.300 [info] request done: requestId: [077f5102-b7a1-48ab-b9fd-8db1d4f9dd94] model deployment ID: []
+2025-11-15 11:42:22.301 [info] ccreq:90d6d825.copilotmd | success | copilot-nes-oct | 363ms | [XtabProvider]
+2025-11-15 11:42:23.301 [info] ccreq:beb13ec7.copilotmd | markdown
+2025-11-15 11:42:24.040 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:42:24.040 [info] request done: requestId: [4b4e53f1-1838-4cfc-967e-0d065082a437] model deployment ID: []
+2025-11-15 11:42:24.042 [info] ccreq:07d2943a.copilotmd | success | copilot-nes-oct | 290ms | [XtabProvider]
+2025-11-15 11:42:25.043 [info] ccreq:ba52d999.copilotmd | markdown
+2025-11-15 11:44:27.014 [info] ccreq:f53d1a97.copilotmd | markdown
+2025-11-15 11:44:27.050 [info] ccreq:020409d9.copilotmd | markdown
+2025-11-15 11:44:27.155 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:27.155 [info] request done: requestId: [1f3631e9-a5ed-4003-9f7c-89f6a96879bf] model deployment ID: []
+2025-11-15 11:44:27.216 [info] ccreq:a00d4de5.copilotmd | success | copilot-nes-oct | 633ms | [XtabProvider]
+2025-11-15 11:44:28.120 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:28.120 [info] request done: requestId: [5cf70daa-fa3a-40cf-8e05-a8b0ce7b9b58] model deployment ID: []
+2025-11-15 11:44:28.121 [info] ccreq:f842ed1d.copilotmd | success | copilot-nes-oct | 399ms | [XtabProvider]
+2025-11-15 11:44:28.826 [info] ccreq:b992f8e4.copilotmd | markdown
+2025-11-15 11:44:29.365 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:29.366 [info] request done: requestId: [d0dc5a23-c865-4df4-a447-d428b3477b11] model deployment ID: []
+2025-11-15 11:44:29.366 [info] ccreq:fed95396.copilotmd | success | copilot-nes-oct | 388ms | [XtabProvider]
+2025-11-15 11:44:30.367 [info] ccreq:0c2760ab.copilotmd | markdown
+2025-11-15 11:44:53.967 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:53.967 [info] request done: requestId: [f943c05c-6019-4718-8374-ecd07343436f] model deployment ID: []
+2025-11-15 11:44:54.069 [info] ccreq:bfd4e359.copilotmd | success | copilot-nes-oct | 545ms | [XtabProvider]
+2025-11-15 11:44:54.071 [info] ccreq:35f1f6fe.copilotmd | markdown
+2025-11-15 11:44:54.601 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:54.601 [info] request done: requestId: [ca6eaf23-ea65-44d9-b768-c2b3ac14c2a5] model deployment ID: []
+2025-11-15 11:44:54.603 [info] ccreq:caf3dd03.copilotmd | success | copilot-nes-oct | 391ms | [XtabProvider]
+2025-11-15 11:44:54.605 [info] ccreq:aa3e5f87.copilotmd | markdown
+2025-11-15 11:44:55.313 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:55.313 [info] request done: requestId: [d7bfde37-0bd8-4b59-bcb8-a5fdec58cdbe] model deployment ID: []
+2025-11-15 11:44:55.314 [info] ccreq:23de01d8.copilotmd | success | copilot-nes-oct | 566ms | [XtabProvider]
+2025-11-15 11:44:55.314 [info] ccreq:89126b4a.copilotmd | markdown
+2025-11-15 11:44:55.915 [info] ccreq:c4031a8e.copilotmd | markdown
+2025-11-15 11:44:56.497 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:56.498 [info] request done: requestId: [1723a04b-de1a-4f84-bc9c-d9fd4617ac0a] model deployment ID: []
+2025-11-15 11:44:56.499 [info] ccreq:aece5912.copilotmd | success | copilot-nes-oct | 411ms | [XtabProvider]
+2025-11-15 11:44:56.499 [info] ccreq:b894d0b7.copilotmd | markdown
+2025-11-15 11:44:56.499 [info] ccreq:be31d9e4.copilotmd | markdown
+2025-11-15 11:44:56.567 [info] ccreq:7a1066be.copilotmd | markdown
+2025-11-15 11:44:56.763 [info] ccreq:6a522aa7.copilotmd | markdown
+2025-11-15 11:44:57.412 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:57.412 [info] request done: requestId: [599e4fe6-0a1e-4733-a09f-f0f3308f1365] model deployment ID: []
+2025-11-15 11:44:57.412 [info] ccreq:c2eb9996.copilotmd | success | copilot-nes-oct | 469ms | [XtabProvider]
+2025-11-15 11:44:57.413 [info] ccreq:b8ff854d.copilotmd | markdown
+2025-11-15 11:44:57.413 [info] ccreq:611fa05c.copilotmd | markdown
+2025-11-15 11:44:57.510 [info] ccreq:e102a770.copilotmd | markdown
+2025-11-15 11:44:58.101 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:58.101 [info] request done: requestId: [67a5d472-9a9c-4605-b740-1fc7d791e88f] model deployment ID: []
+2025-11-15 11:44:58.102 [info] ccreq:22a9d249.copilotmd | success | copilot-nes-oct | 401ms | [XtabProvider]
+2025-11-15 11:44:58.140 [info] ccreq:d09788f3.copilotmd | markdown
+2025-11-15 11:44:58.218 [info] ccreq:928a91c4.copilotmd | markdown
+2025-11-15 11:44:58.311 [info] ccreq:acda36b6.copilotmd | markdown
+2025-11-15 11:44:58.891 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:58.891 [info] request done: requestId: [435b5e31-5534-4871-b51a-6ab21598e040] model deployment ID: []
+2025-11-15 11:44:58.892 [info] ccreq:d5a41fec.copilotmd | success | copilot-nes-oct | 402ms | [XtabProvider]
+2025-11-15 11:44:58.893 [info] ccreq:74c4634e.copilotmd | markdown
+2025-11-15 11:44:58.893 [info] ccreq:4d1ce119.copilotmd | markdown
+2025-11-15 11:44:59.482 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:44:59.482 [info] request done: requestId: [f15de2aa-3fac-4085-bc1b-3e1bb161e385] model deployment ID: []
+2025-11-15 11:44:59.483 [info] ccreq:ba4d3fb0.copilotmd | success | copilot-nes-oct | 447ms | [XtabProvider]
+2025-11-15 11:44:59.485 [info] ccreq:4d0bb82b.copilotmd | markdown
+2025-11-15 11:44:59.485 [info] ccreq:e3b12ccd.copilotmd | markdown
+2025-11-15 11:44:59.785 [info] ccreq:384ace4a.copilotmd | markdown
+2025-11-15 11:45:00.394 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:00.394 [info] request done: requestId: [91c23806-7147-4913-93da-df830320d462] model deployment ID: []
+2025-11-15 11:45:00.397 [info] ccreq:7533fae2.copilotmd | success | copilot-nes-oct | 445ms | [XtabProvider]
+2025-11-15 11:45:00.398 [info] ccreq:12cdd51c.copilotmd | markdown
+2025-11-15 11:45:01.049 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:01.049 [info] request done: requestId: [5c889b3d-6594-4273-b9ee-013fdbc711ac] model deployment ID: []
+2025-11-15 11:45:01.049 [info] ccreq:85e38d14.copilotmd | success | copilot-nes-oct | 410ms | [XtabProvider]
+2025-11-15 11:45:01.050 [info] ccreq:8202bf9c.copilotmd | markdown
+2025-11-15 11:45:02.504 [info] ccreq:880f9ba4.copilotmd | markdown
+2025-11-15 11:45:03.977 [info] ccreq:2bdb8712.copilotmd | markdown
+2025-11-15 11:45:03.994 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:03.994 [info] request done: requestId: [261e7bfc-19e7-438f-908f-0f8760e8fafa] model deployment ID: []
+2025-11-15 11:45:03.995 [info] ccreq:f02cb5ff.copilotmd | success | copilot-nes-oct | 505ms | [XtabProvider]
+2025-11-15 11:45:03.995 [info] ccreq:aaf4e9b3.copilotmd | markdown
+2025-11-15 11:45:04.895 [info] ccreq:838be525.copilotmd | markdown
+2025-11-15 11:45:04.964 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:04.964 [info] request done: requestId: [77ac473e-d6c2-45bb-a111-66e45989b663] model deployment ID: []
+2025-11-15 11:45:04.965 [info] ccreq:21590a19.copilotmd | success | copilot-nes-oct | 567ms | [XtabProvider]
+2025-11-15 11:45:04.972 [info] ccreq:9120c638.copilotmd | markdown
+2025-11-15 11:45:05.112 [info] ccreq:b614bdfd.copilotmd | markdown
+2025-11-15 11:45:05.648 [info] ccreq:713ec6ed.copilotmd | markdown
+2025-11-15 11:45:05.649 [info] request done: requestId: [8a87cedd-b1f1-4bad-ad23-524ff5a7be1c] model deployment ID: []
+2025-11-15 11:45:06.114 [info] ccreq:476978e1.copilotmd | markdown
+2025-11-15 11:45:06.370 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:06.370 [info] request done: requestId: [a5fc8205-0e7a-4565-bb4d-7d36a116a434] model deployment ID: []
+2025-11-15 11:45:06.371 [info] ccreq:f0c787bd.copilotmd | success | copilot-nes-oct | 578ms | [XtabProvider]
+2025-11-15 11:45:09.753 [info] ccreq:18a88eec.copilotmd | markdown
+2025-11-15 11:45:10.989 [info] ccreq:cc1ddc2e.copilotmd | markdown
+2025-11-15 11:45:11.191 [info] ccreq:ec3cf49d.copilotmd | markdown
+2025-11-15 11:45:11.216 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:11.216 [info] request done: requestId: [d0732c28-1b64-41a0-8283-913e54d02f81] model deployment ID: []
+2025-11-15 11:45:11.217 [info] ccreq:d159e193.copilotmd | success | copilot-nes-oct | 532ms | [XtabProvider]
+2025-11-15 11:45:11.564 [info] ccreq:5c1d99ab.copilotmd | markdown
+2025-11-15 11:45:11.901 [info] ccreq:e173d3c3.copilotmd | markdown
+2025-11-15 11:45:11.988 [info] ccreq:91be99f0.copilotmd | markdown
+2025-11-15 11:45:12.419 [info] ccreq:ae2489d6.copilotmd | markdown
+2025-11-15 11:45:12.419 [info] ccreq:f4ee127c.copilotmd | markdown
+2025-11-15 11:45:12.419 [info] ccreq:482172e5.copilotmd | markdown
+2025-11-15 11:45:12.588 [info] ccreq:1476656c.copilotmd | markdown
+2025-11-15 11:45:12.643 [info] ccreq:affaca44.copilotmd | markdown
+2025-11-15 11:45:12.669 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:12.669 [info] request done: requestId: [be297552-0d3b-4612-9c5a-029aa0b28631] model deployment ID: []
+2025-11-15 11:45:12.670 [info] ccreq:26c0dcc7.copilotmd | success | copilot-nes-oct | 604ms | [XtabProvider]
+2025-11-15 11:45:13.918 [info] ccreq:fac7696e.copilotmd | markdown
+2025-11-15 11:45:14.082 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:14.082 [info] request done: requestId: [ac0ded5a-39ad-483a-b89e-60a0291242b0] model deployment ID: []
+2025-11-15 11:45:14.083 [info] ccreq:6f886f94.copilotmd | success | copilot-nes-oct | 525ms | [XtabProvider]
+2025-11-15 11:45:17.018 [info] ccreq:e6e566cd.copilotmd | markdown
+2025-11-15 11:45:17.851 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:17.851 [info] request done: requestId: [82898843-40de-4e77-a9eb-c2ce6415dfb5] model deployment ID: []
+2025-11-15 11:45:17.851 [info] ccreq:6fbd8702.copilotmd | success | copilot-nes-oct | 369ms | [XtabProvider]
+2025-11-15 11:45:17.880 [info] ccreq:c3efa0ba.copilotmd | markdown
+2025-11-15 11:45:18.397 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:18.397 [info] request done: requestId: [615df174-47e2-4cae-933e-ebfba498940f] model deployment ID: []
+2025-11-15 11:45:18.397 [info] ccreq:4668811b.copilotmd | success | copilot-nes-oct | 391ms | [XtabProvider]
+2025-11-15 11:45:18.746 [info] ccreq:21d75117.copilotmd | markdown
+2025-11-15 11:45:19.248 [info] ccreq:58b3e152.copilotmd | markdown
+2025-11-15 11:45:19.458 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:19.458 [info] request done: requestId: [045cdd85-8c52-4888-876b-9e889b119e14] model deployment ID: []
+2025-11-15 11:45:19.459 [info] ccreq:477189c1.copilotmd | success | copilot-nes-oct | 560ms | [XtabProvider]
+2025-11-15 11:45:20.567 [info] ccreq:6a7e7e5f.copilotmd | markdown
+2025-11-15 11:45:21.419 [info] ccreq:970f20bd.copilotmd | markdown
+2025-11-15 11:45:21.419 [info] ccreq:6b4ba1bb.copilotmd | markdown
+2025-11-15 11:45:21.419 [info] ccreq:c7c7d7c6.copilotmd | markdown
+2025-11-15 11:45:21.613 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:21.613 [info] request done: requestId: [80c6391d-37ce-4eca-ab07-ce7a1affb57a] model deployment ID: []
+2025-11-15 11:45:21.613 [info] ccreq:96f97270.copilotmd | success | copilot-nes-oct | 503ms | [XtabProvider]
+2025-11-15 11:45:21.874 [info] ccreq:05d1dbee.copilotmd | markdown
+2025-11-15 11:45:22.946 [info] ccreq:8d6ea15d.copilotmd | markdown
+2025-11-15 11:45:23.052 [info] ccreq:af05d7f8.copilotmd | markdown
+2025-11-15 11:45:23.111 [info] ccreq:95725eab.copilotmd | markdown
+2025-11-15 11:45:23.137 [info] ccreq:f754b890.copilotmd | markdown
+2025-11-15 11:45:23.173 [info] ccreq:1bb79d04.copilotmd | markdown
+2025-11-15 11:45:23.344 [info] ccreq:dfa54d86.copilotmd | markdown
+2025-11-15 11:45:23.393 [info] ccreq:5fa09c08.copilotmd | markdown
+2025-11-15 11:45:23.500 [info] ccreq:8ff74832.copilotmd | markdown
+2025-11-15 11:45:23.970 [info] ccreq:1c5a0e72.copilotmd | markdown
+2025-11-15 11:45:24.631 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:24.631 [info] request done: requestId: [eeae94ea-1920-41a3-867b-8535af2c4d7c] model deployment ID: []
+2025-11-15 11:45:24.632 [info] ccreq:c66752bd.copilotmd | success | copilot-nes-oct | 510ms | [XtabProvider]
+2025-11-15 11:45:24.632 [info] ccreq:812f9b99.copilotmd | markdown
+2025-11-15 11:45:25.522 [info] ccreq:15a607da.copilotmd | markdown
+2025-11-15 11:45:27.631 [info] ccreq:bf8a40b8.copilotmd | markdown
+2025-11-15 11:45:27.795 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:27.795 [info] request done: requestId: [85ebbd49-a4d4-4e27-b301-ed829ca62270] model deployment ID: []
+2025-11-15 11:45:27.795 [info] ccreq:d4000dff.copilotmd | success | copilot-nes-oct | 524ms | [XtabProvider]
+2025-11-15 11:45:28.613 [info] ccreq:006965ab.copilotmd | markdown
+2025-11-15 11:45:29.593 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:29.593 [info] request done: requestId: [c37e979c-a340-4f7e-93d0-d92cb511c4b3] model deployment ID: []
+2025-11-15 11:45:29.594 [info] ccreq:a92be636.copilotmd | success | copilot-nes-oct | 414ms | [XtabProvider]
+2025-11-15 11:45:30.350 [info] ccreq:935fec00.copilotmd | markdown
+2025-11-15 11:45:30.867 [info] ccreq:2cdb823b.copilotmd | markdown
+2025-11-15 11:45:30.916 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:30.916 [info] request done: requestId: [9f93fa63-5b47-4db6-8ae1-ad12c0c054e7] model deployment ID: []
+2025-11-15 11:45:30.917 [info] ccreq:bd207935.copilotmd | success | copilot-nes-oct | 477ms | [XtabProvider]
+2025-11-15 11:45:31.055 [info] ccreq:1672b4f2.copilotmd | markdown
+2025-11-15 11:45:32.219 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:32.219 [info] request done: requestId: [9b5b18b3-710c-49c6-804c-0cee3b5fe5e0] model deployment ID: []
+2025-11-15 11:45:32.220 [info] ccreq:42859855.copilotmd | success | copilot-nes-oct | 421ms | [XtabProvider]
+2025-11-15 11:45:32.499 [info] ccreq:d022243d.copilotmd | markdown
+2025-11-15 11:45:32.914 [info] ccreq:7dcedd54.copilotmd | markdown
+2025-11-15 11:45:33.092 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:33.092 [info] request done: requestId: [af0d510c-fe52-44a3-9cde-5728f877b22c] model deployment ID: []
+2025-11-15 11:45:33.092 [info] ccreq:92fa5bce.copilotmd | success | copilot-nes-oct | 526ms | [XtabProvider]
+2025-11-15 11:45:33.719 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:33.719 [info] request done: requestId: [d964de4c-ffcd-44bb-a46b-3a5b65e7a0f2] model deployment ID: []
+2025-11-15 11:45:33.719 [info] ccreq:26a9eaeb.copilotmd | success | copilot-nes-oct | 390ms | [XtabProvider]
+2025-11-15 11:45:34.512 [info] ccreq:fe277bdb.copilotmd | markdown
+2025-11-15 11:45:35.040 [info] ccreq:9f25c0ce.copilotmd | markdown
+2025-11-15 11:45:35.107 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:35.107 [info] request done: requestId: [414af668-fe32-4109-b61b-7d275c41b6bd] model deployment ID: []
+2025-11-15 11:45:35.107 [info] ccreq:e4c57ad1.copilotmd | success | copilot-nes-oct | 535ms | [XtabProvider]
+2025-11-15 11:45:35.112 [info] ccreq:98c8d7ba.copilotmd | markdown
+2025-11-15 11:45:35.644 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:35.644 [info] request done: requestId: [5777a161-798a-4884-ac58-2c41a59fd967] model deployment ID: []
+2025-11-15 11:45:35.645 [info] ccreq:26c25cf8.copilotmd | success | copilot-nes-oct | 401ms | [XtabProvider]
+2025-11-15 11:45:36.647 [info] ccreq:a4bb4aca.copilotmd | markdown
+2025-11-15 11:45:37.396 [info] ccreq:0f55887a.copilotmd | markdown
+2025-11-15 11:45:37.612 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:37.612 [info] request done: requestId: [7ec9b661-a4b3-469e-a355-3c7b4152b3bb] model deployment ID: []
+2025-11-15 11:45:37.612 [info] ccreq:e7df8dd8.copilotmd | success | copilot-nes-oct | 541ms | [XtabProvider]
+2025-11-15 11:45:38.252 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:38.252 [info] request done: requestId: [6e9f77f4-3c92-4e66-89b4-69ab96e2ca68] model deployment ID: []
+2025-11-15 11:45:38.253 [info] ccreq:2fe5b620.copilotmd | success | copilot-nes-oct | 401ms | [XtabProvider]
+2025-11-15 11:45:39.146 [info] ccreq:80f2369e.copilotmd | markdown
+2025-11-15 11:45:39.503 [info] ccreq:2cae57e7.copilotmd | markdown
+2025-11-15 11:45:39.707 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:39.707 [info] request done: requestId: [e05c5dc9-a2c1-4536-8b58-35ee368de13b] model deployment ID: []
+2025-11-15 11:45:39.708 [info] ccreq:4bf0c790.copilotmd | success | copilot-nes-oct | 506ms | [XtabProvider]
+2025-11-15 11:45:40.371 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:40.371 [info] request done: requestId: [516e1010-d0a5-429e-b47d-a2ce2f709e63] model deployment ID: []
+2025-11-15 11:45:40.372 [info] ccreq:e50e85ba.copilotmd | success | copilot-nes-oct | 354ms | [XtabProvider]
+2025-11-15 11:45:40.377 [info] ccreq:0a76ab15.copilotmd | markdown
+2025-11-15 11:45:40.760 [info] ccreq:b59f79a0.copilotmd | markdown
+2025-11-15 11:45:40.834 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:40.834 [info] request done: requestId: [dc87ddda-cd5a-4bc5-9f04-69303ab1f568] model deployment ID: []
+2025-11-15 11:45:40.836 [info] ccreq:bdaa7e78.copilotmd | success | copilot-nes-oct | 405ms | [XtabProvider]
+2025-11-15 11:45:41.583 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:41.583 [info] request done: requestId: [c3ea7e62-300c-415a-906a-9c3e5ad0bc4d] model deployment ID: []
+2025-11-15 11:45:41.584 [info] ccreq:2a9822fc.copilotmd | success | copilot-nes-oct | 341ms | [XtabProvider]
+2025-11-15 11:45:42.585 [info] ccreq:a58c1cc0.copilotmd | markdown
+2025-11-15 11:45:49.560 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:49.560 [info] request done: requestId: [156cd9b9-9585-4bbc-a2a4-0eabcf25124a] model deployment ID: []
+2025-11-15 11:45:49.561 [info] ccreq:40d3c2f2.copilotmd | success | copilot-nes-oct | 516ms | [XtabProvider]
+2025-11-15 11:45:49.660 [info] ccreq:22bd272b.copilotmd | markdown
+2025-11-15 11:45:49.907 [info] ccreq:2ca6afc0.copilotmd | markdown
+2025-11-15 11:45:50.543 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:50.543 [info] request done: requestId: [4f19de0c-642d-4bf9-848c-9d83cba82715] model deployment ID: []
+2025-11-15 11:45:50.544 [info] ccreq:8f5698fa.copilotmd | success | copilot-nes-oct | 406ms | [XtabProvider]
+2025-11-15 11:45:51.375 [info] ccreq:4119eb21.copilotmd | markdown
+2025-11-15 11:45:51.809 [info] ccreq:1e9a0956.copilotmd | markdown
+2025-11-15 11:45:51.984 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:51.984 [info] request done: requestId: [98c9d0ac-c8ad-4170-ac5e-387e4b9dd2cc] model deployment ID: []
+2025-11-15 11:45:51.984 [info] ccreq:930eda94.copilotmd | success | copilot-nes-oct | 549ms | [XtabProvider]
+2025-11-15 11:45:52.864 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:52.864 [info] request done: requestId: [94888657-4a83-4a8e-b1e5-372fa2ebe13f] model deployment ID: []
+2025-11-15 11:45:52.865 [info] ccreq:0622517e.copilotmd | success | copilot-nes-oct | 502ms | [XtabProvider]
+2025-11-15 11:45:52.865 [info] ccreq:1108bb8a.copilotmd | markdown
+2025-11-15 11:45:53.866 [info] ccreq:0820767a.copilotmd | markdown
+2025-11-15 11:45:55.512 [info] ccreq:c9a8073c.copilotmd | markdown
+2025-11-15 11:45:55.545 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:55.545 [info] request done: requestId: [86fc8542-256b-41db-97c6-dc4c211b37e2] model deployment ID: []
+2025-11-15 11:45:55.545 [info] ccreq:bd8eeab1.copilotmd | success | copilot-nes-oct | 496ms | [XtabProvider]
+2025-11-15 11:45:56.426 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:45:56.426 [info] request done: requestId: [9e2f74d1-284e-43c4-b059-17eb470ef5e8] model deployment ID: []
+2025-11-15 11:45:56.427 [info] ccreq:d21763e5.copilotmd | success | copilot-nes-oct | 420ms | [XtabProvider]
+2025-11-15 11:45:57.428 [info] ccreq:32d9b721.copilotmd | markdown
+2025-11-15 11:46:07.456 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:07.456 [info] request done: requestId: [524f36ae-55d6-4536-be42-854471df1721] model deployment ID: []
+2025-11-15 11:46:07.457 [info] ccreq:46cd6838.copilotmd | success | copilot-nes-oct | 420ms | [XtabProvider]
+2025-11-15 11:46:07.492 [info] ccreq:fed84370.copilotmd | markdown
+2025-11-15 11:46:07.958 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:07.958 [info] request done: requestId: [808f0fda-ee09-40c7-b168-0954cfa23db6] model deployment ID: []
+2025-11-15 11:46:07.959 [info] ccreq:cd71f74f.copilotmd | success | copilot-nes-oct | 380ms | [XtabProvider]
+2025-11-15 11:46:08.367 [info] ccreq:907717ee.copilotmd | markdown
+2025-11-15 11:46:08.959 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:08.959 [info] request done: requestId: [746a61f4-2609-4375-87a1-b6da17621bc5] model deployment ID: []
+2025-11-15 11:46:08.960 [info] ccreq:a7a10a68.copilotmd | success | copilot-nes-oct | 509ms | [XtabProvider]
+2025-11-15 11:46:08.962 [info] ccreq:07c44a36.copilotmd | markdown
+2025-11-15 11:46:08.962 [info] ccreq:71371b55.copilotmd | markdown
+2025-11-15 11:46:09.457 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:09.457 [info] request done: requestId: [e461ac0e-789a-4e1e-bb7c-18f96680b196] model deployment ID: []
+2025-11-15 11:46:09.458 [info] ccreq:69fe76d2.copilotmd | success | copilot-nes-oct | 446ms | [XtabProvider]
+2025-11-15 11:46:09.459 [info] ccreq:d0285888.copilotmd | markdown
+2025-11-15 11:46:11.022 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:11.022 [info] request done: requestId: [71ceeb04-9a9a-4e10-95d9-d812037257ef] model deployment ID: []
+2025-11-15 11:46:11.023 [info] ccreq:5ede4492.copilotmd | success | copilot-nes-oct | 621ms | [XtabProvider]
+2025-11-15 11:46:11.358 [info] ccreq:8aae2021.copilotmd | markdown
+2025-11-15 11:46:12.367 [info] ccreq:18e6c2c2.copilotmd | markdown
+2025-11-15 11:46:14.579 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:14.579 [info] request done: requestId: [5d6d0f9b-4f54-4c99-85c3-9ac7cdee2549] model deployment ID: []
+2025-11-15 11:46:14.580 [info] ccreq:da4507d8.copilotmd | success | copilot-nes-oct | 493ms | [XtabProvider]
+2025-11-15 11:46:15.428 [info] ccreq:0859eb91.copilotmd | markdown
+2025-11-15 11:46:15.827 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:15.827 [info] request done: requestId: [75bf58a4-6c5b-4428-8e5b-c9ec52f80265] model deployment ID: []
+2025-11-15 11:46:15.828 [info] ccreq:8f679773.copilotmd | success | copilot-nes-oct | 341ms | [XtabProvider]
+2025-11-15 11:46:16.732 [info] ccreq:9fcc7771.copilotmd | markdown
+2025-11-15 11:46:19.419 [info] ccreq:cc0be6be.copilotmd | markdown
+2025-11-15 11:46:19.721 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:19.721 [info] request done: requestId: [7f4f8c8a-c898-478d-8279-71d16dd7cb91] model deployment ID: []
+2025-11-15 11:46:19.722 [info] ccreq:aebf3dfb.copilotmd | success | copilot-nes-oct | 643ms | [XtabProvider]
+2025-11-15 11:46:19.786 [info] ccreq:6686875b.copilotmd | markdown
+2025-11-15 11:46:20.527 [info] ccreq:a8f3e602.copilotmd | markdown
+2025-11-15 11:46:21.590 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:21.590 [info] request done: requestId: [b7925e3d-2eee-47ae-ba36-6d0f6912e0f7] model deployment ID: []
+2025-11-15 11:46:21.591 [info] ccreq:359065e0.copilotmd | success | copilot-nes-oct | 391ms | [XtabProvider]
+2025-11-15 11:46:21.762 [info] ccreq:8ec9f7da.copilotmd | markdown
+2025-11-15 11:46:22.153 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:22.153 [info] request done: requestId: [7407d2e4-fdc8-4406-acd7-03eb775fa26f] model deployment ID: []
+2025-11-15 11:46:22.154 [info] ccreq:09e2b322.copilotmd | success | copilot-nes-oct | 334ms | [XtabProvider]
+2025-11-15 11:46:23.155 [info] ccreq:547ee63e.copilotmd | markdown
+2025-11-15 11:46:24.650 [info] ccreq:9f145d7f.copilotmd | markdown
+2025-11-15 11:46:24.850 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:24.850 [info] request done: requestId: [3a715341-c8bd-441e-8ef9-c9af26d8af98] model deployment ID: []
+2025-11-15 11:46:24.850 [info] ccreq:35287484.copilotmd | success | copilot-nes-oct | 567ms | [XtabProvider]
+2025-11-15 11:46:26.862 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:26.862 [info] request done: requestId: [4756908a-fbf2-467e-b024-622a28bd7fa0] model deployment ID: []
+2025-11-15 11:46:26.863 [info] ccreq:de5c0f1b.copilotmd | success | copilot-nes-oct | 527ms | [XtabProvider]
+2025-11-15 11:46:27.463 [info] ccreq:fc3fe514.copilotmd | markdown
+2025-11-15 11:46:27.850 [info] ccreq:1edf4292.copilotmd | markdown
+2025-11-15 11:46:28.006 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:28.006 [info] request done: requestId: [78e3a98e-c319-4e96-9005-d5c74ca32235] model deployment ID: []
+2025-11-15 11:46:28.007 [info] ccreq:a0030757.copilotmd | success | copilot-nes-oct | 489ms | [XtabProvider]
+2025-11-15 11:46:28.647 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:28.647 [info] request done: requestId: [9fed6436-1c2a-4404-9721-7c90f32a9adb] model deployment ID: []
+2025-11-15 11:46:28.649 [info] ccreq:cb5e5683.copilotmd | success | copilot-nes-oct | 379ms | [XtabProvider]
+2025-11-15 11:46:28.831 [info] ccreq:d538ecf8.copilotmd | markdown
+2025-11-15 11:46:29.243 [info] ccreq:ca2d75d1.copilotmd | markdown
+2025-11-15 11:46:29.496 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:29.496 [info] request done: requestId: [4f8709ad-416a-4266-b9b4-0e13a5e363de] model deployment ID: []
+2025-11-15 11:46:29.497 [info] ccreq:f48becf6.copilotmd | success | copilot-nes-oct | 610ms | [XtabProvider]
+2025-11-15 11:46:30.222 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:30.222 [info] request done: requestId: [9d67baa1-2acf-47b5-ad7c-ca17d2d99cf3] model deployment ID: []
+2025-11-15 11:46:30.223 [info] ccreq:725ca48b.copilotmd | success | copilot-nes-oct | 447ms | [XtabProvider]
+2025-11-15 11:46:30.831 [info] ccreq:3b7de9ef.copilotmd | markdown
+2025-11-15 11:46:31.329 [info] request done: requestId: [4639c64e-1bbc-4b05-b664-a6475e5caf5b] model deployment ID: []
+2025-11-15 11:46:31.329 [info] ccreq:586c2033.copilotmd | unknown | copilot-nes-oct | 445ms | [XtabProvider]
+2025-11-15 11:46:31.749 [info] ccreq:7b578715.copilotmd | markdown
+2025-11-15 11:46:31.924 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:31.924 [info] request done: requestId: [ac6734d8-8ba2-4a36-bab4-7d81a6b9ac12] model deployment ID: []
+2025-11-15 11:46:31.925 [info] ccreq:d4c45e87.copilotmd | success | copilot-nes-oct | 547ms | [XtabProvider]
+2025-11-15 11:46:33.417 [info] ccreq:e9a7b8ad.copilotmd | markdown
+2025-11-15 11:46:33.598 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:33.598 [info] request done: requestId: [731e9ce9-21f3-410f-a527-32e3f3b7912f] model deployment ID: []
+2025-11-15 11:46:33.598 [info] ccreq:453abf9d.copilotmd | success | copilot-nes-oct | 523ms | [XtabProvider]
+2025-11-15 11:46:34.538 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:34.538 [info] request done: requestId: [a3982aec-76c2-44d8-a534-b72fc0f41b74] model deployment ID: []
+2025-11-15 11:46:34.539 [info] ccreq:4d29c2eb.copilotmd | success | copilot-nes-oct | 470ms | [XtabProvider]
+2025-11-15 11:46:34.540 [info] ccreq:ae60749c.copilotmd | markdown
+2025-11-15 11:46:35.540 [info] ccreq:0c7d7676.copilotmd | markdown
+2025-11-15 11:46:39.114 [info] request done: requestId: [8cc37d10-eec5-497a-bb28-6c600e81f627] model deployment ID: []
+2025-11-15 11:46:39.613 [info] ccreq:64b09c8a.copilotmd | markdown
+2025-11-15 11:46:39.738 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:39.738 [info] request done: requestId: [9ccdc518-2859-445d-868e-508981ea1d37] model deployment ID: []
+2025-11-15 11:46:39.740 [info] ccreq:8b6c5fac.copilotmd | success | copilot-nes-oct | 578ms | [XtabProvider]
+2025-11-15 11:46:39.974 [info] ccreq:9159d615.copilotmd | markdown
+2025-11-15 11:46:40.036 [info] ccreq:79491372.copilotmd | markdown
+2025-11-15 11:46:40.683 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:40.683 [info] request done: requestId: [1dacf58e-e6a0-427f-b3c6-0d190fce85fd] model deployment ID: []
+2025-11-15 11:46:40.683 [info] ccreq:0509670b.copilotmd | success | copilot-nes-oct | 464ms | [XtabProvider]
+2025-11-15 11:46:41.685 [info] ccreq:b862c86e.copilotmd | markdown
+2025-11-15 11:46:43.590 [info] ccreq:e1b987dd.copilotmd | markdown
+2025-11-15 11:46:43.792 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:43.792 [info] request done: requestId: [09029e34-d6bc-49cd-9c52-83ae688702a7] model deployment ID: []
+2025-11-15 11:46:43.793 [info] ccreq:af36c3c5.copilotmd | success | copilot-nes-oct | 556ms | [XtabProvider]
+2025-11-15 11:46:44.676 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:44.676 [info] request done: requestId: [2c064f7f-06b5-46f6-8406-b42d3cc61a12] model deployment ID: []
+2025-11-15 11:46:44.677 [info] ccreq:589f7b28.copilotmd | success | copilot-nes-oct | 417ms | [XtabProvider]
+2025-11-15 11:46:45.678 [info] ccreq:5bc9a4ee.copilotmd | markdown
+2025-11-15 11:46:47.083 [info] ccreq:b81adeb7.copilotmd | markdown
+2025-11-15 11:46:47.290 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:47.290 [info] request done: requestId: [0bdb47ae-0b02-4644-96ce-b275485359fb] model deployment ID: []
+2025-11-15 11:46:47.291 [info] ccreq:5af13730.copilotmd | success | copilot-nes-oct | 568ms | [XtabProvider]
+2025-11-15 11:46:48.106 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:48.106 [info] request done: requestId: [ca964612-045a-4047-8e9b-13331f14ca82] model deployment ID: []
+2025-11-15 11:46:48.106 [info] ccreq:306cc14f.copilotmd | success | copilot-nes-oct | 473ms | [XtabProvider]
+2025-11-15 11:46:48.264 [info] ccreq:c8dff223.copilotmd | markdown
+2025-11-15 11:46:48.652 [info] ccreq:5cef9536.copilotmd | markdown
+2025-11-15 11:46:48.812 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:48.812 [info] request done: requestId: [87e54f86-83c3-4ac6-9d48-bf7975e05601] model deployment ID: []
+2025-11-15 11:46:48.813 [info] ccreq:67af3823.copilotmd | success | copilot-nes-oct | 488ms | [XtabProvider]
+2025-11-15 11:46:49.523 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:49.523 [info] request done: requestId: [9dfa15e2-d053-4a90-a86e-4e43211c999f] model deployment ID: []
+2025-11-15 11:46:49.523 [info] ccreq:cf2ed9cd.copilotmd | success | copilot-nes-oct | 405ms | [XtabProvider]
+2025-11-15 11:46:49.928 [info] ccreq:f732337d.copilotmd | markdown
+2025-11-15 11:46:50.362 [info] ccreq:509c79e8.copilotmd | markdown
+2025-11-15 11:46:50.503 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:50.503 [info] request done: requestId: [1aef53f7-907b-43d4-be25-db62dd7b388a] model deployment ID: []
+2025-11-15 11:46:50.504 [info] ccreq:a2a5cc4d.copilotmd | success | copilot-nes-oct | 514ms | [XtabProvider]
+2025-11-15 11:46:51.317 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:51.317 [info] request done: requestId: [e322acb3-ba05-4d63-978e-27ab21c50399] model deployment ID: []
+2025-11-15 11:46:51.318 [info] ccreq:44e2ee83.copilotmd | success | copilot-nes-oct | 400ms | [XtabProvider]
+2025-11-15 11:46:52.319 [info] ccreq:2ae8ae39.copilotmd | markdown
+2025-11-15 11:46:53.843 [info] ccreq:a6a67bf8.copilotmd | markdown
+2025-11-15 11:46:54.077 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:54.077 [info] request done: requestId: [e610ee14-fd3f-4c8d-b682-0b309896e0e6] model deployment ID: []
+2025-11-15 11:46:54.077 [info] ccreq:b906f288.copilotmd | success | copilot-nes-oct | 570ms | [XtabProvider]
+2025-11-15 11:46:54.778 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:46:54.778 [info] request done: requestId: [048b379d-7766-423e-aab1-756dd1974e48] model deployment ID: []
+2025-11-15 11:46:54.778 [info] ccreq:c1e81b4d.copilotmd | success | copilot-nes-oct | 426ms | [XtabProvider]
+2025-11-15 11:46:54.779 [info] ccreq:c01e8b3d.copilotmd | markdown
+2025-11-15 11:46:55.779 [info] ccreq:a3a73dab.copilotmd | markdown
+2025-11-15 11:47:01.935 [info] ccreq:b20fa793.copilotmd | markdown
+2025-11-15 11:47:02.169 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:47:02.169 [info] request done: requestId: [094917f6-bdd7-4488-8a2d-957bdba76d2f] model deployment ID: []
+2025-11-15 11:47:02.170 [info] ccreq:a633e5a3.copilotmd | success | copilot-nes-oct | 572ms | [XtabProvider]
+2025-11-15 11:47:02.176 [info] ccreq:bf7d8abf.copilotmd | markdown
+2025-11-15 11:47:02.839 [info] ccreq:f390a569.copilotmd | markdown
+2025-11-15 11:47:02.971 [info] ccreq:ac78d3ed.copilotmd | markdown
+2025-11-15 11:47:03.085 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:47:03.085 [info] request done: requestId: [726dad05-0122-472a-866f-f6747342d963] model deployment ID: []
+2025-11-15 11:47:03.086 [info] ccreq:d50fc1da.copilotmd | success | copilot-nes-oct | 584ms | [XtabProvider]
+2025-11-15 11:47:03.575 [info] ccreq:cdcf4668.copilotmd | markdown
+2025-11-15 11:47:04.497 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:47:04.497 [info] request done: requestId: [d7b5b722-a373-4d4b-8364-14d5701dc748] model deployment ID: []
+2025-11-15 11:47:04.498 [info] ccreq:8c6fcc09.copilotmd | success | copilot-nes-oct | 388ms | [XtabProvider]
+2025-11-15 11:47:04.513 [info] ccreq:5cb41fc0.copilotmd | markdown
+2025-11-15 11:47:05.522 [info] ccreq:cc602e69.copilotmd | markdown
+2025-11-15 11:47:06.850 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:47:06.850 [info] request done: requestId: [4d961159-507b-4b5f-be81-5176d9deb3ca] model deployment ID: []
+2025-11-15 11:47:06.851 [info] ccreq:6a8420d9.copilotmd | success | copilot-nes-oct | 340ms | [XtabProvider]
+2025-11-15 11:47:06.851 [info] ccreq:41541af9.copilotmd | markdown
+2025-11-15 11:58:18.628 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:18.628 [info] request done: requestId: [99421c61-7533-4fd8-bbf3-8995bb36b447] model deployment ID: []
+2025-11-15 11:58:18.784 [info] ccreq:0c8a1040.copilotmd | success | copilot-nes-oct | 619ms | [XtabProvider]
+2025-11-15 11:58:19.784 [info] ccreq:a5e57214.copilotmd | markdown
+2025-11-15 11:58:22.769 [info] ccreq:4e5827a4.copilotmd | markdown
+2025-11-15 11:58:22.973 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:22.973 [info] request done: requestId: [127c25e5-30f7-4d99-85f5-6eb83ccd4ee4] model deployment ID: []
+2025-11-15 11:58:22.974 [info] ccreq:9df2c29f.copilotmd | success | copilot-nes-oct | 545ms | [XtabProvider]
+2025-11-15 11:58:27.843 [info] ccreq:79fd6250.copilotmd | markdown
+2025-11-15 11:58:28.922 [info] ccreq:0b95edb7.copilotmd | markdown
+2025-11-15 11:58:30.021 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:30.021 [info] request done: requestId: [3db882b1-40c1-4872-914f-ed85541e1f5f] model deployment ID: []
+2025-11-15 11:58:30.022 [info] ccreq:5f5be9c5.copilotmd | success | copilot-nes-oct | 391ms | [XtabProvider]
+2025-11-15 11:58:31.022 [info] ccreq:dba0c0f4.copilotmd | markdown
+2025-11-15 11:58:45.480 [info] ccreq:79dc3206.copilotmd | markdown
+2025-11-15 11:58:45.480 [info] request done: requestId: [19ffca2d-f357-43ea-b9b8-2924505c5a72] model deployment ID: []
+2025-11-15 11:58:45.551 [info] ccreq:5b15066b.copilotmd | unknown | copilot-nes-oct | 566ms | [XtabProvider]
+2025-11-15 11:58:46.062 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:46.062 [info] request done: requestId: [7421e943-cebd-4eb9-8dde-4be5ddbbfe3b] model deployment ID: []
+2025-11-15 11:58:46.063 [info] ccreq:44d7f6f1.copilotmd | success | copilot-nes-oct | 384ms | [XtabProvider]
+2025-11-15 11:58:47.064 [info] ccreq:3ea714ee.copilotmd | markdown
+2025-11-15 11:58:50.538 [info] ccreq:b0b5ecec.copilotmd | markdown
+2025-11-15 11:58:50.538 [info] request done: requestId: [a61d6b5e-d9e0-44fa-aa13-5c8df4bc038d] model deployment ID: []
+2025-11-15 11:58:50.539 [info] ccreq:dff0ec0a.copilotmd | unknown | copilot-nes-oct | 442ms | [XtabProvider]
+2025-11-15 11:58:51.113 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:51.113 [info] request done: requestId: [c6139929-f984-451f-8f4f-625bebb819fd] model deployment ID: []
+2025-11-15 11:58:51.113 [info] ccreq:207f9c15.copilotmd | success | copilot-nes-oct | 377ms | [XtabProvider]
+2025-11-15 11:58:52.114 [info] ccreq:551fca90.copilotmd | markdown
+2025-11-15 11:58:56.523 [info] Logged in as Velo1725
+2025-11-15 11:58:57.068 [info] Got Copilot token for Velo1725
+2025-11-15 11:58:57.069 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-15 11:58:57.083 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-15 11:58:57.549 [info] request done: requestId: [8e79b282-0358-4eb3-91b2-15f2d968c1f9] model deployment ID: []
+2025-11-15 11:58:57.552 [info] ccreq:0338b6bd.copilotmd | markdown
+2025-11-15 11:58:57.552 [info] ccreq:add72fc3.copilotmd | markdown
+2025-11-15 11:58:57.689 [info] Fetched model metadata in 604ms 45153300-c69b-4c6e-a3e0-6c7186f264fb
+2025-11-15 11:58:57.797 [info] ccreq:efd06d75.copilotmd | markdown
+2025-11-15 11:58:58.036 [info] ccreq:a9990da7.copilotmd | markdown
+2025-11-15 11:58:58.076 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:58.076 [info] request done: requestId: [a4c6d998-db6b-40e6-a1dc-bcc033b9f32a] model deployment ID: []
+2025-11-15 11:58:58.076 [info] ccreq:9a68b0ab.copilotmd | success | copilot-nes-oct | 325ms | [XtabProvider]
+2025-11-15 11:58:58.169 [info] Fetched auto model in 132ms.
+2025-11-15 11:58:58.242 [info] ccreq:ff87822a.copilotmd | markdown
+2025-11-15 11:58:58.894 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:58.894 [info] request done: requestId: [1e094887-af5a-4dc0-a651-e7320978d2a3] model deployment ID: []
+2025-11-15 11:58:58.895 [info] ccreq:c90c0a59.copilotmd | success | copilot-nes-oct | 409ms | [XtabProvider]
+2025-11-15 11:58:59.104 [info] ccreq:52998a86.copilotmd | markdown
+2025-11-15 11:58:59.734 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:58:59.735 [info] request done: requestId: [4a532dbc-f6b0-476d-8d7f-b93654a652f3] model deployment ID: []
+2025-11-15 11:58:59.736 [info] ccreq:5a19dc08.copilotmd | success | copilot-nes-oct | 387ms | [XtabProvider]
+2025-11-15 11:59:00.445 [info] ccreq:579934cb.copilotmd | markdown
+2025-11-15 11:59:01.208 [info] ccreq:45e65fcf.copilotmd | markdown
+2025-11-15 11:59:02.123 [info] ccreq:65104c9e.copilotmd | markdown
+2025-11-15 11:59:03.140 [info] ccreq:d8347c87.copilotmd | markdown
+2025-11-15 11:59:04.584 [info] ccreq:5a69104d.copilotmd | markdown
+2025-11-15 11:59:06.054 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:06.054 [info] request done: requestId: [bcb6b0a8-bb31-42ec-b872-e137bb69e373] model deployment ID: []
+2025-11-15 11:59:06.054 [info] ccreq:f430d294.copilotmd | success | copilot-nes-oct | 327ms | [XtabProvider]
+2025-11-15 11:59:06.495 [info] ccreq:67cebcc6.copilotmd | markdown
+2025-11-15 11:59:06.976 [info] ccreq:1e0706fe.copilotmd | markdown
+2025-11-15 11:59:07.103 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:07.104 [info] request done: requestId: [eacf5a73-d8d9-4fa0-8941-6f9b83c7e92b] model deployment ID: []
+2025-11-15 11:59:07.104 [info] ccreq:c79cd182.copilotmd | success | copilot-nes-oct | 405ms | [XtabProvider]
+2025-11-15 11:59:07.188 [info] ccreq:f2bbd437.copilotmd | markdown
+2025-11-15 11:59:08.243 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:08.243 [info] request done: requestId: [1e5cfae5-1c0d-4224-8121-9279425b41c4] model deployment ID: []
+2025-11-15 11:59:08.244 [info] ccreq:f5faa550.copilotmd | success | copilot-nes-oct | 322ms | [XtabProvider]
+2025-11-15 11:59:08.248 [info] ccreq:880f6098.copilotmd | markdown
+2025-11-15 11:59:08.865 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:08.865 [info] request done: requestId: [85e73355-7a79-43ee-b03c-4e74eaf9b1d9] model deployment ID: []
+2025-11-15 11:59:08.866 [info] ccreq:9dc5ad04.copilotmd | success | copilot-nes-oct | 419ms | [XtabProvider]
+2025-11-15 11:59:09.867 [info] ccreq:b99c56df.copilotmd | markdown
+2025-11-15 11:59:14.496 [info] ccreq:d29f2785.copilotmd | markdown
+2025-11-15 11:59:21.528 [info] ccreq:5e5afc41.copilotmd | markdown
+2025-11-15 11:59:21.528 [info] request done: requestId: [07134f70-604b-4c21-b98b-10529e4feb59] model deployment ID: []
+2025-11-15 11:59:21.528 [info] ccreq:efa92341.copilotmd | unknown | copilot-nes-oct | 401ms | [XtabProvider]
+2025-11-15 11:59:22.124 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:22.124 [info] request done: requestId: [0e24c23f-bad4-4456-8dd4-63a6971355ee] model deployment ID: []
+2025-11-15 11:59:22.125 [info] ccreq:d2fe9550.copilotmd | success | copilot-nes-oct | 398ms | [XtabProvider]
+2025-11-15 11:59:23.126 [info] ccreq:b7e0c6c8.copilotmd | markdown
+2025-11-15 11:59:26.313 [info] message 0 returned. finish reason: [stop]
+2025-11-15 11:59:26.313 [info] request done: requestId: [130e8f98-4ec6-4785-9d9e-671510c8bbb7] model deployment ID: []
+2025-11-15 11:59:26.314 [info] ccreq:5fca6c36.copilotmd | success | copilot-nes-oct | 307ms | [XtabProvider]
+2025-11-15 11:59:27.314 [info] ccreq:cec54020.copilotmd | markdown
+2025-11-15 11:59:31.948 [info] ccreq:7571edb1.copilotmd | markdown
+2025-11-15 11:59:32.769 [info] ccreq:c5d2fb9e.copilotmd | markdown
+2025-11-15 12:00:21.920 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:21.920 [info] request done: requestId: [5817ac94-66c4-4d42-8fe2-a9423c9edeed] model deployment ID: []
+2025-11-15 12:00:22.025 [info] ccreq:4e0c930d.copilotmd | success | copilot-nes-oct | 646ms | [XtabProvider]
+2025-11-15 12:00:22.026 [info] ccreq:0356e25e.copilotmd | markdown
+2025-11-15 12:00:22.026 [info] ccreq:87cbc19b.copilotmd | markdown
+2025-11-15 12:00:22.665 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:22.665 [info] request done: requestId: [4671ef86-ff86-448e-a39a-35e29dbd2eed] model deployment ID: []
+2025-11-15 12:00:22.665 [info] ccreq:51e78e17.copilotmd | success | copilot-nes-oct | 439ms | [XtabProvider]
+2025-11-15 12:00:23.110 [info] ccreq:7cd0476e.copilotmd | markdown
+2025-11-15 12:00:23.449 [info] ccreq:0de5228b.copilotmd | markdown
+2025-11-15 12:00:24.300 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:24.300 [info] request done: requestId: [4964ce23-6827-4055-a1e1-b152a5139f50] model deployment ID: []
+2025-11-15 12:00:24.301 [info] ccreq:63e5fb9d.copilotmd | success | copilot-nes-oct | 491ms | [XtabProvider]
+2025-11-15 12:00:25.303 [info] ccreq:e36fdaab.copilotmd | markdown
+2025-11-15 12:00:25.935 [info] ccreq:8c8a778b.copilotmd | markdown
+2025-11-15 12:00:25.940 [info] request done: requestId: [574f4156-0bb5-4e36-b92e-305d9298f4a5] model deployment ID: []
+2025-11-15 12:00:25.947 [info] ccreq:e4b56ea3.copilotmd | markdown
+2025-11-15 12:00:26.521 [info] ccreq:609bc8b2.copilotmd | markdown
+2025-11-15 12:00:26.698 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:26.698 [info] request done: requestId: [abc5d95d-7bfb-49c8-8283-01e277deae0e] model deployment ID: []
+2025-11-15 12:00:26.699 [info] ccreq:e51a142f.copilotmd | success | copilot-nes-oct | 534ms | [XtabProvider]
+2025-11-15 12:00:27.536 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:27.537 [info] request done: requestId: [4d72d9ba-2e3c-4fb3-a474-2e2cc6c08bc8] model deployment ID: []
+2025-11-15 12:00:27.537 [info] ccreq:d57124d0.copilotmd | success | copilot-nes-oct | 456ms | [XtabProvider]
+2025-11-15 12:00:27.744 [info] ccreq:01f08ff8.copilotmd | markdown
+2025-11-15 12:00:28.453 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:28.453 [info] request done: requestId: [6166f69b-2e40-4952-891b-b564b33337a9] model deployment ID: []
+2025-11-15 12:00:28.454 [info] ccreq:7fb917e3.copilotmd | success | copilot-nes-oct | 493ms | [XtabProvider]
+2025-11-15 12:00:29.455 [info] ccreq:74a2a023.copilotmd | markdown
+2025-11-15 12:00:44.856 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:44.856 [info] request done: requestId: [edddedaf-7864-47f5-8131-eb07c7c4d224] model deployment ID: []
+2025-11-15 12:00:45.018 [info] ccreq:7dfec519.copilotmd | success | copilot-nes-oct | 657ms | [XtabProvider]
+2025-11-15 12:00:45.019 [info] ccreq:906688d6.copilotmd | markdown
+2025-11-15 12:00:46.041 [info] ccreq:5f6f2375.copilotmd | markdown
+2025-11-15 12:00:50.792 [info] ccreq:c1b769eb.copilotmd | markdown
+2025-11-15 12:00:50.966 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:50.966 [info] request done: requestId: [6dbf08db-1e5a-4216-92c9-5984c197e2a8] model deployment ID: []
+2025-11-15 12:00:50.967 [info] ccreq:111100c6.copilotmd | success | copilot-nes-oct | 521ms | [XtabProvider]
+2025-11-15 12:00:51.526 [info] ccreq:dd251b1b.copilotmd | markdown
+2025-11-15 12:00:53.659 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:53.659 [info] request done: requestId: [0200f515-bb58-4207-889f-620d319070ff] model deployment ID: []
+2025-11-15 12:00:53.659 [info] ccreq:60f52e48.copilotmd | success | copilot-nes-oct | 437ms | [XtabProvider]
+2025-11-15 12:00:53.746 [info] ccreq:bc984db7.copilotmd | markdown
+2025-11-15 12:00:54.363 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:00:54.363 [info] request done: requestId: [aed8377b-5c5b-4347-aed4-10cd732c1730] model deployment ID: []
+2025-11-15 12:00:54.364 [info] ccreq:9acce115.copilotmd | success | copilot-nes-oct | 392ms | [XtabProvider]
+2025-11-15 12:00:54.430 [info] ccreq:b9662911.copilotmd | markdown
+2025-11-15 12:08:16.597 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:16.597 [info] request done: requestId: [5841ce05-ae47-4d14-97da-1d99aed5f944] model deployment ID: []
+2025-11-15 12:08:16.795 [info] ccreq:8d4d88ad.copilotmd | success | copilot-nes-oct | 651ms | [XtabProvider]
+2025-11-15 12:08:16.865 [info] ccreq:952ccf4a.copilotmd | markdown
+2025-11-15 12:08:17.277 [info] ccreq:dc0cb9ac.copilotmd | markdown
+2025-11-15 12:08:18.037 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:18.037 [info] request done: requestId: [50f1eb14-15df-4569-8422-35adb0927c3a] model deployment ID: []
+2025-11-15 12:08:18.038 [info] ccreq:ae682667.copilotmd | success | copilot-nes-oct | 545ms | [XtabProvider]
+2025-11-15 12:08:18.740 [info] ccreq:c79e5be9.copilotmd | markdown
+2025-11-15 12:08:19.505 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:19.505 [info] request done: requestId: [15b53cb3-ee7a-402e-8beb-295586a9be82] model deployment ID: []
+2025-11-15 12:08:19.505 [info] ccreq:e1202605.copilotmd | success | copilot-nes-oct | 549ms | [XtabProvider]
+2025-11-15 12:08:19.506 [info] ccreq:efcb27a3.copilotmd | markdown
+2025-11-15 12:08:20.341 [info] ccreq:5dcf1d94.copilotmd | markdown
+2025-11-15 12:08:21.354 [info] ccreq:830fee4b.copilotmd | markdown
+2025-11-15 12:08:25.572 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:25.572 [info] request done: requestId: [79c373b7-1ec4-4589-a3bd-f6e883aeb424] model deployment ID: []
+2025-11-15 12:08:25.573 [info] ccreq:0b2f1097.copilotmd | success | copilot-nes-oct | 539ms | [XtabProvider]
+2025-11-15 12:08:26.574 [info] ccreq:6006b08c.copilotmd | markdown
+2025-11-15 12:08:49.078 [info] request done: requestId: [53da28d7-0930-4d5d-94a4-5afa583f6b22] model deployment ID: []
+2025-11-15 12:08:49.727 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:49.727 [info] request done: requestId: [f649a065-3059-402e-b946-b998942da5ff] model deployment ID: []
+2025-11-15 12:08:49.728 [info] ccreq:ad0255f6.copilotmd | success | copilot-nes-oct | 451ms | [XtabProvider]
+2025-11-15 12:08:50.729 [info] ccreq:a3d4a630.copilotmd | markdown
+2025-11-15 12:08:51.488 [info] ccreq:1cebd676.copilotmd | markdown
+2025-11-15 12:08:52.073 [info] ccreq:cac1c278.copilotmd | markdown
+2025-11-15 12:08:52.976 [info] ccreq:5a385ce3.copilotmd | markdown
+2025-11-15 12:08:53.104 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:53.104 [info] request done: requestId: [2cb98e62-cfa1-43a0-805a-e9eb19626bff] model deployment ID: []
+2025-11-15 12:08:53.105 [info] ccreq:c6db0e30.copilotmd | success | copilot-nes-oct | 552ms | [XtabProvider]
+2025-11-15 12:08:54.345 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:08:54.345 [info] request done: requestId: [d3fe796c-0c95-45a4-9c2b-74f91060e0fc] model deployment ID: []
+2025-11-15 12:08:54.345 [info] ccreq:c19af8fd.copilotmd | success | copilot-nes-oct | 462ms | [XtabProvider]
+2025-11-15 12:08:55.345 [info] ccreq:7cee1058.copilotmd | markdown
+2025-11-15 12:14:16.502 [info] ccreq:d8eeffe4.copilotmd | markdown
+2025-11-15 12:14:16.673 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:16.673 [info] request done: requestId: [adfce62e-97b8-4085-980d-bd2ac1112abf] model deployment ID: []
+2025-11-15 12:14:16.775 [info] ccreq:c04fe626.copilotmd | success | copilot-nes-oct | 620ms | [XtabProvider]
+2025-11-15 12:14:16.892 [info] ccreq:101b1270.copilotmd | markdown
+2025-11-15 12:14:16.968 [info] ccreq:d25ef20e.copilotmd | markdown
+2025-11-15 12:14:17.040 [info] ccreq:97b7e8fc.copilotmd | markdown
+2025-11-15 12:14:17.107 [info] ccreq:77d78e91.copilotmd | markdown
+2025-11-15 12:14:17.210 [info] ccreq:396bbc8e.copilotmd | markdown
+2025-11-15 12:14:17.675 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:17.675 [info] request done: requestId: [e657d9d8-81c7-44dd-8c20-9235e0e3743e] model deployment ID: []
+2025-11-15 12:14:17.676 [info] ccreq:6429fd66.copilotmd | success | copilot-nes-oct | 350ms | [XtabProvider]
+2025-11-15 12:14:17.677 [info] ccreq:e65e77db.copilotmd | markdown
+2025-11-15 12:14:17.677 [info] ccreq:db83586d.copilotmd | markdown
+2025-11-15 12:14:18.360 [info] ccreq:03ddf841.copilotmd | markdown
+2025-11-15 12:14:18.360 [info] request done: requestId: [6c06e6c2-5117-46a1-9986-0758df5a3bf2] model deployment ID: []
+2025-11-15 12:14:19.413 [info] request done: requestId: [f11f7883-bbdd-45f8-b6ac-56571b576a32] model deployment ID: []
+2025-11-15 12:14:19.905 [info] ccreq:b194d60a.copilotmd | markdown
+2025-11-15 12:14:20.056 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:20.057 [info] request done: requestId: [240a207e-5248-402a-8097-340f95b7121c] model deployment ID: []
+2025-11-15 12:14:20.057 [info] ccreq:2c04b77b.copilotmd | success | copilot-nes-oct | 445ms | [XtabProvider]
+2025-11-15 12:14:21.414 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:21.414 [info] request done: requestId: [ac2bdf0f-6d66-44fe-a405-f33611f86ac5] model deployment ID: []
+2025-11-15 12:14:21.416 [info] ccreq:91041aa5.copilotmd | success | copilot-nes-oct | 391ms | [XtabProvider]
+2025-11-15 12:14:22.339 [info] ccreq:b29f126c.copilotmd | markdown
+2025-11-15 12:14:22.861 [info] ccreq:5d636234.copilotmd | markdown
+2025-11-15 12:14:24.229 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:24.229 [info] request done: requestId: [451d3c2f-e69b-44f0-aca9-f2a0dbd0cb52] model deployment ID: []
+2025-11-15 12:14:24.230 [info] ccreq:aa5d109f.copilotmd | success | copilot-nes-oct | 1166ms | [XtabProvider]
+2025-11-15 12:14:25.231 [info] ccreq:13bfe5ea.copilotmd | markdown
+2025-11-15 12:14:45.235 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:45.235 [info] request done: requestId: [69107719-5970-4261-b16d-a9c84b0413d6] model deployment ID: []
+2025-11-15 12:14:45.323 [info] ccreq:56a6a4a0.copilotmd | success | copilot-nes-oct | 542ms | [XtabProvider]
+2025-11-15 12:14:45.325 [info] ccreq:7dff66bb.copilotmd | markdown
+2025-11-15 12:14:45.325 [info] ccreq:cab3cf86.copilotmd | markdown
+2025-11-15 12:14:45.858 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:45.858 [info] request done: requestId: [9ac116c7-2057-4d64-82bc-db426b262efe] model deployment ID: []
+2025-11-15 12:14:45.858 [info] ccreq:e8c44793.copilotmd | success | copilot-nes-oct | 373ms | [XtabProvider]
+2025-11-15 12:14:45.860 [info] ccreq:49cde224.copilotmd | markdown
+2025-11-15 12:14:46.442 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:46.442 [info] request done: requestId: [134593d8-567b-4155-aa85-143a22263229] model deployment ID: []
+2025-11-15 12:14:46.443 [info] ccreq:f03345e4.copilotmd | success | copilot-nes-oct | 422ms | [XtabProvider]
+2025-11-15 12:14:47.174 [info] ccreq:6025f448.copilotmd | markdown
+2025-11-15 12:14:47.711 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:47.711 [info] request done: requestId: [7ca76825-9043-473d-9f4c-8d144c65828f] model deployment ID: []
+2025-11-15 12:14:47.712 [info] ccreq:e6d1dfa6.copilotmd | success | copilot-nes-oct | 373ms | [XtabProvider]
+2025-11-15 12:14:47.773 [info] ccreq:83bdc9d8.copilotmd | markdown
+2025-11-15 12:14:48.288 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:48.288 [info] request done: requestId: [561395d4-146c-453e-a5ed-c3502340f8e8] model deployment ID: []
+2025-11-15 12:14:48.289 [info] ccreq:dcb37bb0.copilotmd | success | copilot-nes-oct | 345ms | [XtabProvider]
+2025-11-15 12:14:49.290 [info] ccreq:30e7d728.copilotmd | markdown
+2025-11-15 12:14:49.866 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:49.866 [info] request done: requestId: [a49a9ddb-57f4-46a9-9d57-1dd87e08cfac] model deployment ID: []
+2025-11-15 12:14:49.866 [info] ccreq:71ce4e58.copilotmd | success | copilot-nes-oct | 263ms | [XtabProvider]
+2025-11-15 12:14:49.891 [info] ccreq:cd5c299e.copilotmd | markdown
+2025-11-15 12:14:50.458 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:50.458 [info] request done: requestId: [d7879b56-52cc-4413-be33-007da0dae988] model deployment ID: []
+2025-11-15 12:14:50.459 [info] ccreq:edb65427.copilotmd | success | copilot-nes-oct | 398ms | [XtabProvider]
+2025-11-15 12:14:50.459 [info] ccreq:cb2496d5.copilotmd | markdown
+2025-11-15 12:14:51.240 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:51.240 [info] request done: requestId: [6f9e534c-db11-4966-95a0-27a8f7430832] model deployment ID: []
+2025-11-15 12:14:51.241 [info] ccreq:946def43.copilotmd | success | copilot-nes-oct | 573ms | [XtabProvider]
+2025-11-15 12:14:52.242 [info] ccreq:579700bf.copilotmd | markdown
+2025-11-15 12:14:56.074 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:56.074 [info] request done: requestId: [cc6e9c8d-a763-4b44-ac3d-d548ea1cd8c7] model deployment ID: []
+2025-11-15 12:14:56.074 [info] ccreq:c095d284.copilotmd | success | copilot-nes-oct | 393ms | [XtabProvider]
+2025-11-15 12:14:56.575 [info] ccreq:55c62832.copilotmd | markdown
+2025-11-15 12:14:57.120 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:57.120 [info] request done: requestId: [6df013f1-98b9-42cc-a03b-1eda584e9afc] model deployment ID: []
+2025-11-15 12:14:57.121 [info] ccreq:90418bb5.copilotmd | success | copilot-nes-oct | 374ms | [XtabProvider]
+2025-11-15 12:14:58.122 [info] ccreq:b635d444.copilotmd | markdown
+2025-11-15 12:14:59.579 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:14:59.579 [info] request done: requestId: [e99d4078-d93d-4bb1-b596-7fb112d819d0] model deployment ID: []
+2025-11-15 12:14:59.580 [info] ccreq:29c3c34c.copilotmd | success | copilot-nes-oct | 469ms | [XtabProvider]
+2025-11-15 12:15:00.362 [info] ccreq:a3f6c283.copilotmd | markdown
+2025-11-15 12:15:19.045 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:19.045 [info] request done: requestId: [efff6289-92fc-47f1-93cd-e08e3123fbf5] model deployment ID: []
+2025-11-15 12:15:19.102 [info] ccreq:5c75373a.copilotmd | success | copilot-nes-oct | 466ms | [XtabProvider]
+2025-11-15 12:15:19.355 [info] ccreq:e528b970.copilotmd | markdown
+2025-11-15 12:15:19.886 [info] ccreq:d34d3f41.copilotmd | markdown
+2025-11-15 12:15:20.185 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:20.185 [info] request done: requestId: [32ed7e49-5c25-4e64-84e2-4419023c6343] model deployment ID: []
+2025-11-15 12:15:20.186 [info] ccreq:3794947f.copilotmd | success | copilot-nes-oct | 636ms | [XtabProvider]
+2025-11-15 12:15:28.305 [info] ccreq:1731aaa0.copilotmd | markdown
+2025-11-15 12:15:28.606 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:28.606 [info] request done: requestId: [758327f9-bbc4-4140-8afa-42ee390017c1] model deployment ID: []
+2025-11-15 12:15:28.607 [info] ccreq:120e32bf.copilotmd | success | copilot-nes-oct | 642ms | [XtabProvider]
+2025-11-15 12:15:29.924 [info] ccreq:e7c0a7b2.copilotmd | markdown
+2025-11-15 12:15:30.928 [info] ccreq:d23bd213.copilotmd | markdown
+2025-11-15 12:15:36.629 [info] ccreq:0c5ab558.copilotmd | markdown
+2025-11-15 12:15:38.957 [info] ccreq:e3b363f8.copilotmd | markdown
+2025-11-15 12:15:39.200 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:39.200 [info] request done: requestId: [f2bd7065-b18a-4bdc-9560-b82fd660e7d2] model deployment ID: []
+2025-11-15 12:15:39.201 [info] ccreq:f50ba9cf.copilotmd | success | copilot-nes-oct | 533ms | [XtabProvider]
+2025-11-15 12:15:40.315 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:40.315 [info] request done: requestId: [2562f5f4-dca8-4b59-9d29-eb2ed1e3e511] model deployment ID: []
+2025-11-15 12:15:40.316 [info] ccreq:9f661352.copilotmd | success | copilot-nes-oct | 526ms | [XtabProvider]
+2025-11-15 12:15:41.258 [info] ccreq:15523164.copilotmd | markdown
+2025-11-15 12:15:41.865 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:41.865 [info] request done: requestId: [2cc05649-f592-45ae-a00b-37bc7a5b3412] model deployment ID: []
+2025-11-15 12:15:41.866 [info] ccreq:07c0e388.copilotmd | success | copilot-nes-oct | 398ms | [XtabProvider]
+2025-11-15 12:15:41.889 [info] ccreq:d232ed38.copilotmd | markdown
+2025-11-15 12:15:42.432 [info] ccreq:cff2071c.copilotmd | markdown
+2025-11-15 12:15:42.726 [info] message 0 returned. finish reason: [stop]
+2025-11-15 12:15:42.726 [info] request done: requestId: [ca4de01b-01e4-4acb-b62c-1c1b20786870] model deployment ID: []
+2025-11-15 12:15:42.727 [info] ccreq:ac459e4a.copilotmd | success | copilot-nes-oct | 631ms | [XtabProvider]
+2025-11-15 12:15:44.888 [info] ccreq:bd3a9b82.copilotmd | markdown
+2025-11-15 12:15:45.473 [info] ccreq:4b4f88c1.copilotmd | markdown

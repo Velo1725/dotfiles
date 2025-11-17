@@ -1,0 +1,5 @@
+2025-11-11 22:45:21.156 [info] update#setState idle
+2025-11-11 22:45:51.141 [info] update#setState checking for updates
+2025-11-11 22:45:51.178 [info] update#setState idle
+2025-11-11 22:45:52.073 [info] Extension host with pid 96080 exited with code: 0, signal: unknown.
+2025-11-11 22:45:52.142 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 96053]: crashed with code 15 and reason 'killed'

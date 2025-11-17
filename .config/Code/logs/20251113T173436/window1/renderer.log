@@ -1,0 +1,15 @@
+2025-11-13 17:34:38.194 [info] Started local extension host with pid 2471.
+2025-11-13 17:34:39.026 [error] Extension 'ms-python.vscode-python-envs' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): terminalShellEnv, terminalDataWriteEvent
+product.json (WINS): terminalShellEnv
+2025-11-13 17:34:39.280 [warning] [redhat.java]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-11-13 17:34:39.282 [warning] [twxs.cmake]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2025-11-13 17:34:41.250 [error] [Extension Host] (node:2471) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-11-13 17:34:42.002 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-13 17:34:42.034 [error] [Extension Host] (node:2471) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2025-11-13 17:34:42.917 [info] [perf] Render performance baseline is 29ms
+2025-11-13 17:34:44.781 [error] [Extension Host] (node:2471) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-11-13 17:34:45.033 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-13 17:34:46.303 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-13 17:38:13.581 [error] An unknown error occurred. Please consult the log for more details.

@@ -1,0 +1,56 @@
+2025-11-15 11:39:15.052 [info] [2025-11-15 10:39:15.051] [         13ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/cc3d7abaa253492eb15bd53ee0634c0b] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:39:15.052 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:40:51.995 [info] [2025-11-15 10:40:51.995] [          8ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/0039c78411024a9cbaeb0dc72b47b0e6] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:40:51.995 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:40:58.469 [info] [2025-11-15 10:40:58.469] [          8ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/c9f4a898501344dbae7415982162879a] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:40:58.469 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:41:53.863 [info] [2025-11-15 10:41:53.863] [          9ms] [/home/velo/.dotnet/symbolcache] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:41:53.863 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:42:00.294 [info] [2025-11-15 10:42:00.294] [          8ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/a75833a6a1394ce6be9cfe40b2f66414] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:42:00.294 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:45:42.510 [info] [2025-11-15 10:45:42.510] [         10ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/310e51ee089241e38e4e76aa98e6fa25] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:45:42.510 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 11:59:46.812 [info] [2025-11-15 10:59:46.812] [         11ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/1538dbf9e3a843bdafe4dc670f4f3f3d] git rev-parse --show-toplevel • FAILED
+2025-11-15 11:59:46.812 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 12:00:40.574 [info] [2025-11-15 11:00:40.574] [          9ms] [/tmp/MetadataAsSource/7570637115674da0a6757fc32c3eccbe/DecompilationMetadataAsSourceFileProvider/92952730dd4a41b2a1c697d32fbd72d6] git rev-parse --show-toplevel • FAILED
+2025-11-15 12:00:40.574 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-11-15 12:22:52.656 [info] [2025-11-15 11:22:52.656] [         17ms] [/home/velo/DTU/Semester-5/RoboRally] git for-each-ref --format=%1E%(HEAD)%1D%(refname)%1D%(upstream)%1D%(upstream:track)%1D%(objectname)%1D%(committerdate:iso8601)%1D%(worktreepath)%1D refs/heads/ refs/remotes/ • FAILED
+2025-11-15 12:22:52.656 [info] 
+Canceled: Operation cancelled; command=/usr/bin/git -c core.quotepath=false -c color.ui=false for-each-ref --format=%1E%(HEAD)%1D%(refname)%1D%(upstream)%1D%(upstream:track)%1D%(objectname)%1D%(committerdate:iso8601)%1D%(worktreepath)%1D refs/heads/ refs/remotes/
+
+2025-11-15 12:22:52.679 [info] [2025-11-15 11:22:52.679] [         22ms] [/home/velo/DTU/Semester-5/RoboRally] git for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/ • FAILED
+2025-11-15 12:22:52.679 [info] 
+Canceled: Operation cancelled; command=/usr/bin/git -c core.quotepath=false -c color.ui=false for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/
+
+2025-11-15 12:22:52.713 [info] [2025-11-15 11:22:52.713] [         18ms] [/home/velo/DTU/Semester-5/RoboRally] git for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/ • FAILED
+2025-11-15 12:22:52.713 [info] 
+Canceled: Operation cancelled; command=/usr/bin/git -c core.quotepath=false -c color.ui=false for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/
+
+2025-11-15 12:22:52.723 [info] [2025-11-15 11:22:52.723] [          9ms] [/home/velo/DTU/Semester-5/RoboRally] git for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/ • FAILED
+2025-11-15 12:22:52.723 [info] 
+Canceled: Operation cancelled; command=/usr/bin/git -c core.quotepath=false -c color.ui=false for-each-ref --format=%1E%(refname)%1D%(objectname)%1D%(*objectname)%1D%(creatordate:iso8601)%1D%(authordate:iso8601)%1D%(subject)%1D refs/tags/
+

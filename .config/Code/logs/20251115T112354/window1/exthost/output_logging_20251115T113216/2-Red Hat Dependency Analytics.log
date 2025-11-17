@@ -1,0 +1,16 @@
+INFO 15/11/2025, 11:32:18: starting RHDA extension 0.10.1
+INFO 15/11/2025, 11:33:58: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api/Dockerfile"
+WARN 15/11/2025, 11:33:58: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 15/11/2025, 11:33:58: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api/Dockerfile"
+INFO 15/11/2025, 11:34:19: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"
+WARN 15/11/2025, 11:34:19: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 15/11/2025, 11:34:19: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"
+INFO 15/11/2025, 11:34:38: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/db/Dockerfile"
+WARN 15/11/2025, 11:34:38: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 15/11/2025, 11:34:38: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/db/Dockerfile"
+INFO 15/11/2025, 11:34:52: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/Dockerfile"
+WARN 15/11/2025, 11:34:52: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 15/11/2025, 11:34:52: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/Dockerfile"
+INFO 15/11/2025, 11:35:30: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/package.json"
+WARN 15/11/2025, 11:35:30: component analysis error: npm is not accessible. Please ensure it is installed via npm, corepack, or your version manager.
+INFO 15/11/2025, 11:35:30: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/package.json"

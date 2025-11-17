@@ -1,0 +1,13 @@
+2025-11-13T15:17:37.474Z - info: [ui] [AppStore] loading 1 repositories from store
+2025-11-13T15:17:37.481Z - info: [ui] [AppStore] found account: Velo1725 (Elias Storm Vedel Jørgensen)
+2025-11-13T15:17:37.700Z - info: [ui] launching: 3.4.13-linux1 (Linux 6.17.7-3-cachyos)
+2025-11-13T15:17:37.700Z - info: [ui] execPath: '/opt/github-desktop/github-desktop'
+2025-11-13T15:17:37.967Z - info: [ui] Subscribed 'Velo1725' to Alive channel
+2025-11-13T15:17:38.135Z - info: [ui] Stats reported.
+2025-11-13T15:17:48.906Z - info: [ui] credential-helper: found GitHub credential for https://github.com/ in store
+2025-11-13T15:17:49.510Z - info: [ui] credential-helper: found GitHub credential for https://github.com/ in store
+2025-11-13T15:19:09.225Z - info: [ui] credential-helper: found GitHub credential for https://github.com/ in store
+2025-11-13T15:19:10.325Z - info: [ui] Executing clone: git -c init.defaultBranch=main clone --recursive --progress -- https://github.com/GustavPetersen/RoboRally.git /home/velo/DTU/Semester-5/RoboRally (took 1.296s)
+2025-11-13T15:19:10.332Z - info: [ui] [AppStore] adding repository at /home/velo/DTU/Semester-5/RoboRally to store
+2025-11-13T15:19:10.425Z - info: [ui] [BranchPruner] Last prune took place 2 minutes ago - skipping
+2025-11-13T15:19:10.635Z - info: [ui] [BranchPruner] No branches to prune.

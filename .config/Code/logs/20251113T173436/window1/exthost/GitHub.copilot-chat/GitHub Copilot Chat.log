@@ -1,0 +1,37 @@
+2025-11-13 17:34:46.322 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-13 17:34:46.322 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-13 17:34:46.322 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-13 17:34:46.322 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-13 17:34:46.322 [info] Using the Electron fetcher.
+2025-11-13 17:34:46.481 [info] Logged in as Velo1725
+2025-11-13 17:34:46.765 [info] Got Copilot token for Velo1725
+2025-11-13 17:34:46.765 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-13 17:34:46.776 [info] activationBlocker from 'languageModelAccess' took for 549ms
+2025-11-13 17:34:46.842 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-13 17:34:46.842 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-13 17:34:46.848 [info] Registering default platform agent...
+2025-11-13 17:34:46.849 [info] activationBlocker from 'conversationFeature' took for 627ms
+2025-11-13 17:34:46.878 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-13 17:34:47.184 [info] Fetched model metadata in 942ms 6fe3c79d-9dea-4ace-bff1-072da095fbe9
+2025-11-13 17:34:47.272 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-13 17:34:47.272 [info] ccreq:77644612.copilotmd | markdown
+2025-11-13 17:34:47.442 [info] Fetched auto model in 167ms.
+2025-11-13 17:35:03.951 [info] message 0 returned. finish reason: [stop]
+2025-11-13 17:35:03.951 [info] request done: requestId: [7f08812d-a5c6-494b-8789-c36f6636354b] model deployment ID: []
+2025-11-13 17:35:04.034 [info] ccreq:9b88d91c.copilotmd | success | copilot-nes-oct | 869ms | [XtabProvider]
+2025-11-13 17:35:04.370 [info] ccreq:7acb6bf8.copilotmd | markdown
+2025-11-13 17:35:04.994 [info] message 0 returned. finish reason: [stop]
+2025-11-13 17:35:04.994 [info] request done: requestId: [9daf6be3-af2f-4e1f-a39c-b5ab22f3f424] model deployment ID: []
+2025-11-13 17:35:04.995 [info] ccreq:e477f676.copilotmd | success | copilot-nes-oct | 410ms | [XtabProvider]
+2025-11-13 17:35:04.996 [info] ccreq:e01c9099.copilotmd | markdown
+2025-11-13 18:34:41.628 [info] Logged in as Velo1725
+2025-11-13 18:34:41.929 [info] Got Copilot token for Velo1725
+2025-11-13 18:34:41.929 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-13 18:34:41.939 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-13 18:34:42.356 [info] Fetched model metadata in 416ms 1e1d8464-3fe9-482a-9557-7eff7c685ccc
+2025-11-13 18:34:42.375 [info] message 0 returned. finish reason: [stop]
+2025-11-13 18:34:42.375 [info] request done: requestId: [9ec1145a-8a84-4ae2-9ca3-89f897a02cc5] model deployment ID: []
+2025-11-13 18:34:42.442 [info] ccreq:f56d666a.copilotmd | markdown
+2025-11-13 18:34:42.504 [info] ccreq:71faeccb.copilotmd | success | copilot-nes-oct | 879ms | [XtabProvider]
+2025-11-13 18:34:42.550 [info] Fetched auto model in 108ms.
+2025-11-13 18:34:43.505 [info] ccreq:fa28a5e7.copilotmd | markdown

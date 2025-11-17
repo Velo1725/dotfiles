@@ -1,0 +1,8 @@
+2025-11-11 20:48:29.041 [info] update#setState idle
+2025-11-11 20:48:59.042 [info] update#setState checking for updates
+2025-11-11 20:48:59.228 [info] update#setState idle
+2025-11-11 20:52:02.608 [info] Extension host with pid 74236 exited with code: 0, signal: unknown.
+2025-11-11 20:58:17.278 [info] Extension host with pid 75217 exited with code: 0, signal: unknown.
+2025-11-11 20:58:17.317 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 75204]: crashed with code 15 and reason 'killed'
+2025-11-11 21:00:19.150 [info] Extension host with pid 79474 exited with code: 0, signal: unknown.
+2025-11-11 21:00:19.266 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 79461]: crashed with code 15 and reason 'killed'

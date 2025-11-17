@@ -1,0 +1,42 @@
+2025-11-13 19:48:03.275 [info] Starting server Copilot Container Tools
+2025-11-13 19:48:03.276 [info] Connection state: Starting
+2025-11-13 19:48:03.276 [info] Starting server from LocalProcess extension host
+2025-11-13 19:48:03.278 [info] Connection state: Running
+2025-11-13 19:48:03.340 [info] Discovered 12 tools
+2025-11-13 19:53:03.784 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 19:58:05.253 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:03:06.727 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:08:08.180 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:13:09.643 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:18:11.108 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:23:12.563 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:28:14.026 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:33:15.481 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:38:16.930 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:43:18.388 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:48:19.850 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:53:21.327 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 20:58:22.811 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:03:24.313 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:08:25.807 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:13:27.335 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:18:28.813 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:23:30.304 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:28:31.863 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:33:33.330 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:38:34.842 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:43:36.311 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:48:37.788 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:53:39.262 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 21:58:40.752 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:03:42.246 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:08:43.751 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:13:45.248 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:18:46.732 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:23:48.211 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:28:49.710 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:33:51.176 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:38:52.654 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:43:54.122 [info] Error reading from async stream, we will reconnect: TypeError: terminated
+2025-11-13 22:45:03.656 [warning] Extension host shut down, server will stop.
+2025-11-13 22:45:03.656 [info] Connection state: Stopped

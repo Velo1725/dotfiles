@@ -1,0 +1,7 @@
+INFO 13/11/2025, 18:34:53: starting RHDA extension 0.10.1
+INFO 13/11/2025, 19:48:02: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"
+WARN 13/11/2025, 19:48:02: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 13/11/2025, 19:48:02: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"
+INFO 13/11/2025, 22:05:34: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"
+WARN 13/11/2025, 22:05:34: component analysis error: Failed to get image digest: skopeo binary not accessible at skopeo
+INFO 13/11/2025, 22:05:34: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/api.tests/Dockerfile"

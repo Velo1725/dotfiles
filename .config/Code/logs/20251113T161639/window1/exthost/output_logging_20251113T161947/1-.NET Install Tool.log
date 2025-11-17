@@ -1,0 +1,8 @@
+
+Could not find the architecture of the dotnet host dotnet. If this host does not match the architecture x64:
+Please set the PATH to a dotnet host that matches the architecture x64. An incorrect architecture will cause instability for the extension ms-dotnettools.csharp.
+
+ms-dotnettools.csharp requested to download the .NET Runtime.
+Downloading .NET version(s) 9.0.11~x64 .... Done!
+.NET 9.0.11~x64 executable path: /home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64/dotnet
+

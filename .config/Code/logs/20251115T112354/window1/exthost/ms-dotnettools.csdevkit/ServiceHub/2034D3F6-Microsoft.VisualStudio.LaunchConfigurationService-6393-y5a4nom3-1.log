@@ -1,0 +1,7 @@
+﻿11/15/2025 11:37:41 Central European Standard Time : Information : Local timezone is (UTC+01:00) Central European Time (Copenhagen)
+11/15/2025 11:37:41 Central European Standard Time: Information : 3 :Listening started.
+11/15/2025 11:37:41 Central European Standard Time : Information : Microsoft.VisualStudio.LaunchConfigurationService read: end of stream
+11/15/2025 11:37:41 Central European Standard Time: Information : 13 :Connection closing (RemotePartyTerminated: Reached end of stream.). 
+11/15/2025 11:37:41 Central European Standard Time : Information : Waiting for 'Microsoft.VisualStudio.LaunchConfigurationService' instance to complete its completionTask.
+11/15/2025 11:37:41 Central European Standard Time : Information : Disposed 'Microsoft.VisualStudio.LaunchConfigurationService' via 'completionTask' method.
+11/15/2025 11:37:41 Central European Standard Time : Information : Finishing shutting down service: Microsoft.VisualStudio.LaunchConfigurationService.

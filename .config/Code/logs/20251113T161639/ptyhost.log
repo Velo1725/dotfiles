@@ -1,0 +1,1 @@
+2025-11-13 16:50:10.644 [error] Failed to set sticky bit on /tmp/velo-code-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/velo-code-zsh'

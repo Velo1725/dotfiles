@@ -1,0 +1,89 @@
+2025-11-15 11:32:11.620 [info] Starting Spawn .NET server...
+2025-11-15 11:32:11.620 [info] Using dotnet resolution provided by ".NET Install Tool".
+2025-11-15 11:32:11.627 [info] Starting opening a solution...
+2025-11-15 11:32:11.627 [info] Starting processing the solution file "/home/velo/DTU/Semester-5/RoboRally/api.sln" in Dev Kit server...
+2025-11-15 11:32:15.722 [info] C# Dev Kit deactivate() is now executing...
+2025-11-15 11:32:21.976 [info] Starting Spawn .NET server...
+2025-11-15 11:32:21.976 [info] Using dotnet resolution provided by ".NET Install Tool".
+2025-11-15 11:32:21.987 [info] Starting opening a solution...
+2025-11-15 11:32:21.987 [info] Starting processing the solution file "/home/velo/DTU/Semester-5/RoboRally/api.sln" in Dev Kit server...
+2025-11-15 11:32:29.759 [info] Using acquired .NET runtime at "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet"
+2025-11-15 11:32:29.803 [info] Could not find installed SDK.
+2025-11-15 11:32:29.805 [info] Asp.Net runtime found, using Asp.Net runtimeconfig for project system host.
+2025-11-15 11:32:30.990 [info] .NET server started and IPC established in 1184ms
+2025-11-15 11:32:31.002 [info] Completed Spawn .NET server (9028ms)
+2025-11-15 11:32:31.835 [info] Completed processing the solution file "/home/velo/DTU/Semester-5/RoboRally/api.sln" in Dev Kit server (9848ms)
+2025-11-15 11:32:31.869 [info] Starting restoring NuGet packages...
+2025-11-15 11:32:31.869 [info] Selected configuration: <Default>, active configuration: Debug|Any CPU
+2025-11-15 11:32:31.869 [info] Completed opening a solution (9882ms)
+2025-11-15 11:32:31.884 [info] Starting command: "dotnet" restore /home/velo/DTU/Semester-5/RoboRally/api.sln --interactive...
+2025-11-15 11:32:32.905 [info] {
+  "ClassName": "System.AggregateException",
+  "Message": "One or more errors occurred.",
+  "Data": null,
+  "InnerException": {
+    "ClassName": "System.InvalidOperationException",
+    "Message": "No installed .NET SDK was found on the computer. If it is installed, make sure it can be found through the PATH environment variable.",
+    "Data": null,
+    "InnerException": null,
+    "HelpURL": null,
+    "StackTraceString": "   at Microsoft.VisualStudio.ProjectSystem.Server.BuildHostProcessHost.InitializeBuildHostProcessAsync(String buildHostLocation, String userWorkingDirectory, IServiceBroker serviceBroker)\n   at Microsoft.VisualStudio.ProjectSystem.Server.BuildHostProcessHost.<>c__DisplayClass17_0.<<InitializeAsync>g__InitializeBuildHostProcessBasedOnEnvironmentStateAsync|1>d.MoveNext()\n--- End of stack trace from previous location ---\n   at Microsoft.VisualStudio.ProjectSystem.DataReceivingBlockSlim`1.ProcessInputQueueAsync(InputDataBuffer inputQueue)",
+    "RemoteStackTraceString": null,
+    "RemoteStackIndex": 0,
+    "ExceptionMethod": null,
+    "HResult": -2146233079,
+    "Source": "Microsoft.VisualStudio.ProjectSystem.Server.Implementation",
+    "AssemblyName": "System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+  },
+  "HelpURL": null,
+  "StackTraceString": "   at Microsoft.VisualStudio.ProjectSystem.Server.ProcessServiceContainer.InitializeProjectSystemCompositionAsync(IEnumerable`1 exportAssemblies, IReadOnlyList`1 msBuildPackages)\n   at Microsoft.VisualStudio.ProjectSystem.Server.ProcessServiceContainer.GetCompositionHostWhenReadyAsync(CancellationToken cancellationToken)\n   at Microsoft.VisualStudio.Threading.AsyncLazy`1.<>c__DisplayClass20_0.<<GetValueAsync>b__0>d.MoveNext()\n   at Microsoft.VisualStudio.ProjectSystem.Server.ProjectTreeProviderFactory.ProjectTreeProviderShim.InitializeCoreAsync(CancellationToken cancellationToken)\n   at Microsoft.VisualStudio.Threading.AsyncLazy`1.<>c__DisplayClass20_0.<<GetValueAsync>b__0>d.MoveNext()\n   at Microsoft.VisualStudio.ProjectSystem.Server.LaunchConfigurationServiceFactory.LaunchConfigurationServiceShim.<SubscribeAsync>b__5_0(IObserver`1 ob, CancellationToken innerCancellationToken)\n   at Microsoft.VisualStudio.ProjectSystem.Server.ProjectTreeProviderFactory.ProjectTreeProviderShim.<SubscribeTreeAttachedNodesStateAsync>b__12_0(IObserver`1 ob, CancellationToken innerCancellationToken)",
+  "RemoteStackTraceString": null,
+  "RemoteStackIndex": 0,
+  "ExceptionMethod": null,
+  "HResult": -2146233088,
+  "Source": "System.Private.CoreLib",
+  "InnerExceptions": [
+    {
+      "ClassName": "System.InvalidOperationException",
+      "Message": "No installed .NET SDK was found on the computer. If it is installed, make sure it can be found through the PATH environment variable.",
+      "Data": null,
+      "InnerException": null,
+      "HelpURL": null,
+      "StackTraceString": "   at Microsoft.VisualStudio.ProjectSystem.Server.BuildHostProcessHost.InitializeBuildHostProcessAsync(String buildHostLocation, String userWorkingDirectory, IServiceBroker serviceBroker)\n   at Microsoft.VisualStudio.ProjectSystem.Server.BuildHostProcessHost.<>c__DisplayClass17_0.<<InitializeAsync>g__InitializeBuildHostProcessBasedOnEnvironmentStateAsync|1>d.MoveNext()\n--- End of stack trace from previous location ---\n   at Microsoft.VisualStudio.ProjectSystem.DataReceivingBlockSlim`1.ProcessInputQueueAsync(InputDataBuffer inputQueue)",
+      "RemoteStackTraceString": null,
+      "RemoteStackIndex": 0,
+      "ExceptionMethod": null,
+      "HResult": -2146233079,
+      "Source": "Microsoft.VisualStudio.ProjectSystem.Server.Implementation",
+      "AssemblyName": "System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "AssemblyName": "System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+}
+2025-11-15 11:32:32.909 [info] Failed to monitor project loading status.
+2025-11-15 11:34:03.833 [info] Starting Query for all projects...
+2025-11-15 11:34:03.858 [info] Failed at 'Query for all projects' (25ms) with error: Error: Exception while talking to proxy: Error: One or more errors occurred. (No installed .NET SDK was found on the computer. If it is installed, make sure it can be found through the PATH environment variable.)
+2025-11-15 11:37:41.214 [info] C# Dev Kit deactivate() is now executing...
+2025-11-15 11:37:45.943 [info] Starting Spawn .NET server...
+2025-11-15 11:37:45.944 [info] Using dotnet resolution provided by ".NET Install Tool".
+2025-11-15 11:37:45.948 [info] Starting opening a solution...
+2025-11-15 11:37:45.949 [info] Starting processing the solution file "/home/velo/DTU/Semester-5/RoboRally/api.sln" in Dev Kit server...
+2025-11-15 11:37:49.895 [info] Using acquired .NET runtime at "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet"
+2025-11-15 11:37:49.917 [info] .NET Sdk found: "/usr/share/dotnet/dotnet".
+2025-11-15 11:37:50.031 [info] Workspace folder: /home/velo/DTU/Semester-5/RoboRally, requires SDK version: 9.0.110
+2025-11-15 11:37:50.032 [info] Asp.Net runtime found, using Asp.Net runtimeconfig for project system host.
+2025-11-15 11:37:51.042 [info] .NET server started and IPC established in 1010ms
+2025-11-15 11:37:51.049 [info] Completed Spawn .NET server (5108ms)
+2025-11-15 11:37:51.638 [info] Completed processing the solution file "/home/velo/DTU/Semester-5/RoboRally/api.sln" in Dev Kit server (5689ms)
+2025-11-15 11:37:51.657 [info] Starting restoring NuGet packages...
+2025-11-15 11:37:51.658 [info] Selected configuration: <Default>, active configuration: Debug|Any CPU
+2025-11-15 11:37:51.658 [info] Completed opening a solution (5709ms)
+2025-11-15 11:37:51.667 [info] Starting command: "/usr/share/dotnet/dotnet" restore /home/velo/DTU/Semester-5/RoboRally/api.sln --interactive...
+2025-11-15 11:37:53.857 [info] Completed command: "/usr/share/dotnet/dotnet" restore /home/velo/DTU/Semester-5/RoboRally/api.sln --interactive (2198ms)
+2025-11-15 11:37:53.858 [info] Completed restoring NuGet packages (2200ms)
+2025-11-15 11:43:56.594 [info] Starting Query for all projects...
+2025-11-15 11:43:56.597 [info] Completed Query for all projects (4ms)
+2025-11-15 12:22:42.968 [info] Starting Query for Aspire AppHost projects...
+2025-11-15 12:22:42.969 [info] Completed Query for Aspire AppHost projects (1ms)
+2025-11-15 12:22:49.719 [info] Reporting build results to C# extension.
+2025-11-15 12:26:53.095 [info] C# Dev Kit deactivate() is now executing...

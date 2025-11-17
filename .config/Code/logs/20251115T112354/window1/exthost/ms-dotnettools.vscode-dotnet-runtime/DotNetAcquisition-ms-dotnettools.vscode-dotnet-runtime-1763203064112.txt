@@ -1,0 +1,1188 @@
+15/11/2025, 11:37:44 133 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-chat-features for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension AdamViola.parquet-explorer for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension AykutSarac.jsoncrack-vscode for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension bilalekrem.scenebuilderextension for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension eamodio.gitlens for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension GrapeCity.gc-excelviewer for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension mechatroner.rainbow-csv for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csdevkit for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csharp for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.black-formatter for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.vscode-python-envs for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-cell-tags for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-slideshow for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cmake-tools for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpptools-themes for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension PKief.material-icon-theme for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension redhat.fabric8-analytics for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r-syntax for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension shd101wyy.markdown-preview-enhanced for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension tomoki1207.pdf for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension twxs.cmake for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.migrate-java-to-azure for .NET installation requests
+
+15/11/2025, 11:37:44 134 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-gradle for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-debug for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-dependency for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-pack for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-test for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-upgrade for .NET installation requests
+
+15/11/2025, 11:37:44 135 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-maven for .NET installation requests
+
+15/11/2025, 11:37:45 970 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"9.0.2","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"runtime"},"versionSpecRequirement":"latestFeature","rejectPreviews":true}
+
+15/11/2025, 11:37:45 973 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+15/11/2025, 11:37:45 975 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:45.975Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:45 975 CommandExecutionEvent
+Executing command "dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:48 449 CommandExecutionTimer
+The command "dotnet" --list-runtimes --arch x64 took 2472.99 ms to run.
+2472.99
+ "dotnet" --list-runtimes --arch x64
+2a2e2b4dc23d60b8356d9051902716865c635a4686dba329ca4f53e13e8fc78f
+
+15/11/2025, 11:37:48 450 CommandExecutionStatusEvent
+The command "dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:48 450 CommandExecutionStdOut
+The command "dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:48 450 CommandExecutionStdError
+The command "dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:48 451 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.451Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 452 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.452Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+false
+
+15/11/2025, 11:37:48 452 CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:48 649 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"9.0.1","requestingExtensionId":"ms-dotnettools.csharp","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"greater_than_or_equal","rejectPreviews":true}
+
+15/11/2025, 11:37:48 649 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+15/11/2025, 11:37:48 650 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.650Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:48 651 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.651Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:48 651 CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:48 706 CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 took 253.71 ms to run.
+253.71
+ "/usr/share/dotnet/dotnet" --list-runtimes --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+15/11/2025, 11:37:48 707 CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:48 707 CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:48 707 CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:48 708 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.707Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 708 DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+15/11/2025, 11:37:48 708 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+15/11/2025, 11:37:48 709 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"9.0.2","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"latestFeature","rejectPreviews":true}
+
+15/11/2025, 11:37:48 709 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+15/11/2025, 11:37:48 710 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.710Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:48 710 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.710Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:48 711 DotnetFindPathDidNotMeetCondition
+/usr/share/dotnet/dotnet did NOT satisfy the conditions: hostArch: x64, requiredArch: x64,
+            required version: 9.0.2, required mode: aspnetcore
+
+15/11/2025, 11:37:48 711 DotnetFindPathLookupPATH
+Looking up .NET on the path. Process.env.path: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+15/11/2025, 11:37:48 712 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.712Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:48 712 CommandExecutionEvent
+Executing command echo $PATH with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:48 719 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.719Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash"}
+undefined
+true
+
+15/11/2025, 11:37:48 719 CommandExecutionEvent
+Executing command echo $PATH with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash","dotnetInstallToolCacheTtlMs":30000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8"}.
+
+15/11/2025, 11:37:48 725 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.725Z
+which which{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+undefined
+true
+
+15/11/2025, 11:37:48 726 CommandExecutionEvent
+Executing command which which with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh","dotnetInstallToolCacheTtlMs":30000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8"}.
+
+15/11/2025, 11:37:48 732 CommandExecutionTimer
+The command echo $PATH took 12.50 ms to run.
+12.50
+ echo $PATH
+23c3bebf31826568ef891d4c8f852b3875d2e5beff0ca44e02bd310c892c0923
+
+15/11/2025, 11:37:48 733 CommandExecutionStatusEvent
+The command echo $PATH exited:
+ENOENT.
+
+15/11/2025, 11:37:48 733 CommandExecutionStdOut
+The command echo $PATH encountered stdout:
+
+
+15/11/2025, 11:37:48 733 CommandExecutionStdError
+The command echo $PATH encountered stderr:
+
+
+15/11/2025, 11:37:48 734 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.734Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash"}
+{"stdout":"","stderr":"","status":"ENOENT"}
+30000
+true
+
+15/11/2025, 11:37:48 734 DotnetFindPathLookupPATH
+Execution Path (Unix Bash): 
+
+15/11/2025, 11:37:48 877 CommandExecutionTimer
+The command which which took 151.28 ms to run.
+151.28
+ which which
+a4aa6a3d22b478e49624e652352f9e84b4d2df75d35f2a9d91c35e70bc346156
+
+15/11/2025, 11:37:48 877 CommandExecutionStatusEvent
+The command which which exited:
+0.
+
+15/11/2025, 11:37:48 878 CommandExecutionStdOut
+The command which which encountered stdout:
+/usr/bin/which
+
+
+15/11/2025, 11:37:48 878 CommandExecutionStdError
+The command which which encountered stderr:
+
+
+15/11/2025, 11:37:48 878 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.878Z
+which which{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/which\n","stderr":"","status":"0"}
+30000
+true
+
+15/11/2025, 11:37:48 878 DotnetAlternativeCommandFoundEvent
+The command which was found.
+
+15/11/2025, 11:37:48 878 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.878Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+undefined
+true
+
+15/11/2025, 11:37:48 879 CommandExecutionEvent
+Executing command which dotnet with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8"}.
+
+15/11/2025, 11:37:48 883 CommandExecutionTimer
+The command echo $PATH took 171.54 ms to run.
+171.54
+ echo $PATH
+23c3bebf31826568ef891d4c8f852b3875d2e5beff0ca44e02bd310c892c0923
+
+15/11/2025, 11:37:48 884 CommandExecutionStatusEvent
+The command echo $PATH exited:
+0.
+
+15/11/2025, 11:37:48 884 CommandExecutionStdOut
+The command echo $PATH encountered stdout:
+/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+
+15/11/2025, 11:37:48 884 CommandExecutionStdError
+The command echo $PATH encountered stderr:
+
+
+15/11/2025, 11:37:48 884 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.884Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 885 DotnetFindPathLookupPATH
+Execution Path (Unix-Default-Shell): /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+
+15/11/2025, 11:37:48 885 CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 took 234.27 ms to run.
+234.27
+ "/usr/share/dotnet/dotnet" --list-runtimes --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+15/11/2025, 11:37:48 886 CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:48 886 CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:48 886 CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:48 886 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.886Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 886 DotnetFindPathDidNotMeetCondition
+/usr/share/dotnet/dotnet did NOT satisfy the conditions: hostArch: x64, requiredArch: x64,
+            required version: 9.0.1, required mode: aspnetcore
+
+15/11/2025, 11:37:48 887 DotnetFindPathLookupPATH
+Looking up .NET on the path. Process.env.path: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+15/11/2025, 11:37:48 887 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.887Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:48 887 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.887Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash"}
+{"stdout":"","stderr":"","status":"ENOENT"}
+true
+
+15/11/2025, 11:37:48 887 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.887Z
+which which{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/which\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:48 887 DotnetFindPathLookupPATH
+Execution Path (Unix-Default-Shell): /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+
+15/11/2025, 11:37:48 888 DotnetFindPathLookupPATH
+Execution Path (Unix Bash): 
+
+15/11/2025, 11:37:48 888 DotnetAlternativeCommandFoundEvent
+The command which was found.
+
+15/11/2025, 11:37:48 888 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.888Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+undefined
+true
+
+15/11/2025, 11:37:48 888 CommandExecutionEvent
+Executing command which dotnet with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8"}.
+
+15/11/2025, 11:37:48 933 CommandExecutionTimer
+The command which dotnet took 44.71 ms to run.
+44.71
+ which dotnet
+a4aa6a3d22b478e49624e652352f9e84b4d2df75d35f2a9d91c35e70bc346156
+
+15/11/2025, 11:37:48 933 CommandExecutionStatusEvent
+The command which dotnet exited:
+0.
+
+15/11/2025, 11:37:48 934 CommandExecutionStdOut
+The command which dotnet encountered stdout:
+/usr/bin/dotnet
+
+
+15/11/2025, 11:37:48 934 CommandExecutionStdError
+The command which dotnet encountered stderr:
+
+
+15/11/2025, 11:37:48 934 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.934Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/dotnet\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 934 DotnetFindPathPATHFound
+Found.NET on the path: ["/usr/bin/dotnet"]
+
+15/11/2025, 11:37:48 935 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.935Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:48 935 CommandExecutionEvent
+Executing command "/usr/bin/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:48 940 CommandExecutionTimer
+The command which dotnet took 61.23 ms to run.
+61.23
+ which dotnet
+a4aa6a3d22b478e49624e652352f9e84b4d2df75d35f2a9d91c35e70bc346156
+
+15/11/2025, 11:37:48 940 CommandExecutionStatusEvent
+The command which dotnet exited:
+0.
+
+15/11/2025, 11:37:48 941 CommandExecutionStdOut
+The command which dotnet encountered stdout:
+/usr/bin/dotnet
+
+
+15/11/2025, 11:37:48 941 CommandExecutionStdError
+The command which dotnet encountered stderr:
+
+
+15/11/2025, 11:37:48 941 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:48.941Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/dotnet\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:48 941 DotnetFindPathPATHFound
+Found.NET on the path: ["/usr/bin/dotnet"]
+
+15/11/2025, 11:37:48 942 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:48.942Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:48 942 CommandExecutionEvent
+Executing command "/usr/bin/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:49 151 CommandExecutionTimer
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 took 215.53 ms to run.
+215.53
+ "/usr/bin/dotnet" --list-runtimes --arch x64
+1bdcd771504671e2a7eb72fca3e4cc09397ea74b6bda4b7425d43f878bcf389f
+
+15/11/2025, 11:37:49 151 CommandExecutionStatusEvent
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:49 151 CommandExecutionStdOut
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:49 151 CommandExecutionStdError
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:49 151 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:49.151Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:49 152 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.152Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 152 DotnetFindPathDidNotMeetCondition
+/usr/share/dotnet/dotnet did NOT satisfy the conditions: hostArch: x64, requiredArch: x64,
+            required version: 9.0.1, required mode: aspnetcore
+
+15/11/2025, 11:37:49 154 DotnetFindPathLookupRealPATH
+Looking up.NET on the real path.
+
+15/11/2025, 11:37:49 154 DotnetFindPathLookupPATH
+Looking up .NET on the path. Process.env.path: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+15/11/2025, 11:37:49 155 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.155Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 155 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.155Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash"}
+{"stdout":"","stderr":"","status":"ENOENT"}
+true
+
+15/11/2025, 11:37:49 155 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.155Z
+which which{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/which\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 155 DotnetFindPathLookupPATH
+Execution Path (Unix-Default-Shell): /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+
+15/11/2025, 11:37:49 155 DotnetFindPathLookupPATH
+Execution Path (Unix Bash): 
+
+15/11/2025, 11:37:49 155 DotnetAlternativeCommandFoundEvent
+The command which was found.
+
+15/11/2025, 11:37:49 156 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.156Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/dotnet\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 156 DotnetFindPathPATHFound
+Found.NET on the path: ["/usr/bin/dotnet"]
+
+15/11/2025, 11:37:49 157 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.157Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 162 CommandExecutionTimer
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 took 219.74 ms to run.
+219.74
+ "/usr/bin/dotnet" --list-runtimes --arch x64
+1bdcd771504671e2a7eb72fca3e4cc09397ea74b6bda4b7425d43f878bcf389f
+
+15/11/2025, 11:37:49 162 CommandExecutionStatusEvent
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:49 162 CommandExecutionStdOut
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:49 162 CommandExecutionStdError
+The command "/usr/bin/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:49 163 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:49.163Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:49 163 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.163Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 163 DotnetFindPathDidNotMeetCondition
+/usr/share/dotnet/dotnet did NOT satisfy the conditions: hostArch: x64, requiredArch: x64,
+            required version: 9.0.2, required mode: aspnetcore
+
+15/11/2025, 11:37:49 163 DotnetFindPathLookupRealPATH
+Looking up.NET on the real path.
+
+15/11/2025, 11:37:49 163 DotnetFindPathLookupPATH
+Looking up .NET on the path. Process.env.path: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+15/11/2025, 11:37:49 164 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.164Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 164 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.164Z
+echo $PATH{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"bin/bash"}
+{"stdout":"","stderr":"","status":"ENOENT"}
+true
+
+15/11/2025, 11:37:49 164 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.164Z
+which which{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/which\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 164 DotnetFindPathLookupPATH
+Execution Path (Unix-Default-Shell): /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+
+
+15/11/2025, 11:37:49 164 DotnetFindPathLookupPATH
+Execution Path (Unix Bash): 
+
+15/11/2025, 11:37:49 164 DotnetAlternativeCommandFoundEvent
+The command which was found.
+
+15/11/2025, 11:37:49 165 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.165Z
+which dotnet{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":"/bin/sh"}
+{"stdout":"/usr/bin/dotnet\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 165 DotnetFindPathPATHFound
+Found.NET on the path: ["/usr/bin/dotnet"]
+
+15/11/2025, 11:37:49 165 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.165Z
+"/usr/bin/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 617 DotnetFindPathRealPATHFound
+Found.NET on the path: ["/usr/share/dotnet/dotnet"], realpath: /usr/share/dotnet/dotnet
+
+15/11/2025, 11:37:49 617 DotnetFindPathLookupRealPATH
+Looking up .NET on the root.
+
+15/11/2025, 11:37:49 618 DotnetFindPathHostFxrResolutionLookup
+Looking up .NET without checking the PATH.
+
+15/11/2025, 11:37:49 627 FileDoesNotExist
+The host save location never existed at /etc/dotnet/install_location_x64
+
+15/11/2025, 11:37:49 628 DotnetFindPathRealPATHFound
+Found.NET on the path: ["/usr/share/dotnet/dotnet"], realpath: /usr/share/dotnet/dotnet
+
+15/11/2025, 11:37:49 628 DotnetFindPathLookupRealPATH
+Looking up .NET on the root.
+
+15/11/2025, 11:37:49 628 DotnetFindPathHostFxrResolutionLookup
+Looking up .NET without checking the PATH.
+
+15/11/2025, 11:37:49 630 FileDoesNotExist
+The host save location never existed at /etc/dotnet/install_location
+
+15/11/2025, 11:37:49 630 DotnetFindPathNoHostOnFileSystem
+The host could not be found in the file system.
+
+15/11/2025, 11:37:49 631 DotnetFindPathNoPathMetCondition
+Could not find a single host path that met the conditions.
+existingPath : undefined
+onPath : ["/usr/share/dotnet/dotnet"]
+onRealPath : undefined
+onRoot : undefined
+onHostfxrRecord : []
+
+Requirement:
+{"acquireContext":{"version":"9.0.1","requestingExtensionId":"ms-dotnettools.csharp","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"greater_than_or_equal","rejectPreviews":true}
+
+15/11/2025, 11:37:49 632 DotnetAcquisitionStatusRequested
+9.0
+3445ca21a214ca714b56fae55cefb76f78d2a37fa091e8e537a2e0ecca3f3e12
+
+15/11/2025, 11:37:49 633 WebRequestInitiated
+Making Web Request For https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json
+
+15/11/2025, 11:37:49 634 WebRequestSent
+https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json
+
+15/11/2025, 11:37:49 640 FileDoesNotExist
+The host save location never existed at /etc/dotnet/install_location_x64
+
+15/11/2025, 11:37:49 645 FileDoesNotExist
+The host save location never existed at /etc/dotnet/install_location
+
+15/11/2025, 11:37:49 645 DotnetFindPathNoHostOnFileSystem
+The host could not be found in the file system.
+
+15/11/2025, 11:37:49 645 DotnetFindPathNoPathMetCondition
+Could not find a single host path that met the conditions.
+existingPath : undefined
+onPath : ["/usr/share/dotnet/dotnet"]
+onRealPath : undefined
+onRoot : undefined
+onHostfxrRecord : []
+
+Requirement:
+{"acquireContext":{"version":"9.0.2","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"latestFeature","rejectPreviews":true}
+
+15/11/2025, 11:37:49 646 DotnetAcquisitionStatusRequested
+9.0
+15eb59019e4eb18477aa8e5406bbf28c22b09cc1ff36d936a31726743566167b
+
+15/11/2025, 11:37:49 646 WebRequestInitiated
+Making Web Request For https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json
+
+15/11/2025, 11:37:49 646 WebRequestSent
+https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json
+
+15/11/2025, 11:37:49 851 WebRequestTime
+Timer for request:
+215.03
+true
+https:..builds.dotnet.microsoft.com.dotnet.release-metadata.releases-index.json
+200
+
+15/11/2025, 11:37:49 852 DotnetVersionResolutionCompleted
+9.0
+9.0.11
+
+15/11/2025, 11:37:49 853 WebRequestCachedTime
+Cached Timer for request:
+0.74
+true
+https:..builds.dotnet.microsoft.com.dotnet.release-metadata.releases-index.json
+200
+
+15/11/2025, 11:37:49 853 DotnetVersionResolutionCompleted
+9.0
+9.0.11
+
+15/11/2025, 11:37:49 854 GenericDotnetLockEvent
+Action: installedLk-37f08078-c99c-4761-a5db-c053bdcf7916 Lock acquired: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.854Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 854 FoundTrackingVersions
+true
+installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 854 GenericDotnetLockEvent
+Action: installedLk-37f08078-c99c-4761-a5db-c053bdcf7916 Lock freed: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.854Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 855 GenericDotnetLockEvent
+Action: installedLk-93b3597f-086b-432e-b1f5-c8559c38deee Unable to connect to existing lock: {"errno":-2,"code":"ENOENT","syscall":"connect","address":"/run/user/1000/vscd-installedLk.sock"}.
+2025-11-15T10:37:49.855Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 855 GenericDotnetLockEvent
+Action: installedLk-93b3597f-086b-432e-b1f5-c8559c38deee Unable to acquire lock: {"errno":-2,"code":"ENOENT","syscall":"connect","address":"/run/user/1000/vscd-installedLk.sock"}.
+2025-11-15T10:37:49.855Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 857 DotnetInstallationValidated
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+
+15/11/2025, 11:37:49 857 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.857Z
+"/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:49 857 CommandExecutionEvent
+Executing command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:49 864 GenericDotnetLockEvent
+Action: installedLk-93b3597f-086b-432e-b1f5-c8559c38deee Lock acquired: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.864Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 864 FoundTrackingVersions
+true
+installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 864 GenericDotnetLockEvent
+Action: installedLk-93b3597f-086b-432e-b1f5-c8559c38deee Lock freed: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.864Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 864 DotnetInstallationValidated
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+
+15/11/2025, 11:37:49 865 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.865Z
+"/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:49 865 CommandExecutionEvent
+Executing command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:49 880 CommandExecutionTimer
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 took 14.63 ms to run.
+14.63
+ "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64
+8040851703c0368479b1bd01be1e1c095cb5021a50269ec79ebc76394b3e1396
+
+15/11/2025, 11:37:49 880 CommandExecutionStatusEvent
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:49 880 CommandExecutionStdOut
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:49 881 CommandExecutionStdError
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:49 881 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:49.881Z
+"/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+false
+
+15/11/2025, 11:37:49 881 DotnetConditionsValidated
+true
+/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet satisfies the conditions.
+
+15/11/2025, 11:37:49 881 DotnetAcquisitionAlreadyInstalled
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+15eb59019e4eb18477aa8e5406bbf28c22b09cc1ff36d936a31726743566167b
+
+15/11/2025, 11:37:49 881 GenericDotnetLockEvent
+Action: installedLk-e2f258b1-b8d1-4ab5-9e88-7f4de4128ae9 Lock acquired: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.881Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 882 AddTrackingVersions
+true
+Adding {"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} with id 9.0.11~x64~aspnetcore from the state.
+
+15/11/2025, 11:37:49 882 DotnetInstallationValidated
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+
+15/11/2025, 11:37:49 882 FoundTrackingVersions
+true
+installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 882 AddTrackingVersions
+true
+Updated installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 882 CommandExecutionTimer
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 took 24.51 ms to run.
+24.51
+ "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64
+8040851703c0368479b1bd01be1e1c095cb5021a50269ec79ebc76394b3e1396
+
+15/11/2025, 11:37:49 882 CommandExecutionStatusEvent
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+15/11/2025, 11:37:49 882 CommandExecutionStdOut
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.NETCore.App]
+
+
+15/11/2025, 11:37:49 882 CommandExecutionStdError
+The command "/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:49 883 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:49.883Z
+"/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 9.0.11 [/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+15/11/2025, 11:37:49 883 DotnetConditionsValidated
+true
+/home/velo/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/9.0.11~x64~aspnetcore/dotnet satisfies the conditions.
+
+15/11/2025, 11:37:49 883 DotnetAcquisitionAlreadyInstalled
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+3445ca21a214ca714b56fae55cefb76f78d2a37fa091e8e537a2e0ecca3f3e12
+
+15/11/2025, 11:37:49 884 GenericDotnetLockEvent
+Action: installedLk-922022df-1d84-4af2-8195-dd5a16da33c3 Connected to existing lock.
+2025-11-15T10:37:49.884Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 884 GenericDotnetLockEvent
+Action: installedLk-e2f258b1-b8d1-4ab5-9e88-7f4de4128ae9 Lock freed: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.884Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 884 DotnetAcquisitionStatusResolved
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+9.0.11
+
+15/11/2025, 11:37:49 885 DotnetCommandSucceeded
+acquireStatus
+
+15/11/2025, 11:37:49 893 DotnetCommandSucceeded
+ensureDependencies
+
+15/11/2025, 11:37:49 894 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"6.0","requestingExtensionId":"ms-dotnettools.csdevkit","installType":"global","architecture":"x64","mode":"sdk"},"versionSpecRequirement":"greater_than_or_equal"}
+
+15/11/2025, 11:37:49 894 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+15/11/2025, 11:37:49 895 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.895Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:49 895 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:49.895Z
+"/usr/share/dotnet/dotnet" --list-sdks --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+15/11/2025, 11:37:49 895 CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 with options {"env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","shell":true,"encoding":"utf8"}.
+
+15/11/2025, 11:37:49 902 GenericDotnetLockEvent
+Action: installedLk-922022df-1d84-4af2-8195-dd5a16da33c3 Lock acquired: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.902Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 902 AddTrackingVersions
+true
+Adding {"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} with id 9.0.11~x64~aspnetcore from the state.
+
+15/11/2025, 11:37:49 902 DotnetInstallationValidated
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+
+15/11/2025, 11:37:49 903 FoundTrackingVersions
+true
+installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 903 AddTrackingVersions
+true
+Updated installed :
+{"installId":"9.0.11~x64","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"runtime"} owned by ms-dotnettools.csharp
+,{"installId":"9.0.11~x64~aspnetcore","version":"9.0.11","architecture":"x64","isGlobal":false,"installMode":"aspnetcore"} owned by ms-dotnettools.csharp, ms-dotnettools.csdevkit
+
+
+15/11/2025, 11:37:49 905 CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 took 9.49 ms to run.
+9.49
+ "/usr/share/dotnet/dotnet" --list-sdks --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+15/11/2025, 11:37:49 905 CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 exited:
+0.
+
+15/11/2025, 11:37:49 906 CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 encountered stdout:
+9.0.110 [/usr/share/dotnet/sdk]
+
+
+15/11/2025, 11:37:49 907 CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 encountered stderr:
+
+
+15/11/2025, 11:37:49 907 CachePutEvent
+Adding to the cache at 2025-11-15T10:37:49.907Z
+"/usr/share/dotnet/dotnet" --list-sdks --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"9.0.110 [/usr/share/dotnet/sdk]\n","stderr":"","status":"0"}
+9000
+false
+
+15/11/2025, 11:37:49 908 FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 6.0.
+
+15/11/2025, 11:37:49 908 FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 6.0.
+
+15/11/2025, 11:37:49 908 DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+15/11/2025, 11:37:49 908 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+15/11/2025, 11:37:49 929 GenericDotnetLockEvent
+Action: installedLk-922022df-1d84-4af2-8195-dd5a16da33c3 Lock freed: /run/user/1000/vscd-installedLk.sock
+2025-11-15T10:37:49.929Z
+installedLk
+installedLk
+true
+
+15/11/2025, 11:37:49 929 DotnetAcquisitionStatusResolved
+9.0.11~x64~aspnetcore
+9.0.11~x64~aspnetcore
+9.0.11
+x64
+false
+aspnetcore
+9.0.11
+
+15/11/2025, 11:37:49 929 DotnetCommandSucceeded
+acquireStatus
+
+15/11/2025, 11:37:49 938 DotnetCommandSucceeded
+ensureDependencies
+
+15/11/2025, 11:37:52 635 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"0.0","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"sdk","installType":"global"},"versionSpecRequirement":"greater_than_or_equal","rejectPreviews":false}
+
+15/11/2025, 11:37:52 636 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+15/11/2025, 11:37:52 637 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:52.637Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.NETCore.App 9.0.9 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:52 641 CacheGetEvent
+Checking the cache at 2025-11-15T10:37:52.641Z
+"/usr/share/dotnet/dotnet" --list-sdks --arch x64{"cwd":"/home/velo/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-2.3.7/dist","encoding":"utf8","env":"HOME: /home/velo\nLANG: en_DK.UTF-8\nPATH: /usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl\nPWD: /home/velo\nSHELL: /usr/bin/zsh\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/velo/.config/Code/CachedData/7d842fb85a0275a4a8e4d7e040d2625abbf7f084\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 1878\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"9.0.110 [/usr/share/dotnet/sdk]\n","stderr":"","status":"0"}
+true
+
+15/11/2025, 11:37:52 641 FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 0.0.
+
+15/11/2025, 11:37:52 642 FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 0.0.
+
+15/11/2025, 11:37:52 642 DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+15/11/2025, 11:37:52 643 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.

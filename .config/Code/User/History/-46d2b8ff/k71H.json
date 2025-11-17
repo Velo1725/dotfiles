@@ -1,0 +1,35 @@
+{
+  "workbench.colorTheme": "Default Dark Modern",
+  "redhat.telemetry.enabled": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "explorer.confirmDelete": false,
+  "editor.formatOnSave": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "explorer.confirmDragAndDrop": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "chatgpt.lang": "en",
+  "chatgpt.model": "gpt-4-32k-0613",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false,
+    "c": true,
+    "fsharp": true,
+    "python": true
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "brainrot-stimulation.videoCategory": "subwaysurfer",
+  "workbench.editor.empty.hint": "hidden",
+  "gitlens.advanced.messages": {
+    "suppressFileNotUnderSourceControlWarning": true
+  },
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "makefile.configureOnOpen": true,
+  "jupyter.interactiveWindow.creationMode": "perFile",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1", // Update this path to your compiler
+  "keyboard.dispatch": "keyCode"
+}

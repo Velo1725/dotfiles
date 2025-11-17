@@ -1,0 +1,9 @@
+2025-11-13 18:34:49.908 [info] update#setState idle
+2025-11-13 18:35:19.905 [info] update#setState checking for updates
+2025-11-13 18:35:19.930 [info] update#setState available for download
+2025-11-13 22:35:03.059 [info] update#setState idle
+2025-11-13 22:35:19.906 [info] update#setState checking for updates
+2025-11-13 22:35:19.965 [info] update#setState available for download
+2025-11-13 22:45:03.717 [info] Extension host with pid 35380 exited with code: 0, signal: unknown.
+2025-11-13 22:45:28.518 [info] Extension host with pid 114685 exited with code: 0, signal: unknown.
+2025-11-13 22:45:39.945 [info] Extension host with pid 115393 exited with code: 0, signal: unknown.

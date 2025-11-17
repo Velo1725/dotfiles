@@ -1,0 +1,100 @@
+2025-11-11T19:37:41.869Z - info: [ui] [AppStore] loading 0 repositories from store
+2025-11-11T19:37:41.899Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:37:41.922Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:37:41.927Z - info: [ui] launching: 3.4.13-linux1 (Linux 6.17.7-3-cachyos)
+2025-11-11T19:37:41.929Z - info: [ui] execPath: '/opt/github-desktop/github-desktop'
+2025-11-11T19:37:41.940Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:37:41.960Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:37:42.420Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:37:44.992Z - info: [ui] Opt in reported.
+2025-11-11T19:37:45.978Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:45:43.414Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:45:43.467Z - info: [ui] [Welcome] advancing to step: SignInToDotComWithBrowser
+2025-11-11T19:45:43.467Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:45:43.470Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=279986f7-c901-476c-a7c1-e54ee37649dd
+2025-11-11T19:45:43.471Z - info: [ui] [Welcome] current sign in state not found. ignoring...
+2025-11-11T19:45:43.821Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:53.788Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:53.855Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:54.238Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:54.505Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:54.954Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:54.988Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:45:58.421Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:46:01.971Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:46:02.537Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:46:06.324Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:46:06.324Z - info: [main] Processing protocol url
+2025-11-11T19:46:06.338Z - info: [ui] [Welcome] kind Authentication is the same as Authentication. ignoring...
+2025-11-11T19:46:06.401Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:46:06.408Z - info: [main] Processing protocol url
+2025-11-11T19:46:09.204Z - info: [ui] [SignInStore] account resolved
+2025-11-11T19:46:09.204Z - info: [ui] [AppStore] adding account Velo1725 (Elias Storm Vedel Jørgensen) to store
+2025-11-11T19:46:09.209Z - error: [ui] Error adding account 'Velo1725'
+Error: The name is not activatable
+2025-11-11T19:46:09.221Z - info: [ui] [Welcome] advancing to step: ConfigureGit
+2025-11-11T19:46:09.255Z - info: [ui] [Welcome] no sign in step found. ignoring...
+2025-11-11T19:46:47.911Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:46:47.913Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=f26a22d0-58e2-43ce-b290-2c2097934b2b
+2025-11-11T19:46:57.216Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:46:57.216Z - info: [main] Processing protocol url
+2025-11-11T19:46:57.290Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:46:57.295Z - info: [main] Processing protocol url
+2025-11-11T19:46:59.337Z - info: [ui] [SignInStore] account resolved
+2025-11-11T19:46:59.337Z - info: [ui] [AppStore] adding account Velo1725 (Elias Storm Vedel Jørgensen) to store
+2025-11-11T19:46:59.340Z - error: [ui] Error adding account 'Velo1725'
+Error: The name is not activatable
+2025-11-11T19:47:46.512Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:47:46.514Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=275903c2-3899-411c-bd1e-9842078d97cf
+2025-11-11T19:48:11.896Z - info: [ui] [SignInStore] OAuth error but session has changed: Error: cancelled
+2025-11-11T19:48:13.988Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:48:13.991Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=7d27562b-8334-430f-94d8-90028acf022f
+2025-11-11T19:48:35.656Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:48:35.657Z - info: [main] Processing protocol url
+2025-11-11T19:48:35.734Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:48:35.740Z - info: [main] Processing protocol url
+2025-11-11T19:48:38.262Z - info: [ui] [SignInStore] account resolved
+2025-11-11T19:48:38.268Z - info: [ui] [AppStore] adding account Velo1725 (Elias Storm Vedel Jørgensen) to store
+2025-11-11T19:48:38.272Z - error: [ui] Error adding account 'Velo1725'
+Error: The name is not activatable
+2025-11-11T19:49:25.694Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:49:25.694Z - info: [main] Processing protocol url
+2025-11-11T19:49:25.775Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:49:25.778Z - info: [main] Processing protocol url
+2025-11-11T19:49:28.962Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:49:28.963Z - info: [main] Processing protocol url
+2025-11-11T19:49:29.039Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:49:29.043Z - info: [main] Processing protocol url
+2025-11-11T19:49:41.064Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:49:41.066Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=10408824-706a-4fb2-bc9a-2a1bf0e05bb8
+2025-11-11T19:49:57.214Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:49:57.214Z - info: [main] Processing protocol url
+2025-11-11T19:49:57.288Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:49:57.295Z - info: [main] Processing protocol url
+2025-11-11T19:49:58.797Z - info: [ui] [SignInStore] account resolved
+2025-11-11T19:49:58.803Z - info: [ui] [AppStore] adding account Velo1725 (Elias Storm Vedel Jørgensen) to store
+2025-11-11T19:49:58.807Z - error: [ui] Error adding account 'Velo1725'
+Error: The name is not activatable
+2025-11-11T19:52:59.604Z - info: [ui] [SignInStore] initializing OAuth flow
+2025-11-11T19:52:59.614Z - info: [main] opening in browser: https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=d28cb392-6087-4c14-bd63-2236df11d412
+2025-11-11T19:53:51.102Z - info: [main] Received possible protocol arguments: 4
+2025-11-11T19:53:51.102Z - info: [main] Processing protocol url
+2025-11-11T19:53:51.173Z - info: [main] Received possible protocol arguments: 2
+2025-11-11T19:53:51.178Z - info: [main] Processing protocol url
+2025-11-11T19:53:54.589Z - info: [ui] [SignInStore] account resolved
+2025-11-11T19:53:54.595Z - info: [ui] [AppStore] adding account Velo1725 (Elias Storm Vedel Jørgensen) to store
+2025-11-11T19:54:22.922Z - info: [ui] Subscribed 'Velo1725' to Alive channel
+2025-11-11T21:38:52.867Z - info: [ui] [AppStore] loading 0 repositories from store
+2025-11-11T21:38:52.889Z - info: [ui] [AppStore] found account: Velo1725 (Elias Storm Vedel Jørgensen)
+2025-11-11T21:38:52.984Z - info: [ui] launching: 3.4.13-linux1 (Linux 6.17.7-3-cachyos)
+2025-11-11T21:38:52.986Z - info: [ui] execPath: '/opt/github-desktop/github-desktop'
+2025-11-11T21:38:53.379Z - info: [ui] Stats reported.
+2025-11-11T21:38:53.398Z - info: [ui] Subscribed 'Velo1725' to Alive channel
+2025-11-11T21:47:05.974Z - info: [ui] [AppStore] loading 0 repositories from store
+2025-11-11T21:47:05.981Z - info: [ui] [AppStore] found account: Velo1725 (Elias Storm Vedel Jørgensen)
+2025-11-11T21:47:06.028Z - info: [ui] launching: 3.4.13-linux1 (Linux 6.17.7-3-cachyos)
+2025-11-11T21:47:06.029Z - info: [ui] execPath: '/opt/github-desktop/github-desktop'
+2025-11-11T21:47:06.778Z - info: [ui] Subscribed 'Velo1725' to Alive channel
+2025-11-11T21:47:31.849Z - info: [ui] credential-helper: found GitHub credential for https://github.com/ in store
+2025-11-11T21:47:32.460Z - info: [ui] [AppStore] adding repository at /home/velo/GitHub/social-graphs-project to store
+2025-11-11T21:47:32.822Z - info: [ui] [BranchPruner] No branches to prune.

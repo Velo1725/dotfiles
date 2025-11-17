@@ -1,0 +1,5 @@
+{
+    "dotnet.defaultSolution": "api.sln",
+    "FSharp.suggestGitignore": false,
+    "keyboard.dispatch": "keyCode"
+}

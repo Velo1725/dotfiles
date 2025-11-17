@@ -1,0 +1,102 @@
+2025-11-13 16:16:43.094 [info] [main] Log level: Info
+2025-11-13 16:16:43.094 [info] [main] Validating found git in: "git"
+2025-11-13 16:16:43.094 [info] [main] Using git "2.51.2" from "git"
+2025-11-13 16:16:43.094 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-13 16:16:43.094 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-13 16:19:54.004 [info] [main] Log level: Info
+2025-11-13 16:19:54.004 [info] [main] Validating found git in: "git"
+2025-11-13 16:19:54.004 [info] [main] Using git "2.51.2" from "git"
+2025-11-13 16:19:54.004 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-13 16:19:54.004 [info] > git rev-parse --show-toplevel [46ms]
+2025-11-13 16:19:54.007 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [19ms]
+2025-11-13 16:19:54.022 [info] [Model][openRepository] Opened repository (path): /home/velo/DTU/Semester-5/RoboRally
+2025-11-13 16:19:54.022 [info] [Model][openRepository] Opened repository (real path): /home/velo/DTU/Semester-5/RoboRally
+2025-11-13 16:19:54.022 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-13 16:19:54.292 [info] > git config --get commit.template [8ms]
+2025-11-13 16:19:54.312 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-11-13 16:19:54.313 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-13 16:19:54.321 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 16:19:54.331 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-13 16:19:54.332 [info] > git rev-parse refs/remotes/origin/main [11ms]
+2025-11-13 16:19:54.354 [info] > git status -z -uall [17ms]
+2025-11-13 16:19:54.354 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [11ms]
+2025-11-13 16:19:54.377 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-11-13 16:19:54.383 [info] > git rev-parse --show-toplevel [29ms]
+2025-11-13 16:19:54.389 [info] > git config --get --local branch.main.vscode-merge-base [6ms]
+2025-11-13 16:19:54.389 [warning] [Git][config] git config failed: Failed to execute git
+2025-11-13 16:19:54.394 [info] > git config --get commit.template [17ms]
+2025-11-13 16:19:54.399 [info] > git reflog main --grep-reflog=branch: Created from *. [5ms]
+2025-11-13 16:19:54.404 [info] > git rev-parse --show-toplevel [16ms]
+2025-11-13 16:19:54.415 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [11ms]
+2025-11-13 16:19:54.421 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [1ms]
+2025-11-13 16:19:54.426 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-13 16:19:54.427 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [17ms]
+2025-11-13 16:19:54.436 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 16:19:54.436 [info] > git config --add --local branch.main.vscode-merge-base origin/main [10ms]
+2025-11-13 16:19:54.442 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-11-13 16:19:54.444 [info] > git rev-parse --show-toplevel [12ms]
+2025-11-13 16:19:54.445 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-13 16:19:54.449 [info] > git config --get commit.template [8ms]
+2025-11-13 16:19:54.456 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-13 16:19:54.460 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 16:19:54.567 [info] > git fetch [546ms]
+2025-11-13 16:19:54.567 [info] Missing or invalid credentials.
+Skip silent fetch commands
+Missing or invalid credentials.
+Skip silent fetch commands
+remote: Repository not found.
+fatal: Authentication failed for 'https://github.com/GustavPetersen/RoboRally.git/'
+2025-11-13 16:19:54.568 [info] > git rev-parse refs/remotes/origin/main [107ms]
+2025-11-13 16:19:54.585 [info] > git merge-base refs/heads/main refs/remotes/origin/main [12ms]
+2025-11-13 16:19:54.592 [info] > git diff --name-status -z --diff-filter=ADMR 1ea7dc846a04bde41f9986f10fc57c5a819d6d92...refs/remotes/origin/main [2ms]
+2025-11-13 16:19:54.592 [info] > git config --get commit.template [7ms]
+2025-11-13 16:19:54.593 [info] > git merge-base refs/heads/main refs/remotes/origin/main [13ms]
+2025-11-13 16:19:54.605 [info] > git diff --name-status -z --diff-filter=ADMR 1ea7dc846a04bde41f9986f10fc57c5a819d6d92...refs/remotes/origin/main [7ms]
+2025-11-13 16:19:54.605 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-11-13 16:19:54.610 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 16:19:54.611 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-13 16:19:54.626 [info] > git status -z -uall [10ms]
+2025-11-13 16:19:54.626 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-13 16:19:54.815 [info] > git check-ignore -v -z --stdin [10ms]
+2025-11-13 16:20:13.368 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [20ms]
+2025-11-13 16:20:15.139 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:16.752 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:18.884 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:19.724 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:22.984 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:24.256 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:27.609 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:20:28.466 [info] > git show --textconv :api/Gameboards/BoardBuilder.cs [8ms]
+2025-11-13 16:20:28.468 [info] > git ls-files --stage -- api/Gameboards/BoardBuilder.cs [3ms]
+2025-11-13 16:20:28.479 [info] > git cat-file -s 77de2b5529f4ac152b63198c1272e7e40b482efe [4ms]
+2025-11-13 16:20:29.969 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname)%00%(parent)%00%(*parent)%00%(authorname)%00%(*authorname)%00%(committerdate:unix)%00%(*committerdate:unix)%00%(subject)%00%(*subject)%00%(upstream:track) [1ms]
+2025-11-13 16:21:32.555 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-13 16:21:33.233 [info] > git show --textconv :api/Model/Movement/BoardElementHandler.cs [8ms]
+2025-11-13 16:21:33.234 [info] > git ls-files --stage -- api/Model/Movement/BoardElementHandler.cs [1ms]
+2025-11-13 16:21:33.241 [info] > git cat-file -s 253912ba40bdba29e4975a98f6290aea205f72a9 [1ms]
+2025-11-13 16:21:35.218 [info] > git blame --root --incremental 1ea7dc846a04bde41f9986f10fc57c5a819d6d92 -- api/Model/Movement/BoardElementHandler.cs [3ms]
+2025-11-13 16:22:10.791 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [23ms]
+2025-11-13 16:48:53.641 [info] > git show --textconv :api/Model/Movement/BoardElementHandler.cs [7ms]
+2025-11-13 16:48:53.641 [info] > git ls-files --stage -- api/Model/Movement/BoardElementHandler.cs [1ms]
+2025-11-13 16:48:53.648 [info] > git cat-file -s 253912ba40bdba29e4975a98f6290aea205f72a9 [1ms]
+2025-11-13 16:50:00.653 [info] > git show --textconv :api/Model/Movement/BoardElementHandler.cs [11ms]
+2025-11-13 16:50:00.654 [info] > git ls-files --stage -- api/Model/Movement/BoardElementHandler.cs [2ms]
+2025-11-13 16:50:00.666 [info] > git cat-file -s 253912ba40bdba29e4975a98f6290aea205f72a9 [1ms]
+2025-11-13 16:50:13.006 [info] > git config --get commit.template [7ms]
+2025-11-13 16:50:13.007 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-13 16:50:13.014 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 16:50:13.015 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-13 16:50:13.031 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-13 16:50:13.032 [info] > git status -z -uall [10ms]
+2025-11-13 16:50:13.100 [info] > git ls-files --stage -- api/Model/Movement/BoardElementHandler.cs [1ms]
+2025-11-13 16:50:13.108 [info] > git cat-file -s 253912ba40bdba29e4975a98f6290aea205f72a9 [1ms]
+2025-11-13 16:50:13.117 [info] > git show --textconv :api/Model/Movement/BoardElementHandler.cs [1ms]
+2025-11-13 17:13:51.931 [info] > git config --get commit.template [3ms]
+2025-11-13 17:13:51.955 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2025-11-13 17:13:51.975 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/velo/DTU/Semester-5/RoboRally/.git/refs/remotes/origin/main'
+2025-11-13 17:13:51.976 [info] > git ls-files --stage -- api/Model/Movement/BoardElementHandler.cs [22ms]
+2025-11-13 17:13:51.994 [info] > git rev-parse refs/remotes/origin/main [19ms]
+2025-11-13 17:13:52.020 [info] > git cat-file -s 253912ba40bdba29e4975a98f6290aea205f72a9 [27ms]
+2025-11-13 17:13:52.022 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-13 17:13:52.023 [info] > git status -z -uall [15ms]
+2025-11-13 17:13:52.035 [info] > git show --textconv :api/Model/Movement/BoardElementHandler.cs [2ms]

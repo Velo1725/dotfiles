@@ -1,0 +1,119 @@
+2025-11-15 11:23:55.743 [info] Started local extension host with pid 1969.
+2025-11-15 11:23:56.407 [error] Extension 'ms-python.vscode-python-envs' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): terminalShellEnv, terminalDataWriteEvent
+product.json (WINS): terminalShellEnv
+2025-11-15 11:23:56.555 [warning] [redhat.java]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-11-15 11:23:56.556 [warning] [twxs.cmake]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2025-11-15 11:23:57.981 [error] [Extension Host] (node:1969) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-11-15 11:23:58.134 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-15 11:23:58.521 [error] [Extension Host] (node:1969) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2025-11-15 11:23:58.736 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-15 11:23:59.580 [info] [perf] Render performance baseline is 38ms
+2025-11-15 11:23:59.804 [info] Auto updating outdated extensions. gitlab.gitlab-workflow, vscjava.migrate-java-to-azure, vscjava.vscode-java-upgrade
+2025-11-15 11:24:02.129 [error] [Extension Host] (node:1969) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-11-15 11:24:04.232 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-15 11:24:06.750 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:24:06.758 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:32:15.788 [info] Started local extension host with pid 5746.
+2025-11-15 11:32:17.198 [error] [Extension Host] (node:5746) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-15 11:32:17.951 [error] [Extension Host] (node:5746) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2025-11-15 11:32:18.318 [error] [Extension Host] (node:5746) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2025-11-15 11:32:20.286 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-15 11:32:22.318 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:32:22.377 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:32:28.629 [warning] Settings pattern "mcp" doesn't match any settings
+2025-11-15 11:32:28.630 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-11-15 11:32:29.423 [warning] Settings pattern "GitHub.copilot.manageExtension" doesn't match any settings
+2025-11-15 11:32:29.699 [error] Method not found: toJSON: CodeExpectedError: Method not found: toJSON
+    at Object.call (file:///opt/visual-studio-code/resources/app/out/main.js:33:4635)
+    at Lf.s (file:///opt/visual-studio-code/resources/app/out/main.js:31:14859)
+    at Lf.q (file:///opt/visual-studio-code/resources/app/out/main.js:31:14382)
+    at Xo.value (file:///opt/visual-studio-code/resources/app/out/main.js:31:13784)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2373)
+    at P.D (file:///opt/visual-studio-code/resources/app/out/main.js:30:2443)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2660)
+    at Xo.value (file:///opt/visual-studio-code/resources/app/out/main.js:28:5145)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2373)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2591)
+    at Xo.value (file:///opt/visual-studio-code/resources/app/out/main.js:28:5333)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2373)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2591)
+    at F (file:///opt/visual-studio-code/resources/app/out/main.js:28:7627)
+    at IpcMainImpl.i (file:///opt/visual-studio-code/resources/app/out/main.js:36:10776)
+    at IpcMainImpl.emit (node:events:519:28)
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:106370)
+    at Session.emit (node:events:519:28)
+2025-11-15 11:37:41.093 [warning] [backup tracker] suspended, ignoring unregister event file:///home/velo/DTU/Semester-5/RoboRally/web-app/package.json 
+2025-11-15 11:37:42.231 [info] Started local extension host with pid 10819.
+2025-11-15 11:37:43.150 [error] Extension 'ms-python.vscode-python-envs' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): terminalShellEnv, terminalDataWriteEvent
+product.json (WINS): terminalShellEnv
+2025-11-15 11:37:43.287 [warning] [redhat.java]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-11-15 11:37:43.288 [warning] [twxs.cmake]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2025-11-15 11:37:44.628 [error] [Extension Host] (node:10819) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-11-15 11:37:44.670 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-15 11:37:44.987 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-15 11:37:45.264 [error] [Extension Host] (node:10819) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2025-11-15 11:37:45.726 [info] [perf] Render performance baseline is 33ms
+2025-11-15 11:37:48.300 [error] [Extension Host] (node:10819) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-11-15 11:37:48.914 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-15 11:37:50.930 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:37:50.930 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.
+2025-11-15 11:44:26.749 [error] [Extension Host] [AsyncCompletionManager] [e47c3959-2408-4b2c-97b8-d67e69a6a668] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:486:10)
+    at abortSignal (node:internal/abort_controller:457:3)
+    at AbortController.abort (node:internal/abort_controller:505:5)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/networking.ts:105:19
+    at Xue.invoke (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at Tq.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at tde.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Fc.cancelRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Fc.getFirstMatchingRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/ghostText.ts:955:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-11-15 11:44:59.812 [error] [Extension Host] [AsyncCompletionManager] [2ada493e-33e6-462d-8167-4a6a48ea72e2] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:486:10)
+    at abortSignal (node:internal/abort_controller:457:3)
+    at AbortController.abort (node:internal/abort_controller:505:5)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/networking.ts:105:19
+    at Xue.invoke (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at Tq.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at tde.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Fc.cancelRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Fc.getFirstMatchingRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/ghostText.ts:955:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-11-15 11:46:39.312 [error] [Extension Host] [AsyncCompletionManager] [7d85d5d0-89cd-4b63-930e-57b88dd0bc7f] Request errored with AbortError: The operation was aborted.
+    at AbortSignal.abortHandler (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/@adobe/helix-fetch/src/fetch/index.js:106:17)
+    at AbortSignal.[nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:762:26)
+    at runAbort (node:internal/abort_controller:486:10)
+    at abortSignal (node:internal/abort_controller:457:3)
+    at AbortController.abort (node:internal/abort_controller:505:5)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/networking.ts:105:19
+    at Xue.invoke (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at t.fire (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at Tq.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at tde.cancel (/home/velo/.vscode/extensions/github.copilot-1.388.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Fc.cancelRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:257:41)
+    at Fc.getFirstMatchingRequest (/home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/asyncCompletions.ts:234:22)
+    at /home/velo/.vscode/extensions/github.copilot-1.388.0/lib/src/ghostText/ghostText.ts:955:22 {
+  type: 'aborted',
+  _name: 'AbortError'
+}
+2025-11-15 11:58:58.171 [warning] [LM] Model copilot/oswe-vscode-secondary is already registered. Skipping.

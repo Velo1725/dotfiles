@@ -1,0 +1,22 @@
+2025-11-13 17:34:46.373 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 17:34:46.407 [info] [getSessions] [all] starting
+2025-11-13 17:34:46.407 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 17:34:46.407 [info] [getSessions] [all] starting
+2025-11-13 17:34:46.407 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 17:34:46.407 [info] [getSessions] [all] starting
+2025-11-13 17:34:46.407 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 17:34:46.407 [info] [getSessions] [all] starting
+2025-11-13 17:34:46.407 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 17:34:46.408 [info] [getSessions] [email offline_access openid profile] starting
+2025-11-13 17:34:46.408 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 17:34:46.467 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-11-13 17:34:46.467 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 17:34:46.467 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 17:34:46.787 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 17:34:46.787 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 17:34:47.448 [info] [getSessions] [all] starting
+2025-11-13 17:34:47.448 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 17:38:12.498 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 17:38:12.498 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 18:34:41.937 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 18:34:41.937 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)

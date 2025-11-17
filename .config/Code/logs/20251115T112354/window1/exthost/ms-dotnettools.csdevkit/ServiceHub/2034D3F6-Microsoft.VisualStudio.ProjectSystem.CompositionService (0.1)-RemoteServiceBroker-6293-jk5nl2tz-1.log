@@ -1,0 +1,26 @@
+﻿11/15/2025 11:32:32 Central European Standard Time : Information : Local timezone is (UTC+01:00) Central European Time (Copenhagen)
+11/15/2025 11:32:32 Central European Standard Time: Information : 3 :Listening started.
+11/15/2025 11:32:32 Central European Standard Time: Information : 7 :{"id":2,"method":"handshake"}
+11/15/2025 11:32:32 Central European Standard Time: Information : 6 :Received request "2" for method "handshake".
+11/15/2025 11:32:32 Central European Standard Time: Information : 9 :Invoking Microsoft.VisualStudio.Utilities.ServiceBroker.GlobalBrokeredServiceContainer+View.HandshakeAsync(ServiceBrokerClientMetadata, CancellationToken)
+11/15/2025 11:32:32 Central European Standard Time : Start : handshake
+11/15/2025 11:32:32 Central European Standard Time : Stop : handshake
+11/15/2025 11:32:32 Central European Standard Time: Information : 8 :{"id":2}
+11/15/2025 11:32:32 Central European Standard Time: Information : 7 :{"id":3,"method":"requestServiceChannel"}
+11/15/2025 11:32:32 Central European Standard Time: Information : 6 :Received request "3" for method "requestServiceChannel".
+11/15/2025 11:32:32 Central European Standard Time: Information : 9 :Invoking Microsoft.VisualStudio.Utilities.ServiceBroker.GlobalBrokeredServiceContainer+View.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/15/2025 11:32:32 Central European Standard Time : Start : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time: Information : 7 :{"id":4,"method":"requestServiceChannel"}
+11/15/2025 11:32:32 Central European Standard Time: Information : 6 :Received request "4" for method "requestServiceChannel".
+11/15/2025 11:32:32 Central European Standard Time: Information : 9 :Invoking Microsoft.VisualStudio.Utilities.ServiceBroker.GlobalBrokeredServiceContainer+View.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/15/2025 11:32:32 Central European Standard Time : Start : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time : Stop : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time: Information : 8 :{"id":3}
+11/15/2025 11:32:32 Central European Standard Time : Stop : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time: Information : 8 :{"id":4}
+11/15/2025 11:32:32 Central European Standard Time: Information : 7 :{"id":5,"method":"requestServiceChannel"}
+11/15/2025 11:32:32 Central European Standard Time: Information : 6 :Received request "5" for method "requestServiceChannel".
+11/15/2025 11:32:32 Central European Standard Time: Information : 9 :Invoking Microsoft.VisualStudio.Utilities.ServiceBroker.GlobalBrokeredServiceContainer+View.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/15/2025 11:32:32 Central European Standard Time : Start : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time : Stop : requestServiceChannel
+11/15/2025 11:32:32 Central European Standard Time: Information : 8 :{"id":5}

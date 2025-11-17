@@ -1,0 +1,8 @@
+2025-11-11 22:38:49.987 [info] Started local extension host with pid 93581.
+2025-11-11 22:38:50.339 [warning] [ms-toolsai.vscode-jupyter-cell-tags]: View container 'jupyter-variables' does not exist and all views registered to it will be added to 'Explorer'.
+2025-11-11 22:38:51.454 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-11 22:38:52.157 [error] [Extension Host] (node:93581) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-11 22:38:52.557 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-11 22:38:52.773 [info] [perf] Render performance baseline is 29ms
+2025-11-11 22:38:55.396 [error] chatParticipant must be declared in package.json: claude-code

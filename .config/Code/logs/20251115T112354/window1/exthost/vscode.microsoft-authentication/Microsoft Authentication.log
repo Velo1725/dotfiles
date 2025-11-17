@@ -1,0 +1,82 @@
+2025-11-15 11:24:03.869 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:24:04.146 [info] [getSessions] [all] starting
+2025-11-15 11:24:04.146 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:24:04.146 [info] [getSessions] [all] starting
+2025-11-15 11:24:04.146 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:24:04.146 [info] [getSessions] [all] starting
+2025-11-15 11:24:04.146 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:24:04.148 [info] [getSessions] [all] starting
+2025-11-15 11:24:04.148 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:24:04.149 [info] [getSessions] [email offline_access openid profile] starting
+2025-11-15 11:24:04.149 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:24:04.409 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-11-15 11:24:04.410 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:24:04.410 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-15 11:24:04.508 [info] [getSessions] [all] starting
+2025-11-15 11:24:04.508 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:24:05.074 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:24:05.074 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-15 11:24:06.752 [info] [getSessions] [all] starting
+2025-11-15 11:24:06.752 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:11.640 [info] [getSessions] [VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:11.640 [info] [getSessions] [VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:32:11.648 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:11.649 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:32:11.703 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:11.703 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:32:18.345 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:32:18.473 [info] [getSessions] [all] starting
+2025-11-15 11:32:18.473 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:18.473 [info] [getSessions] [all] starting
+2025-11-15 11:32:18.473 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:18.473 [info] [getSessions] [all] starting
+2025-11-15 11:32:18.473 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:18.473 [info] [getSessions] [all] starting
+2025-11-15 11:32:18.473 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:21.222 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:32:21.222 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:32:21.266 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-15 11:32:22.165 [info] [getSessions] [VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:22.165 [info] [getSessions] [VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:32:22.260 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:22.261 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:32:22.341 [info] [getSessions] [all] starting
+2025-11-15 11:32:22.341 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:32:22.382 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:32:22.383 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:33:58.849 [info] [getSessions] [all] starting
+2025-11-15 11:33:58.849 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:33:58.850 [info] [getSessions] [all] starting
+2025-11-15 11:33:58.850 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:45.648 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:37:45.757 [info] [getSessions] [all] starting
+2025-11-15 11:37:45.757 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:45.757 [info] [getSessions] [all] starting
+2025-11-15 11:37:45.757 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:45.757 [info] [getSessions] [all] starting
+2025-11-15 11:37:45.757 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:45.757 [info] [getSessions] [all] starting
+2025-11-15 11:37:45.757 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:45.758 [info] [getSessions] [email offline_access openid profile] starting
+2025-11-15 11:37:45.758 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-15 11:37:45.798 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-11-15 11:37:48.468 [info] [getSessions] [VSCODE_TENANT:organizations] starting
+2025-11-15 11:37:48.469 [info] [getSessions] [VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:37:48.741 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:37:48.741 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:37:48.917 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:37:48.917 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-15 11:37:49.166 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] starting
+2025-11-15 11:37:49.166 [info] [getSessions] [6f1cc985-85e8-487e-b0dd-aa633302a731/.default VSCODE_TENANT:organizations] returned 0 session(s)
+2025-11-15 11:37:49.625 [info] [getSessions] [all] starting
+2025-11-15 11:37:49.625 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:37:50.166 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:37:50.167 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-15 11:37:50.929 [info] [getSessions] [all] starting
+2025-11-15 11:37:50.929 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:43:51.622 [info] [getSessions] [all] starting
+2025-11-15 11:43:51.622 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:43:51.625 [info] [getSessions] [all] starting
+2025-11-15 11:43:51.625 [info] [getSessions] [all] returned 0 session(s)
+2025-11-15 11:58:57.080 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-15 11:58:57.080 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)

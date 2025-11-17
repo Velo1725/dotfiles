@@ -1,0 +1,377 @@
+2025-11-13 17:34:38.670 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2025-11-13 17:34:38.670 [info] [AutoSync] Enabled.
+2025-11-13 17:34:38.670 [info] [AutoSync] Suspended until auth token is available.
+2025-11-13 17:34:45.024 [info] [AutoSync] Triggered by Interval
+2025-11-13 17:34:45.025 [info] Sync started.
+2025-11-13 17:34:45.475 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:34:45.481 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:34:45.484 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:34:45.485 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:34:45.847 [info] Mcp: Updated remote mcp
+2025-11-13 17:34:45.854 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:34:45.861 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:34:45.921 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:34:45.922 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:34:45.924 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:34:45.925 [info] Syncing profile. Profile 1
+2025-11-13 17:34:45.999 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:34:46.004 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:34:46.006 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:34:46.007 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:34:46.008 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:34:46.040 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:34:46.078 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:34:46.087 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:34:46.088 [info] Sync done. Took 1064ms
+2025-11-13 17:34:58.714 [info] [AutoSync] Triggered by Activity
+2025-11-13 17:34:58.715 [info] Sync started.
+2025-11-13 17:34:58.798 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:34:58.802 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:34:58.805 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:34:58.811 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:34:59.273 [info] Mcp: Updated remote mcp
+2025-11-13 17:34:59.279 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:34:59.283 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:34:59.352 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:34:59.360 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:34:59.362 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:34:59.373 [info] Syncing profile. Profile 1
+2025-11-13 17:34:59.377 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:34:59.378 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:34:59.380 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:34:59.381 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:34:59.382 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:34:59.386 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:34:59.436 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:34:59.438 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:34:59.439 [info] Sync done. Took 725ms
+2025-11-13 17:37:23.085 [info] [AutoSync] Triggered by Activity
+2025-11-13 17:37:23.085 [info] Sync started.
+2025-11-13 17:37:23.195 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:37:23.198 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:37:23.201 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:37:23.204 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:37:23.713 [info] Mcp: Updated remote mcp
+2025-11-13 17:37:23.722 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:37:23.725 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:37:23.820 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:37:23.823 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:37:23.824 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:37:23.825 [info] Syncing profile. Profile 1
+2025-11-13 17:37:23.828 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:37:23.830 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:37:23.831 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:37:23.832 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:37:23.833 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:37:23.835 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:37:23.878 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:37:23.879 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:37:23.880 [info] Sync done. Took 795ms
+2025-11-13 17:38:04.092 [info] [AutoSync] Triggered by Activity
+2025-11-13 17:38:04.092 [info] Sync started.
+2025-11-13 17:38:04.214 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:38:04.216 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:38:04.218 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:38:04.219 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:38:04.606 [info] Mcp: Updated remote mcp
+2025-11-13 17:38:04.621 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:38:04.623 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:38:04.694 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:38:04.696 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:38:04.696 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:38:04.697 [info] Syncing profile. Profile 1
+2025-11-13 17:38:04.699 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:38:04.701 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:38:04.702 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:38:04.703 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:38:04.705 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:38:04.707 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:38:04.747 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:38:04.748 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:38:04.749 [info] Sync done. Took 657ms
+2025-11-13 17:43:04.749 [info] [AutoSync] Triggered by Interval
+2025-11-13 17:43:04.750 [info] Sync started.
+2025-11-13 17:43:04.867 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:43:04.869 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:43:04.870 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:43:04.872 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:43:05.249 [info] Mcp: Updated remote mcp
+2025-11-13 17:43:05.257 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:43:05.260 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:43:05.331 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:43:05.333 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:43:05.334 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:43:05.334 [info] Syncing profile. Profile 1
+2025-11-13 17:43:05.337 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:43:05.339 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:43:05.340 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:43:05.342 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:43:05.343 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:43:05.345 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:43:05.388 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:43:05.389 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:43:05.390 [info] Sync done. Took 641ms
+2025-11-13 17:48:05.392 [info] [AutoSync] Triggered by Interval
+2025-11-13 17:48:05.392 [info] Sync started.
+2025-11-13 17:48:05.501 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:48:05.503 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:48:05.505 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:48:05.506 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:48:05.874 [info] Mcp: Updated remote mcp
+2025-11-13 17:48:05.882 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:48:05.885 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:48:05.962 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:48:05.964 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:48:05.965 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:48:05.965 [info] Syncing profile. Profile 1
+2025-11-13 17:48:05.968 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:48:05.970 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:48:05.971 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:48:05.972 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:48:05.974 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:48:05.976 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:48:06.023 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:48:06.024 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:48:06.025 [info] Sync done. Took 633ms
+2025-11-13 17:50:50.456 [info] [AutoSync] Triggered by Activity
+2025-11-13 17:50:50.456 [info] Sync started.
+2025-11-13 17:50:50.554 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:50:50.556 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:50:50.558 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:50:50.560 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:50:51.021 [info] Mcp: Updated remote mcp
+2025-11-13 17:50:51.035 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:50:51.042 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:50:51.117 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:50:51.118 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:50:51.119 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:50:51.119 [info] Syncing profile. Profile 1
+2025-11-13 17:50:51.123 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:50:51.126 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:50:51.127 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:50:51.129 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:50:51.130 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:50:51.132 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:50:51.179 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:50:51.180 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:50:51.181 [info] Sync done. Took 725ms
+2025-11-13 17:54:20.092 [info] [AutoSync] Triggered by Activity
+2025-11-13 17:54:20.092 [info] Sync started.
+2025-11-13 17:54:20.213 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:54:20.215 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:54:20.217 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:54:20.218 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:54:20.638 [info] Mcp: Updated remote mcp
+2025-11-13 17:54:20.646 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:54:20.653 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:54:20.755 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:54:20.764 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:54:20.765 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:54:20.766 [info] Syncing profile. Profile 1
+2025-11-13 17:54:20.769 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:54:20.771 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:54:20.772 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:54:20.774 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:54:20.775 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:54:20.777 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:54:20.814 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:54:20.816 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:54:20.816 [info] Sync done. Took 725ms
+2025-11-13 17:59:20.817 [info] [AutoSync] Triggered by Interval
+2025-11-13 17:59:20.817 [info] Sync started.
+2025-11-13 17:59:20.927 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 17:59:20.929 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 17:59:20.931 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 17:59:20.932 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 17:59:21.339 [info] Mcp: Updated remote mcp
+2025-11-13 17:59:21.347 [info] Mcp: Updated last synchronized mcp
+2025-11-13 17:59:21.350 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 17:59:21.410 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 17:59:21.412 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 17:59:21.413 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 17:59:21.413 [info] Syncing profile. Profile 1
+2025-11-13 17:59:21.415 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 17:59:21.416 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 17:59:21.417 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 17:59:21.419 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 17:59:21.420 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 17:59:21.422 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 17:59:21.457 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 17:59:21.458 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 17:59:21.459 [info] Sync done. Took 642ms
+2025-11-13 18:04:21.460 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:04:21.460 [info] Sync started.
+2025-11-13 18:04:21.575 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:04:21.577 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:04:21.579 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:04:21.580 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:04:21.908 [info] Mcp: Updated remote mcp
+2025-11-13 18:04:21.916 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:04:21.919 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:04:21.999 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:04:22.001 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:04:22.002 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:04:22.002 [info] Syncing profile. Profile 1
+2025-11-13 18:04:22.006 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:04:22.007 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:04:22.009 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:04:22.010 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:04:22.012 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:04:22.014 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:04:22.058 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:04:22.060 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:04:22.061 [info] Sync done. Took 602ms
+2025-11-13 18:04:45.749 [info] [AutoSync] Triggered by Activity
+2025-11-13 18:04:45.749 [info] Sync started.
+2025-11-13 18:04:45.811 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:04:45.814 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:04:45.816 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:04:45.818 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:04:46.243 [info] Mcp: Updated remote mcp
+2025-11-13 18:04:46.251 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:04:46.254 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:04:46.321 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:04:46.322 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:04:46.323 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:04:46.323 [info] Syncing profile. Profile 1
+2025-11-13 18:04:46.325 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:04:46.327 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:04:46.329 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:04:46.330 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:04:46.331 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:04:46.333 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:04:46.371 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:04:46.373 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:04:46.375 [info] Sync done. Took 626ms
+2025-11-13 18:09:46.375 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:09:46.375 [info] Sync started.
+2025-11-13 18:09:46.491 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:09:46.493 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:09:46.495 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:09:46.496 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:09:46.841 [info] Mcp: Updated remote mcp
+2025-11-13 18:09:46.849 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:09:46.852 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:09:46.931 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:09:46.933 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:09:46.934 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:09:46.935 [info] Syncing profile. Profile 1
+2025-11-13 18:09:46.937 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:09:46.938 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:09:46.940 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:09:46.941 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:09:46.943 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:09:46.944 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:09:46.980 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:09:46.982 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:09:46.982 [info] Sync done. Took 608ms
+2025-11-13 18:14:46.984 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:14:46.984 [info] Sync started.
+2025-11-13 18:14:47.104 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:14:47.106 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:14:47.108 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:14:47.109 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:14:47.533 [info] Mcp: Updated remote mcp
+2025-11-13 18:14:47.541 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:14:47.543 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:14:47.612 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:14:47.618 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:14:47.619 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:14:47.620 [info] Syncing profile. Profile 1
+2025-11-13 18:14:47.622 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:14:47.624 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:14:47.625 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:14:47.627 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:14:47.629 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:14:47.630 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:14:47.664 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:14:47.666 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:14:47.666 [info] Sync done. Took 683ms
+2025-11-13 18:19:47.668 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:19:47.668 [info] Sync started.
+2025-11-13 18:19:47.855 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:19:47.857 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:19:47.859 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:19:47.860 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:19:48.234 [info] Mcp: Updated remote mcp
+2025-11-13 18:19:48.254 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:19:48.258 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:19:48.326 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:19:48.328 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:19:48.328 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:19:48.329 [info] Syncing profile. Profile 1
+2025-11-13 18:19:48.332 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:19:48.334 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:19:48.336 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:19:48.337 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:19:48.339 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:19:48.341 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:19:48.375 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:19:48.377 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:19:48.377 [info] Sync done. Took 710ms
+2025-11-13 18:24:48.378 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:24:48.378 [info] Sync started.
+2025-11-13 18:24:48.492 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:24:48.497 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:24:48.500 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:24:48.501 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:24:48.839 [info] Mcp: Updated remote mcp
+2025-11-13 18:24:48.846 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:24:48.849 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:24:48.919 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:24:48.921 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:24:48.921 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:24:48.922 [info] Syncing profile. Profile 1
+2025-11-13 18:24:48.924 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:24:48.925 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:24:48.927 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:24:48.928 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:24:48.929 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:24:48.930 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:24:48.970 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:24:48.976 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:24:48.976 [info] Sync done. Took 599ms
+2025-11-13 18:29:48.977 [info] [AutoSync] Triggered by Interval
+2025-11-13 18:29:48.977 [info] Sync started.
+2025-11-13 18:29:49.152 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:29:49.154 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:29:49.156 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:29:49.157 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:29:49.576 [info] Mcp: Updated remote mcp
+2025-11-13 18:29:49.581 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:29:49.583 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:29:49.647 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:29:49.648 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:29:49.649 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:29:49.649 [info] Syncing profile. Profile 1
+2025-11-13 18:29:49.651 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:29:49.653 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:29:49.654 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:29:49.656 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:29:49.657 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:29:49.659 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:29:49.694 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:29:49.695 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:29:49.695 [info] Sync done. Took 719ms
+2025-11-13 18:34:22.293 [info] [AutoSync] Triggered by Activity
+2025-11-13 18:34:22.293 [info] Sync started.
+2025-11-13 18:34:22.404 [info] Settings: No changes found during synchronizing settings.
+2025-11-13 18:34:22.405 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-11-13 18:34:22.407 [info] Snippets: No changes found during synchronizing snippets.
+2025-11-13 18:34:22.410 [info] Tasks: No changes found during synchronizing tasks.
+2025-11-13 18:34:22.754 [info] Mcp: Updated remote mcp
+2025-11-13 18:34:22.770 [info] Mcp: Updated last synchronized mcp
+2025-11-13 18:34:22.774 [info] GlobalState: No changes found during synchronizing ui state.
+2025-11-13 18:34:22.849 [info] Extensions: No changes found during synchronizing extensions.
+2025-11-13 18:34:22.852 [info] Prompts: No changes found during synchronizing prompts.
+2025-11-13 18:34:22.853 [info] Profiles: No changes found during synchronizing profiles.
+2025-11-13 18:34:22.853 [info] Syncing profile. Profile 1
+2025-11-13 18:34:22.856 [info] Settings (Profile 1): No changes found during synchronizing settings.
+2025-11-13 18:34:22.857 [info] Keybindings (Profile 1): No changes found during synchronizing keybindings.
+2025-11-13 18:34:22.859 [info] Snippets (Profile 1): No changes found during synchronizing snippets.
+2025-11-13 18:34:22.860 [info] Tasks (Profile 1): No changes found during synchronizing tasks.
+2025-11-13 18:34:22.861 [info] Mcp (Profile 1): No changes found during synchronizing mcp.
+2025-11-13 18:34:22.863 [info] GlobalState (Profile 1): No changes found during synchronizing ui state.
+2025-11-13 18:34:22.910 [info] Extensions (Profile 1): No changes found during synchronizing extensions.
+2025-11-13 18:34:22.912 [info] Prompts (Profile 1): No changes found during synchronizing prompts.
+2025-11-13 18:34:22.912 [info] Sync done. Took 622ms

@@ -1,0 +1,56 @@
+2025-11-13 16:16:43.093 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 16:16:43.093 [info] [getSessions] [all] starting
+2025-11-13 16:16:43.093 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:43.093 [info] [getSessions] [all] starting
+2025-11-13 16:16:43.093 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:43.093 [info] [getSessions] [all] starting
+2025-11-13 16:16:43.093 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:43.094 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:16:43.094 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 16:16:43.094 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:16:45.244 [info] [getSessions] [all] starting
+2025-11-13 16:16:45.244 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:45.245 [info] [getSessions] [all] starting
+2025-11-13 16:16:45.245 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:45.246 [info] [getSessions] [all] starting
+2025-11-13 16:16:45.246 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:16:46.645 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:16:46.645 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:16:47.298 [info] [getSessions] [all] starting
+2025-11-13 16:16:47.298 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:19:54.311 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 16:19:54.396 [info] [getSessions] [all] starting
+2025-11-13 16:19:54.396 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:19:54.396 [info] [getSessions] [all] starting
+2025-11-13 16:19:54.396 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:19:54.396 [info] [getSessions] [all] starting
+2025-11-13 16:19:54.396 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:19:54.396 [info] [getSessions] [all] starting
+2025-11-13 16:19:54.396 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:19:54.421 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:19:54.421 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows and macOS
+2025-11-13 16:19:54.449 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:19:54.709 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:19:54.709 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:19:55.400 [info] [getSessions] [all] starting
+2025-11-13 16:19:55.400 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:20:01.903 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:20:01.903 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:20:02.305 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:20:02.305 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:23:17.894 [info] [getSessions] [email offline_access openid profile] starting
+2025-11-13 16:23:17.894 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-11-13 16:41:32.908 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-11-13 16:41:32.908 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-11-13 16:48:49.795 [info] [getSessions] [email offline_access openid profile] starting
+2025-11-13 16:48:49.795 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-11-13 16:49:38.020 [info] [getSessions] [all] starting
+2025-11-13 16:49:38.020 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:49:38.020 [info] [getSessions] [all] starting
+2025-11-13 16:49:38.020 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:49:38.020 [info] [getSessions] [all] starting
+2025-11-13 16:49:38.020 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:49:38.021 [info] [getSessions] [all] starting
+2025-11-13 16:49:38.021 [info] [getSessions] [all] returned 0 session(s)
+2025-11-13 16:49:43.370 [info] [getSessions] [all] starting
+2025-11-13 16:49:43.370 [info] [getSessions] [all] returned 0 session(s)

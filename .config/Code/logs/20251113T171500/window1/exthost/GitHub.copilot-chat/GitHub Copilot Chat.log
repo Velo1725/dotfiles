@@ -1,0 +1,18 @@
+2025-11-13 17:15:10.314 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-13 17:15:10.314 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-13 17:15:10.314 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-13 17:15:10.314 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-13 17:15:10.618 [info] Logged in as Velo1725
+2025-11-13 17:15:10.621 [info] Using the Electron fetcher.
+2025-11-13 17:15:11.146 [info] Got Copilot token for Velo1725
+2025-11-13 17:15:11.146 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-13 17:15:11.158 [info] activationBlocker from 'languageModelAccess' took for 728ms
+2025-11-13 17:15:11.219 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-13 17:15:11.219 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-13 17:15:11.226 [info] Registering default platform agent...
+2025-11-13 17:15:11.227 [info] activationBlocker from 'conversationFeature' took for 802ms
+2025-11-13 17:15:11.251 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-13 17:15:11.699 [info] Fetched model metadata in 1248ms dc4708c6-0280-439e-bc25-5412502d5a68
+2025-11-13 17:15:11.848 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-13 17:15:11.849 [info] ccreq:d9924c8f.copilotmd | markdown
+2025-11-13 17:15:12.016 [info] Fetched auto model in 164ms.

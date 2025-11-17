@@ -1,0 +1,346 @@
+2025-11-15 11:23:56.514 [info] Extension host with pid 1969 started
+2025-11-15 11:23:56.514 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-15 11:23:57.226 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-15 11:23:57.257 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:23:57.263 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:23:57.273 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-15 11:23:57.292 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csharp
+2025-11-15 11:23:57.676 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-15 11:23:58.035 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-15 11:23:58.202 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-15 11:23:58.259 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-15 11:23:58.311 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-15 11:23:58.515 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-15 11:23:58.680 [info] Eager extensions activated
+2025-11-15 11:23:58.682 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-15 11:23:58.784 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:23:58.787 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:23:58.811 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:23:59.032 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:24:01.302 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:24:02.127 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:24:02.227 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:24:02.584 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:24:02.594 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:24:02.659 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:24:04.216 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-15 11:25:22.615 [warning] TextEditor is closed/disposed
+2025-11-15 11:27:28.451 [warning] TextEditor is closed/disposed
+2025-11-15 11:29:55.485 [warning] TextEditor is closed/disposed
+2025-11-15 11:30:04.732 [warning] TextEditor is closed/disposed
+2025-11-15 11:30:08.250 [warning] TextEditor is closed/disposed
+2025-11-15 11:32:09.896 [warning] TextEditor is closed/disposed
+2025-11-15 11:32:11.256 [info] ExtensionService#_doActivateExtension ms-dotnettools.csdevkit, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-15 11:32:15.647 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-15 11:32:15.676 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-15 11:32:15.686 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-15 11:32:15.742 [info] Extension host with pid 1969 exiting with code 0
+2025-11-15 11:32:16.303 [info] Extension host with pid 5746 started
+2025-11-15 11:32:16.303 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-15 11:32:16.322 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-15 11:32:16.349 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:32:16.354 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:32:16.357 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-15 11:32:16.375 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csdevkit
+2025-11-15 11:32:16.451 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-15 11:32:16.497 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:32:16.504 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:32:16.557 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 11:32:16.607 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onFileSystem:git', root cause: vscode.git
+2025-11-15 11:32:16.609 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onLanguageModelChatProvider:copilot'
+2025-11-15 11:32:17.198 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onView:gitlens.views.scm.grouped'
+2025-11-15 11:32:17.730 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csdevkit
+2025-11-15 11:32:17.952 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onFileSystem:git'
+2025-11-15 11:32:17.996 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-15 11:32:18.200 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-15 11:32:18.318 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-15 11:32:18.561 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-11-15 11:32:20.285 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-15 11:32:21.736 [info] ExtensionService#_doActivateExtension ms-dotnettools.csdevkit, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-15 11:32:21.968 [info] Eager extensions activated
+2025-11-15 11:32:21.995 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:32:21.997 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:32:22.022 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:32:22.134 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:32:28.443 [warning] TextEditor is closed/disposed
+2025-11-15 11:32:30.951 [warning] TextEditor is closed/disposed
+2025-11-15 11:32:31.960 [warning] DiagnosticCollection with name 'HotReloadDiagnostics' does already exist.
+2025-11-15 11:32:31.961 [warning] DiagnosticCollection with name 'XamlDiagnostics' does already exist.
+2025-11-15 11:32:45.754 [warning] TextEditor is closed/disposed
+2025-11-15 11:32:46.843 [warning] TextEditor is closed/disposed
+2025-11-15 11:33:58.415 [warning] TextEditor is closed/disposed
+2025-11-15 11:33:58.518 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-11-15 11:34:52.880 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:22.380 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:25.346 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:25.411 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-11-15 11:35:25.428 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2025-11-15 11:35:26.539 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:27.869 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:38.347 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:39.028 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:42.887 [warning] TextEditor is closed/disposed
+2025-11-15 11:35:42.957 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-15 11:35:43.071 [info] ExtensionService#_doActivateExtension shd101wyy.markdown-preview-enhanced, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-15 11:35:45.483 [warning] TextEditor is closed/disposed
+2025-11-15 11:37:41.104 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-15 11:37:41.148 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-15 11:37:41.162 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-15 11:37:41.200 [error] An error occurred when disposing the subscriptions for extension 'ms-dotnettools.csdevkit':
+2025-11-15 11:37:41.201 [error] Error: Connection is disposed.
+    at ue (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:911731)
+    at Object.sendNotification (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:912574)
+    at Proxy.dispose (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:243244)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-15 11:37:41.262 [info] Extension host with pid 5746 exiting with code 0
+2025-11-15 11:37:43.251 [info] Extension host with pid 10819 started
+2025-11-15 11:37:43.251 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-15 11:37:43.820 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-15 11:37:43.853 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:37:43.858 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-15 11:37:43.862 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-15 11:37:43.883 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csdevkit
+2025-11-15 11:37:44.246 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csdevkit
+2025-11-15 11:37:44.709 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-15 11:37:44.941 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-15 11:37:44.984 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-15 11:37:44.985 [info] ExtensionService#_doActivateExtension ms-dotnettools.csdevkit, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-15 11:37:45.127 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-15 11:37:45.268 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-15 11:37:45.439 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-15 11:37:45.934 [info] Eager extensions activated
+2025-11-15 11:37:45.982 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:45.984 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:46.001 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:46.158 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:47.721 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:48.300 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:48.407 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 11:37:48.913 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-15 11:37:51.203 [warning] DiagnosticCollection with name 'HotReloadDiagnostics' does already exist.
+2025-11-15 11:37:51.203 [warning] DiagnosticCollection with name 'XamlDiagnostics' does already exist.
+2025-11-15 11:38:12.095 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:12.095 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:13.998 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:13.998 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:15.912 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:15.912 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:23.300 [warning] TextEditor is closed/disposed
+2025-11-15 11:38:28.541 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:28.541 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:49.989 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:49.989 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:51.852 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:51.852 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:38:55.853 [warning] TextEditor is closed/disposed
+2025-11-15 11:39:58.896 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:03.599 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:21.525 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:25.202 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:40:25.202 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:40:28.082 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:29.613 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:31.413 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:37.125 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:40.108 [warning] TextEditor is closed/disposed
+2025-11-15 11:40:40.978 [warning] TextEditor is closed/disposed
+2025-11-15 11:41:13.144 [warning] TextEditor is closed/disposed
+2025-11-15 11:41:25.012 [warning] TextEditor is closed/disposed
+2025-11-15 11:41:30.483 [warning] TextEditor is closed/disposed
+2025-11-15 11:41:38.009 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:41:38.009 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:41:49.800 [warning] TextEditor is closed/disposed
+2025-11-15 11:43:42.696 [warning] TextEditor is closed/disposed
+2025-11-15 11:43:46.608 [warning] TextEditor is closed/disposed
+2025-11-15 11:43:51.233 [warning] TextEditor is closed/disposed
+2025-11-15 11:43:51.322 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-11-15 11:43:57.616 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:03.722 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:06.112 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:14.448 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:15.076 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:16.087 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:19.639 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:23.765 [warning] TextEditor is closed/disposed
+2025-11-15 11:44:34.811 [warning] TextEditor is closed/disposed
+2025-11-15 11:45:09.417 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:09.417 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:09.417 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:09.417 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:10.053 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:10.102 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:10.102 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:10.102 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:10.102 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 11:45:43.514 [warning] TextEditor is closed/disposed
+2025-11-15 11:46:04.488 [warning] TextEditor is closed/disposed
+2025-11-15 11:46:16.810 [warning] TextEditor is closed/disposed
+2025-11-15 11:46:57.036 [warning] TextEditor is closed/disposed
+2025-11-15 11:58:31.821 [warning] TextEditor is closed/disposed
+2025-11-15 11:58:35.084 [warning] TextEditor is closed/disposed
+2025-11-15 11:58:41.569 [warning] TextEditor is closed/disposed
+2025-11-15 11:58:41.936 [warning] TextEditor is closed/disposed
+2025-11-15 11:59:14.564 [warning] TextEditor is closed/disposed
+2025-11-15 11:59:16.519 [warning] TextEditor is closed/disposed
+2025-11-15 11:59:23.300 [warning] TextEditor is closed/disposed
+2025-11-15 11:59:49.447 [warning] TextEditor is closed/disposed
+2025-11-15 12:00:30.317 [warning] TextEditor is closed/disposed
+2025-11-15 12:00:37.913 [warning] TextEditor is closed/disposed
+2025-11-15 12:00:40.687 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:00:40.769 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:00:40.769 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:00:40.769 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:02:17.689 [info] ExtensionService#_doActivateExtension vscode.references-view, startup: false, activationEvent: 'onCommand:editor.action.showReferences'
+2025-11-15 12:08:37.546 [warning] TextEditor is closed/disposed
+2025-11-15 12:09:31.871 [warning] TextEditor is closed/disposed
+2025-11-15 12:09:33.090 [warning] TextEditor is closed/disposed
+2025-11-15 12:09:34.694 [warning] TextEditor is closed/disposed
+2025-11-15 12:10:00.876 [warning] TextEditor is closed/disposed
+2025-11-15 12:12:40.235 [warning] TextEditor is closed/disposed
+2025-11-15 12:14:23.612 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:23.612 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:26.239 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:26.240 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:26.784 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:26.784 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:27.095 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:27.095 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:27.408 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:27.409 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:34.620 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:14:34.620 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-15 12:15:00.365 [warning] TextEditor is closed/disposed
+2025-11-15 12:16:48.611 [warning] TextEditor is closed/disposed
+2025-11-15 12:20:27.925 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:06.979 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:09.564 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:17.708 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:23.785 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:33.356 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:39.414 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:46.395 [warning] TextEditor is closed/disposed
+2025-11-15 12:21:51.597 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:00.302 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:27.535 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:33.679 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:37.819 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:38.899 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:39.456 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:40.836 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:41.821 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:45.724 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:47.605 [warning] TextEditor is closed/disposed
+2025-11-15 12:22:49.732 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-15 12:22:50.201 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2025-11-15 12:23:43.648 [warning] TextEditor is closed/disposed
+2025-11-15 12:23:45.410 [warning] TextEditor is closed/disposed
+2025-11-15 12:23:45.828 [warning] TextEditor is closed/disposed
+2025-11-15 12:23:55.710 [warning] TextEditor is closed/disposed
+2025-11-15 12:24:07.430 [warning] TextEditor is closed/disposed
+2025-11-15 12:26:52.995 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-15 12:26:53.030 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-15 12:26:53.031 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.1/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-15 12:26:53.070 [error] An error occurred when disposing the subscriptions for extension 'ms-dotnettools.csdevkit':
+2025-11-15 12:26:53.075 [error] Error: Connection is disposed.
+    at ue (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:911731)
+    at Object.sendNotification (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:912574)
+    at Proxy.dispose (/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/dist/extension.js:2:243244)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-15 12:26:53.100 [error] ProxyResolver#resolveProxy undefined Canceled: Canceled
+    at new MR (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:116391)
+    at U4.U (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121001)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118495)
+    at zb.resolveProxy (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:111:74817)
+    at Object.resolveProxy (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:203:25819)
+    at useProxySettings (/opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:208:16)
+    at /opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:145:13
+    at /opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:788:13
+    at processTicksAndRejections (node:internal/process/task_queues:105:5) 
+2025-11-15 12:26:53.121 [info] Extension host with pid 10819 exiting with code 0

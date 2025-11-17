@@ -1,0 +1,15 @@
+
+Could not find the architecture of the dotnet host dotnet. If this host does not match the architecture x64:
+Please set the PATH to a dotnet host that matches the architecture x64. An incorrect architecture will cause instability for the extension ms-dotnettools.csharp.
+
+ms-dotnettools.csharp: Trying to install .NET 9.0.11~x64 but it already exists. No downloads or changes were made.
+
+Could not find the architecture of the dotnet host dotnet. If this host does not match the architecture x64:
+Please set the PATH to a dotnet host that matches the architecture x64. An incorrect architecture will cause instability for the extension ms-dotnettools.csdevkit.
+
+
+Could not find the architecture of the dotnet host dotnet. If this host does not match the architecture x64:
+Please set the PATH to a dotnet host that matches the architecture x64. An incorrect architecture will cause instability for the extension ms-dotnettools.csdevkit.
+
+ms-dotnettools.csdevkit requested to download the .NET ASP.NET Runtime.
+Downloading .NET version(s) 9.0.11~x64~aspnetcore ....

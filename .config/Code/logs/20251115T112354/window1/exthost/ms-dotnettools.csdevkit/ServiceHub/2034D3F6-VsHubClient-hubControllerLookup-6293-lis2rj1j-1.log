@@ -1,0 +1,8 @@
+﻿11/15/2025 11:32:30 Central European Standard Time : Information : Local timezone is (UTC+01:00) Central European Time (Copenhagen)
+11/15/2025 11:32:30 Central European Standard Time : Information : Acquiring semaphore to try to start the Controller.
+11/15/2025 11:32:30 Central European Standard Time : Information : Beginning to try to start the Controller.
+11/15/2025 11:32:30 Central European Standard Time : Information : Starting hub controller
+11/15/2025 11:32:30 Central European Standard Time : Information : Setting environment variable 'ServiceHubCurrentOsLocale' to 'en-US' in the "/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-controller.linux-x64/Microsoft.VisualStudio.Code.ServiceController" process.
+11/15/2025 11:32:30 Central European Standard Time : Information : Setting environment variable 'ServiceHubLocationServicePipeName' to 'c092a6f676' in the "/home/velo/.vscode/extensions/ms-dotnettools.csdevkit-1.80.2-linux-x64/components/vs-green-server/platforms/linux-x64/node_modules/@microsoft/visualstudio-controller.linux-x64/Microsoft.VisualStudio.Code.ServiceController" process.
+11/15/2025 11:32:30 Central European Standard Time : Information : Attempting to connect to location service pipe at 'c092a6f676'.
+11/15/2025 11:32:30 Central European Standard Time : Information : Hub controller started. PID 6335

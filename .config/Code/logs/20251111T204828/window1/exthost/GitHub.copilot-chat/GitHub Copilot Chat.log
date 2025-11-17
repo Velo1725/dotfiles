@@ -1,0 +1,28 @@
+2025-11-11 20:58:20.985 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-11-11 20:58:20.985 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-11-11 20:58:20.985 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-11-11 20:58:20.985 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-11-11 20:58:21.006 [info] Logged in as Velo1725
+2025-11-11 20:58:21.009 [info] Using the Electron fetcher.
+2025-11-11 20:58:31.472 [error] Copilot extension not found
+2025-11-11 20:58:31.472 [warning] Copilot API is undefined, unable to register context provider.
+2025-11-11 20:58:33.012 [info] FetcherService: electron-fetch failed with error: net::ERR_NAME_NOT_RESOLVED
+2025-11-11 20:58:33.014 [info] FetcherService: electron-fetch failed with error: net::ERR_NAME_NOT_RESOLVED
+2025-11-11 20:58:33.016 [error] Error fetching available embedding types: Error: net::ERR_NAME_NOT_RESOLVED
+2025-11-11 20:58:43.554 [info] FetcherService: node-fetch failed with error: fetch failed
+2025-11-11 20:58:43.566 [info] FetcherService: node-fetch failed with error: fetch failed
+2025-11-11 20:58:50.784 [info] Got Copilot token for Velo1725
+2025-11-11 20:58:50.784 [info] Copilot Chat: 0.32.5, VS Code: 1.105.1
+2025-11-11 20:58:50.822 [info] activationBlocker from 'languageModelAccess' took for 19370ms
+2025-11-11 20:58:50.881 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-11-11 20:58:50.881 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-11-11 20:58:50.897 [info] Registering default platform agent...
+2025-11-11 20:58:50.898 [info] activationBlocker from 'conversationFeature' took for 19453ms
+2025-11-11 20:58:54.315 [info] Fetched model metadata in 3408ms 16a6b1c8-01f5-4312-b862-9c967c7236af
+2025-11-11 20:58:54.600 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-11-11 20:58:55.279 [info] Latest entry: ccreq:latest.copilotmd
+2025-11-11 20:58:55.279 [info] ccreq:6f5b325c.copilotmd | markdown
+2025-11-11 20:58:56.978 [info] Fetched auto model in 1177ms.
+2025-11-11 20:59:03.832 [info] Refetch model metadata: Succeeded in 3538ms 432087a2-2303-4991-8a1f-0d7d203b0263 (7AA5:190644:C9110D:EA3D69:69139585) using electron-fetch with status 200.
+2025-11-11 20:59:06.483 [info] Refetch model metadata: Succeeded in 2650ms d7d60a56-91d5-4949-9fd6-0438eae89726 (0EF2:30604:D6F7CC:F8136D:69139588) using node-http with status 200.
+2025-11-11 20:59:08.444 [info] Refetch model metadata: Succeeded in 1961ms c3784747-c99d-4c84-a0cb-f669feb6007f (747A:190644:C91FA8:EA4EED:6913958B) using node-fetch with status 200.

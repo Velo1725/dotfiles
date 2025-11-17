@@ -1,0 +1,10 @@
+2025-11-13 16:49:43.565 [info] --------------------------------------------------------------------------------
+2025-11-13 16:49:43.565 [info] Razor.VSCode version 10.0.0-preview.25552.2
+2025-11-13 16:49:43.565 [info] --------------------------------------------------------------------------------
+2025-11-13 16:49:43.565 [info] Razor's log level is currently set to 'Info'
+2025-11-13 16:49:43.565 [info]  - To change Razor's log level use the gear icon on the output window
+2025-11-13 16:49:43.565 [info]  - To report issues invoke the 'Report a Razor issue' command via the command palette.
+2025-11-13 16:49:43.565 [info] -----------------------------------------------------------------------------------------------------------------------------
+2025-11-13 16:49:43.565 [info] 
+2025-11-13 16:49:50.515 [info] [Razor.LanguageClient.Cohost.RazorCohostDynamicRegistrationService] Requesting 24 Razor cohost registrations.
+2025-11-13 16:49:50.528 [info] [Razor.LanguageClient.Cohost.CohostStartupService] Razor extension startup finished.

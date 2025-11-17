@@ -1,0 +1,195 @@
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-chat-features for .NET installation requests
+
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension AykutSarac.jsoncrack-vscode for .NET installation requests
+
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension bilalekrem.scenebuilderextension for .NET installation requests
+
+11/11/2025, 20:58:20 814 DotnetVSCodeExtensionFound
+true
+Checking extension GrapeCity.gc-excelviewer for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension mechatroner.rainbow-csv for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.black-formatter for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.vscode-python-envs for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-cell-tags for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-slideshow for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpptools-themes for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension PKief.material-icon-theme for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension redhat.fabric8-analytics for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r-syntax for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension tomoki1207.pdf for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-debug for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-dependency for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-pack for .NET installation requests
+
+11/11/2025, 20:58:20 815 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-test for .NET installation requests
+
+11/11/2025, 20:59:28 70 DotnetVSCodeExtensionChange
+true
+A change was detected in the extensions. Installing .NET for new extensions.
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-chat-features for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension AykutSarac.jsoncrack-vscode for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension bilalekrem.scenebuilderextension for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension GrapeCity.gc-excelviewer for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension mechatroner.rainbow-csv for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.black-formatter for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-python.vscode-python-envs for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-cell-tags for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-toolsai.vscode-jupyter-slideshow for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.cpptools-themes for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension PKief.material-icon-theme for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension redhat.fabric8-analytics for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension REditorSupport.r-syntax for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension tomoki1207.pdf for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-debug for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-dependency for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-pack for .NET installation requests
+
+11/11/2025, 20:59:28 71 DotnetVSCodeExtensionFound
+true
+Checking extension vscjava.vscode-java-test for .NET installation requests

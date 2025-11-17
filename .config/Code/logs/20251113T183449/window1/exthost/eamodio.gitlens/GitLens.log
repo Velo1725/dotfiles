@@ -1,0 +1,15 @@
+2025-11-13 18:34:57.896 [info] GitLens v17.7.0 activating in Visual Studio Code (1.105.1) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (vscode|38cff679bf1fdd75f3a1c97517b9c00f811bf2a6bded9550301128eb0d5c1022|5e164005-dd58-4ee5-a145-067e1827adba1763055290292)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2025-11-13 22:45:09.918 [info] GitLens v17.7.0 activating in Visual Studio Code (1.105.1) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (vscode|38cff679bf1fdd75f3a1c97517b9c00f811bf2a6bded9550301128eb0d5c1022|5e164005-dd58-4ee5-a145-067e1827adba1763055290292)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2025-11-13 22:45:12.433 [info] [2025-11-13 21:45:12.191] Failed to delete CLI proxy README: EntryNotFound (FileSystemError): Unable to delete nonexistent file 'vscode-userdata:/home/velo/.config/Code/User/globalStorage/eamodio.gitlens/README.md'
+
+2025-11-13 22:45:32.382 [info] GitLens v17.7.0 activating in Visual Studio Code (1.105.1) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (vscode|38cff679bf1fdd75f3a1c97517b9c00f811bf2a6bded9550301128eb0d5c1022|5e164005-dd58-4ee5-a145-067e1827adba1763055290292)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+[2025-11-13 21:45:32.076] [GIT    *517ms] [/home/velo/DTU/Semester-5/RoboRally] git rev-parse --show-toplevel [*517ms] (slow)
+
+2025-11-13 22:45:42.406 [info] GitLens v17.7.1 activating in Visual Studio Code (1.105.1) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (vscode|38cff679bf1fdd75f3a1c97517b9c00f811bf2a6bded9550301128eb0d5c1022|3961c26b-0b34-4881-99b6-2e0ffbf42a5a1763070340466)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+

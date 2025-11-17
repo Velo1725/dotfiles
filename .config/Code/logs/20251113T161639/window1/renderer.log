@@ -1,0 +1,33 @@
+2025-11-13 16:16:41.053 [info] Started local extension host with pid 1916.
+2025-11-13 16:16:41.438 [warning] [ms-toolsai.vscode-jupyter-cell-tags]: View container 'jupyter-variables' does not exist and all views registered to it will be added to 'Explorer'.
+2025-11-13 16:16:42.260 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-13 16:16:42.785 [error] [Extension Host] (node:1916) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-13 16:16:42.867 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-13 16:16:43.685 [info] [perf] Render performance baseline is 24ms
+2025-11-13 16:16:44.197 [info] Auto updating outdated extensions. ms-python.vscode-python-envs, vscjava.vscode-java-dependency
+2025-11-13 16:16:45.356 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-13 16:19:47.005 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-11-13 16:19:47.162 [info] Started local extension host with pid 7010.
+2025-11-13 16:19:47.440 [error] Extension 'ms-python.vscode-python-envs' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): terminalShellEnv, terminalDataWriteEvent
+product.json (WINS): terminalShellEnv
+2025-11-13 16:19:48.028 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-13 16:19:48.354 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-13 16:19:49.820 [info] [perf] Render performance baseline is 26ms
+2025-11-13 16:19:50.882 [error] Extension 'ms-python.vscode-python-envs' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): terminalShellEnv, terminalDataWriteEvent
+product.json (WINS): terminalShellEnv
+2025-11-13 16:19:50.952 [warning] [ms-toolsai.vscode-jupyter-cell-tags]: View container 'jupyter-variables' does not exist and all views registered to it will be added to 'Explorer'.
+2025-11-13 16:19:53.347 [error] [Extension Host] (node:7010) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-13 16:19:53.758 [error] [Extension Host] (node:7010) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2025-11-13 16:19:54.003 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-13 16:48:31.011 [warning] Settings pattern "mcp" doesn't match any settings
+2025-11-13 16:48:31.011 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-11-13 16:48:31.295 [warning] Settings pattern "GitHub.copilot.manageExtension" doesn't match any settings
+2025-11-13 16:48:53.841 [warning] Settings pattern "mcp" doesn't match any settings
+2025-11-13 16:48:53.989 [warning] Settings pattern "GitHub.copilot.manageExtension" doesn't match any settings
+2025-11-13 16:49:37.672 [warning] [redhat.java]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-11-13 16:49:37.674 [warning] [twxs.cmake]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2025-11-13 16:49:39.420 [error] [Extension Host] (node:7010) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.

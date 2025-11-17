@@ -1,0 +1,4 @@
+INFO 13/11/2025, 22:45:43: starting RHDA extension 0.10.1
+INFO 13/11/2025, 22:49:05: generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/package.json"
+WARN 13/11/2025, 22:49:05: component analysis error: npm is not accessible. Please ensure it is installed via npm, corepack, or your version manager.
+INFO 13/11/2025, 22:49:05: done generating component analysis diagnostics for "/home/velo/DTU/Semester-5/RoboRally/web-app/package.json"

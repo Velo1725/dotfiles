@@ -1,0 +1,794 @@
+2025-11-13 18:34:51.565 [info] Extension host with pid 35380 started
+2025-11-13 18:34:51.565 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-13 18:34:52.329 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-13 18:34:52.366 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 18:34:52.373 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 18:34:52.379 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-13 18:34:52.406 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csharp
+2025-11-13 18:34:52.809 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-13 18:34:53.221 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-13 18:34:53.389 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-13 18:34:53.444 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-13 18:34:53.446 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-13 18:34:53.595 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-13 18:34:53.822 [info] Eager extensions activated
+2025-11-13 18:34:53.948 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:53.950 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:53.970 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:54.182 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:55.917 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:56.434 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:56.519 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 18:34:56.783 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 18:34:56.791 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 18:34:56.837 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 18:34:56.883 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-13 18:34:57.959 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-13 18:35:00.498 [info] ExtensionService#_doActivateExtension REditorSupport.r, startup: false, activationEvent: 'onCommand:r.plot.zoomOut'
+2025-11-13 18:35:00.671 [error] TypeError: The argument 'file' cannot be empty. Received ''
+    at normalizeSpawnArguments (node:child_process:572:11)
+    at Object.spawn (node:child_process:812:13)
+    at R (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1082162)
+    at t.LanguageService.spawnServer (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1382417)
+    at Server.<anonymous> (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1384731)
+    at Object.onceWrapper (node:events:633:28)
+    at Server.emit (node:events:519:28)
+    at emitListeningNT (node:net:1983:10)
+    at processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-13 18:35:20.244 [warning] Illegal argument: TextEditor(vs.editor.ICodeEditor:1,$model1)
+2025-11-13 18:35:20.975 [warning] TextEditor is closed/disposed
+2025-11-13 18:36:34.521 [warning] TextEditor is closed/disposed
+2025-11-13 18:37:09.686 [warning] TextEditor is closed/disposed
+2025-11-13 18:37:46.814 [warning] TextEditor is closed/disposed
+2025-11-13 18:37:51.531 [warning] TextEditor is closed/disposed
+2025-11-13 18:38:01.595 [warning] TextEditor is closed/disposed
+2025-11-13 18:38:05.877 [warning] TextEditor is closed/disposed
+2025-11-13 18:38:11.649 [warning] TextEditor is closed/disposed
+2025-11-13 18:38:25.693 [warning] TextEditor is closed/disposed
+2025-11-13 18:38:28.989 [warning] TextEditor is closed/disposed
+2025-11-13 18:59:09.829 [warning] TextEditor is closed/disposed
+2025-11-13 19:00:44.830 [warning] TextEditor is closed/disposed
+2025-11-13 19:00:53.568 [warning] TextEditor is closed/disposed
+2025-11-13 19:01:31.984 [warning] TextEditor is closed/disposed
+2025-11-13 19:03:16.663 [warning] TextEditor is closed/disposed
+2025-11-13 19:08:00.715 [warning] TextEditor is closed/disposed
+2025-11-13 19:09:26.756 [warning] TextEditor is closed/disposed
+2025-11-13 19:21:02.332 [warning] TextEditor is closed/disposed
+2025-11-13 19:26:44.798 [warning] TextEditor is closed/disposed
+2025-11-13 19:26:47.260 [warning] TextEditor is closed/disposed
+2025-11-13 19:27:57.444 [warning] TextEditor is closed/disposed
+2025-11-13 19:28:02.020 [warning] TextEditor is closed/disposed
+2025-11-13 19:29:25.321 [warning] TextEditor is closed/disposed
+2025-11-13 19:29:58.753 [error] Error: Soft Assertion Failed
+
+Error: Soft Assertion Failed
+    at Hnt (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:416:12497)
+    at OQ._trackSurvivalRate (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8465)
+    at OQ._handleAcceptance (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8163)
+    at OQ.handleEndOfLifetime (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:7516)
+    at da.handleEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:148546)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166911
+    at Xt.G (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:156973)
+    at Xt.$handleInlineCompletionEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166892)
+    at U4.S (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120964)
+    at U4.Q (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120744)
+    at U4.M (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:119833)
+    at U4.L (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118938)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117735)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:8616)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6908)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Timeout._onTimeout (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:414:12)
+    at listOnTimeout (node:internal/timers:588:17)
+    at processTimers (node:internal/timers:523:7)
+2025-11-13 19:33:10.870 [warning] TextEditor is closed/disposed
+2025-11-13 19:38:40.429 [warning] TextEditor is closed/disposed
+2025-11-13 19:38:41.262 [warning] TextEditor is closed/disposed
+2025-11-13 19:38:41.721 [warning] TextEditor is closed/disposed
+2025-11-13 19:38:42.784 [warning] TextEditor is closed/disposed
+2025-11-13 19:40:36.433 [warning] TextEditor is closed/disposed
+2025-11-13 19:43:42.972 [warning] TextEditor is closed/disposed
+2025-11-13 19:43:44.551 [warning] TextEditor is closed/disposed
+2025-11-13 19:46:38.870 [warning] TextEditor is closed/disposed
+2025-11-13 19:46:56.687 [warning] TextEditor is closed/disposed
+2025-11-13 19:47:55.222 [warning] TextEditor is closed/disposed
+2025-11-13 19:47:59.523 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:01.214 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:02.352 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-11-13 19:48:05.649 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:07.021 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:07.811 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:08.912 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:09.924 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:11.236 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:12.918 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:13.741 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:14.513 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:15.175 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:32.383 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:32.878 [warning] TextEditor is closed/disposed
+2025-11-13 19:48:40.432 [warning] TextEditor is closed/disposed
+2025-11-13 19:51:49.071 [warning] TextEditor is closed/disposed
+2025-11-13 19:51:49.596 [warning] TextEditor is closed/disposed
+2025-11-13 19:53:04.786 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 19:58:06.253 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:03:07.728 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:08:09.181 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:13:10.644 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:18:12.108 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:23:13.564 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:28:15.026 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:33:16.482 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:38:17.930 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:43:19.389 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:48:20.850 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:52:41.516 [warning] TextEditor is closed/disposed
+2025-11-13 20:52:42.205 [warning] TextEditor is closed/disposed
+2025-11-13 20:52:50.936 [warning] TextEditor is closed/disposed
+2025-11-13 20:53:22.328 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:58:23.811 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 20:58:34.578 [warning] TextEditor is closed/disposed
+2025-11-13 20:59:03.494 [warning] TextEditor is closed/disposed
+2025-11-13 20:59:10.066 [warning] TextEditor is closed/disposed
+2025-11-13 20:59:15.351 [warning] TextEditor is closed/disposed
+2025-11-13 20:59:16.053 [warning] TextEditor is closed/disposed
+2025-11-13 21:03:25.314 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:05:02.540 [warning] TextEditor is closed/disposed
+2025-11-13 21:07:15.612 [warning] TextEditor is closed/disposed
+2025-11-13 21:07:18.327 [warning] TextEditor is closed/disposed
+2025-11-13 21:07:56.874 [warning] TextEditor is closed/disposed
+2025-11-13 21:08:26.807 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:11:48.318 [error] Error: Soft Assertion Failed
+
+Error: Soft Assertion Failed
+    at Hnt (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:416:12497)
+    at OQ._trackSurvivalRate (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8465)
+    at OQ._handleAcceptance (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8163)
+    at OQ.handleEndOfLifetime (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:7516)
+    at da.handleEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:148546)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166911
+    at Xt.G (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:156973)
+    at Xt.$handleInlineCompletionEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166892)
+    at U4.S (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120964)
+    at U4.Q (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120744)
+    at U4.M (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:119833)
+    at U4.L (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118938)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117735)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:8616)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6908)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Timeout._onTimeout (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:414:12)
+    at listOnTimeout (node:internal/timers:588:17)
+    at processTimers (node:internal/timers:523:7)
+2025-11-13 21:13:28.336 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:16:04.421 [warning] TextEditor is closed/disposed
+2025-11-13 21:16:10.060 [warning] TextEditor is closed/disposed
+2025-11-13 21:16:27.780 [warning] TextEditor is closed/disposed
+2025-11-13 21:16:30.658 [warning] TextEditor is closed/disposed
+2025-11-13 21:17:53.406 [warning] TextEditor is closed/disposed
+2025-11-13 21:17:54.664 [warning] TextEditor is closed/disposed
+2025-11-13 21:17:56.762 [warning] TextEditor is closed/disposed
+2025-11-13 21:18:02.163 [warning] TextEditor is closed/disposed
+2025-11-13 21:18:04.764 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:04.764 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:18.470 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:18.470 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:19.199 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:19.199 [warning] ms-dotnettools.csharp - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-13 21:18:29.816 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:20:15.093 [warning] TextEditor is closed/disposed
+2025-11-13 21:23:31.305 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:28:31.737 [warning] TextEditor is closed/disposed
+2025-11-13 21:28:32.819 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:28:49.782 [warning] TextEditor is closed/disposed
+2025-11-13 21:29:36.102 [warning] TextEditor is closed/disposed
+2025-11-13 21:32:16.677 [warning] TextEditor is closed/disposed
+2025-11-13 21:32:17.483 [warning] TextEditor is closed/disposed
+2025-11-13 21:33:34.331 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:38:35.843 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:43:37.312 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:45:26.217 [error] [GitHub.copilot-chat] provider FAILED
+2025-11-13 21:45:26.217 [error] Error: An unexpected error occurred: {"type":"unknown","reason":"Response contained no choices.","requestId":"3fce9bd2-0337-45c5-8ee3-e716e7f1f016"}
+    at zl (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1435:17066)
+    at kd.mapChatFetcherErrorToNoNextEditReason (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1644:2677)
+    at /home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1644:124
+2025-11-13 21:48:38.789 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:53:40.263 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 21:55:53.026 [info] ExtensionService#_doActivateExtension vscode.references-view, startup: false, activationEvent: 'onCommand:editor.action.showReferences'
+2025-11-13 21:58:41.753 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:03:43.247 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:04:37.419 [warning] TextEditor is closed/disposed
+2025-11-13 22:04:46.789 [warning] TextEditor is closed/disposed
+2025-11-13 22:04:59.406 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:00.307 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:07.244 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:11.868 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:17.691 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:18.387 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:25.318 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:27.030 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:30.145 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:32.540 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:33.649 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:34.805 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:35.526 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:36.041 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:36.581 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:37.582 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:37.965 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:40.841 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:41.466 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:42.160 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:44.001 [warning] TextEditor is closed/disposed
+2025-11-13 22:05:44.814 [warning] TextEditor is closed/disposed
+2025-11-13 22:08:44.752 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:09:25.271 [warning] TextEditor is closed/disposed
+2025-11-13 22:13:46.249 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:18:47.733 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:19:02.542 [warning] TextEditor is closed/disposed
+2025-11-13 22:19:27.783 [warning] TextEditor is closed/disposed
+2025-11-13 22:19:28.380 [warning] TextEditor is closed/disposed
+2025-11-13 22:19:54.026 [warning] TextEditor is closed/disposed
+2025-11-13 22:23:49.212 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:23:53.663 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:23.250 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:24.482 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:29.162 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:29.842 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:31.169 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:31.469 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:32.730 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:33.373 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:33.994 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:35.022 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:35.433 [warning] TextEditor is closed/disposed
+2025-11-13 22:24:48.728 [warning] TextEditor is closed/disposed
+2025-11-13 22:28:50.710 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:33:52.176 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:34:20.580 [warning] TextEditor is closed/disposed
+2025-11-13 22:38:53.655 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:43:55.123 [error] TypeError: terminated
+    at Fetch.onAborted (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2042:49)
+    at Fetch.emit (node:events:519:28)
+    at Fetch.terminate (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:92:10)
+    at Object.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/web/fetch/index.js:2223:34)
+    at Request.onError (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/request.js:301:27)
+    at Object.errorRequest (/opt/visual-studio-code/resources/app/node_modules/undici/lib/core/util.js:836:13)
+    at Socket.onHttpSocketClose (/opt/visual-studio-code/resources/app/node_modules/undici/lib/dispatcher/client-h1.js:939:10)
+    at Socket.emit (node:events:531:35)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-11-13 22:45:03.621 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-13 22:45:03.657 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-13 22:45:03.666 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-13 22:45:03.715 [info] Extension host with pid 35380 exiting with code 0
+2025-11-13 22:45:04.564 [info] Extension host with pid 114685 started
+2025-11-13 22:45:04.564 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-13 22:45:04.678 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-13 22:45:04.703 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:45:04.707 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:45:04.710 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-13 22:45:04.726 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csharp
+2025-11-13 22:45:04.793 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:04.799 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:04.847 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:04.894 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-13 22:45:04.935 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onFileSystem:git', root cause: vscode.git
+2025-11-13 22:45:04.937 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onLanguageModelChatProvider:copilot'
+2025-11-13 22:45:05.483 [info] ExtensionService#_doActivateExtension REditorSupport.r, startup: false, activationEvent: 'onCommand:r.plot.zoomOut'
+2025-11-13 22:45:05.610 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-11-13 22:45:05.780 [info] ExtensionService#_doActivateExtension vscode.references-view, startup: false, activationEvent: 'onCommand:editor.action.showReferences'
+2025-11-13 22:45:05.952 [error] TypeError: The argument 'file' cannot be empty. Received ''
+	at normalizeSpawnArguments (node:child_process:572:11)
+	at Object.spawn (node:child_process:812:13)
+	at R (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1082162)
+	at t.LanguageService.spawnServer (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1382417)
+	at Server.<anonymous> (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1384731)
+	at Object.onceWrapper (node:events:633:28)
+	at Server.emit (node:events:519:28)
+	at emitListeningNT (node:net:1983:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-13 22:45:06.161 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-13 22:45:06.384 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onFileSystem:git'
+2025-11-13 22:45:06.427 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-13 22:45:06.651 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-13 22:45:06.762 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-13 22:45:06.928 [info] Eager extensions activated
+2025-11-13 22:45:07.030 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:07.032 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:07.048 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:07.201 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:08.901 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:08.995 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:09.028 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-13 22:45:28.458 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-13 22:45:28.482 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-13 22:45:28.492 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-13 22:45:28.517 [info] Extension host with pid 114685 exiting with code 0
+2025-11-13 22:45:29.653 [info] Extension host with pid 115393 started
+2025-11-13 22:45:29.653 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-13 22:45:29.866 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-13 22:45:29.893 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:45:29.897 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:45:29.901 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-13 22:45:29.918 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onLanguage:csharp', root cause: ms-dotnettools.csharp
+2025-11-13 22:45:29.993 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:30.000 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:30.055 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:45:30.105 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-13 22:45:30.149 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onFileSystem:git', root cause: vscode.git
+2025-11-13 22:45:30.151 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onLanguageModelChatProvider:copilot'
+2025-11-13 22:45:30.725 [info] ExtensionService#_doActivateExtension REditorSupport.r, startup: false, activationEvent: 'onCommand:r.plot.zoomOut'
+2025-11-13 22:45:30.863 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-11-13 22:45:31.047 [info] ExtensionService#_doActivateExtension vscode.references-view, startup: false, activationEvent: 'onCommand:editor.action.showReferences'
+2025-11-13 22:45:31.053 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onView:gitlens.views.scm.grouped'
+2025-11-13 22:45:31.383 [error] TypeError: The argument 'file' cannot be empty. Received ''
+	at normalizeSpawnArguments (node:child_process:572:11)
+	at Object.spawn (node:child_process:812:13)
+	at R (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1082162)
+	at t.LanguageService.spawnServer (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1382417)
+	at Server.<anonymous> (/home/velo/.vscode/extensions/reditorsupport.r-2.8.6/dist/extension.js:2:1384731)
+	at Object.onceWrapper (node:events:633:28)
+	at Server.emit (node:events:519:28)
+	at emitListeningNT (node:net:1983:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-13 22:45:31.706 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: false, activationEvent: 'onLanguage:csharp'
+2025-11-13 22:45:31.918 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onFileSystem:git'
+2025-11-13 22:45:31.959 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-13 22:45:32.232 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-13 22:45:32.345 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-13 22:45:32.587 [info] Eager extensions activated
+2025-11-13 22:45:32.610 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-11-13 22:45:34.245 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-13 22:45:34.311 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:34.313 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:34.335 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:34.423 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:39.881 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-13 22:45:39.905 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2025-11-13 22:45:39.914 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:15:28696)
+    at /home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18273
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/home/velo/.vscode/extensions/eamodio.gitlens-17.7.0/dist/gitlens.js:292:18255)
+    at Hi (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at E2.b (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at E2.dispose (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at SZ.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-13 22:45:39.944 [info] Extension host with pid 115393 exiting with code 0
+2025-11-13 22:45:41.435 [info] Extension host with pid 117289 started
+2025-11-13 22:45:41.435 [info] Skipping acquiring lock for /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963.
+2025-11-13 22:45:41.596 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-13 22:45:41.639 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onView:gitlens.views.home'
+2025-11-13 22:45:42.040 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'api', root cause: eamodio.gitlens
+2025-11-13 22:45:42.423 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: eamodio.gitlens
+2025-11-13 22:45:42.492 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-13 22:45:42.500 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onLanguageModelChatProvider:copilot'
+2025-11-13 22:45:43.237 [info] ExtensionService#_doActivateExtension redhat.fabric8-analytics, startup: true, activationEvent: 'workspaceContains:**/package.json,**/pom.xml,**/go.mod,**/requirements.txt,**/build.gradle,**/Dockerfile,**/Containerfile'
+2025-11-13 22:45:43.360 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: true, activationEvent: 'workspaceContains:**/*.{csproj,csx,cake}', root cause: ms-dotnettools.csharp
+2025-11-13 22:45:43.419 [info] ExtensionService#_doActivateExtension AykutSarac.jsoncrack-vscode, startup: true, activationEvent: 'workspaceContains:**/*.{json}'
+2025-11-13 22:45:43.552 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-11-13 22:45:43.616 [info] ExtensionService#_doActivateExtension ms-dotnettools.csharp, startup: true, activationEvent: 'workspaceContains:**/*.{csproj,csx,cake}'
+2025-11-13 22:45:44.024 [info] Eager extensions activated
+2025-11-13 22:45:44.070 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-13 22:45:44.130 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:44.131 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:44.152 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:45.812 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-wsl, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:45.918 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-13 22:45:45.932 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at sqt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:509:5906)
+2025-11-13 22:48:59.528 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:48:59.537 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:48:59.616 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-13 22:48:59.817 [info] ExtensionService#_doActivateExtension GrapeCity.gc-excelviewer, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:48:59.820 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-11-13 22:49:00.158 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-11-13 22:49:00.171 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2025-11-13 22:50:36.769 [warning] TextEditor is closed/disposed
+2025-11-13 22:52:55.493 [error] Error: Soft Assertion Failed
+
+Error: Soft Assertion Failed
+    at Hnt (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:416:12497)
+    at OQ._trackSurvivalRate (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8465)
+    at OQ._handleAcceptance (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:8163)
+    at OQ.handleEndOfLifetime (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:1664:7516)
+    at da.handleEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:148546)
+    at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166911
+    at Xt.G (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:156973)
+    at Xt.$handleInlineCompletionEndOfLifetime (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:142:166892)
+    at U4.S (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120964)
+    at U4.Q (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120744)
+    at U4.M (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:119833)
+    at U4.L (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118938)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117735)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at od.value (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:8616)
+    at $.C (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Ao.fire (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6908)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Timeout._onTimeout (/home/velo/.vscode/extensions/github.copilot-chat-0.32.5/dist/extension.js:414:12)
+    at listOnTimeout (node:internal/timers:588:17)
+    at processTimers (node:internal/timers:523:7)
+2025-11-13 22:57:52.369 [warning] TextEditor is closed/disposed
+2025-11-13 23:03:21.020 [warning] TextEditor is closed/disposed
+2025-11-13 23:03:38.470 [warning] TextEditor is closed/disposed

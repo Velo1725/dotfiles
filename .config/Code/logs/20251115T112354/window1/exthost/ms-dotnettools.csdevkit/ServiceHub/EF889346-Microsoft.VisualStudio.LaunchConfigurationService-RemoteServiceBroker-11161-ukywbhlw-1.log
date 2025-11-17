@@ -1,0 +1,9 @@
+﻿11/15/2025 12:26:53 Central European Standard Time : Information : Local timezone is (UTC+01:00) Central European Time (Copenhagen)
+11/15/2025 12:26:53 Central European Standard Time: Information : 3 :Listening started.
+11/15/2025 12:26:53 Central European Standard Time: Information : 7 :{"id":2,"method":"handshake"}
+11/15/2025 12:26:53 Central European Standard Time: Information : 6 :Received request "2" for method "handshake".
+11/15/2025 12:26:53 Central European Standard Time: Information : 9 :Invoking Microsoft.VisualStudio.Utilities.ServiceBroker.GlobalBrokeredServiceContainer+View.HandshakeAsync(ServiceBrokerClientMetadata, CancellationToken)
+11/15/2025 12:26:53 Central European Standard Time : Start : handshake
+11/15/2025 12:26:53 Central European Standard Time : Stop : handshake
+11/15/2025 12:26:53 Central European Standard Time: Information : 8 :{"id":2}
+11/15/2025 12:26:53 Central European Standard Time: Information : 13 :Connection closing (RemotePartyTerminated: Reached end of stream.). 

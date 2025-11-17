@@ -1,0 +1,7 @@
+2025-11-11 20:58:35.553 [info] Starting server Copilot Container Tools
+2025-11-11 20:58:35.553 [info] Connection state: Starting
+2025-11-11 20:58:35.553 [info] Starting server from LocalProcess extension host
+2025-11-11 20:58:35.554 [info] Connection state: Running
+2025-11-11 20:58:35.615 [info] Discovered 12 tools
+2025-11-11 21:00:19.108 [warning] Extension host shut down, server will stop.
+2025-11-11 21:00:19.110 [info] Connection state: Stopped

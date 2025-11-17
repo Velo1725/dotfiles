@@ -1,0 +1,1520 @@
+Mono path[0] = '/home/velo/.local/share/Steam/steamapps/common/MiniMetro/Mini Metro_Data/Managed'
+Mono config path = '/home/velo/.local/share/Steam/steamapps/common/MiniMetro/Mini Metro_Data/MonoBleedingEdge/etc'
+Preloaded 'libminimetrox.so'
+Preloaded 'libsteam_api.so'
+Input System module state changed to: Initialized.
+Display 0 'DP-2 24"': 1920x1080 (primary device).
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Unable to load player prefs
+Desktop is 1920 x 1080 @ 60 Hz
+Initialize engine version: 2022.3.62f2 (7670c08855a9)
+[Subsystems] Discovering subsystems at path /home/velo/.local/share/Steam/steamapps/common/MiniMetro/Mini Metro_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Renderer: NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2
+Vendor:   NVIDIA Corporation
+Version:  4.5.0 NVIDIA 580.105.08
+GLES:     0
+ GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragmen
+t_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoki
+ng_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_A
+RB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_t
+ranspose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 GL_EXT_gpu_program_parameters 
+GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_texture_lod G
+L_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_blend_equation_advanced GL_NV_blend_equation_advanced
+_coherent GL_NVX_blend_equation_advanced_multi_draw_buffers GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_clip_space_w_scaling GL_NV_command_list GL_NV_compute_program5 GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_conservative_raster_pre_snap GL_NV_conservative_raster_pre_snap_triangles GL_NV_conservative_raster_underestimation GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_barycentric GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geometry_shader4 GL_NV_geometry_shader_passthrough GL_NV_g
+pu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_mesh_shader GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_pixel_data_range GL_NV_point_sprite GL_NV_primitive_restart GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_representative_fragment_test GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_scissor_exclusive GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_float64 GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_NV_shader_storage_buffer_object GL_NV_shader_subgroup_partitioned GL_NV_shader_te
+xture_footprint GL_NV_shading_rate_image GL_NV_stereo_view_rendering GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vdpau_interop GL_NV_vdpau_interop2 GL_NV_vertex_array_range GL_NV_vertex_array_range2 GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_shader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OVR_multiview G
+L_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle 706251512
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.067 seconds
+- Finished resetting the current domain, in  0.001 seconds
+Default vsync count 1
+requesting resize 1920 x 1080
+Using native desktop resolution 1920 x 1080
+requesting fullscreen 1920 x 1080 at 0/1 Hz
+Desktop is 1920 x 1080 @ 60 Hz
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+UnloadTime: 0.404307 ms
+Bootstrap: Loading profile.
+Profile paths: /home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/localProfile.json, /home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/profile.json
+Profile: Loading profile JSON '/home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/localProfile.json'.
+Profile: Profile not found.
+Bootstrap: Selecting resolution.
+Resolution: Rebuilding resolutions from Unity's list (31 resolutions found).
+Resolution: Found 640x480.
+Resolution: Found 720x480.
+Resolution: Found 768x480.
+Resolution: Found 800x480.
+Resolution: Found 854x480.
+Resolution: Found 960x540.
+Resolution: Found 1024x576.
+Resolution: Found 800x600.
+Resolution: Found 1024x600.
+Resolution: Found 960x640.
+Resolution: Found 1024x640.
+Resolution: Found 1136x640.
+Resolution: Found 960x720.
+Resolution: Found 1152x720.
+Resolution: Found 1280x720.
+Resolution: Found 1024x768.
+Resolution: Found 1152x768.
+Resolution: Found 1280x768.
+Resolution: Found 1366x768.
+Resolution: Found 1280x800.
+Resolution: Found 1152x864.
+Resolution: Found 1280x864.
+Resolution: Found 1440x900.
+Resolution: Found 1600x900.
+Resolution: Found 1280x960.
+Resolution: Found 1440x960.
+Resolution: Found 1280x1024.
+Resolution: Found 1600x1024.
+Resolution: Found 1400x1050.
+Resolution: Found 1680x1050.
+Resolution: Found 1920x1080.
+Bootstrap: Found 1 display. Active display is 0, selected display is -1.
+Bootstrap: Desired resolution is -1x-1 window on display -1.
+Bootstrap: Selected 1920x1080 as native resolution.
+ResolutionChange: Ignoring resolution change to (1920x1080 fullscreen).
+Bootstrap: Loading 'metro' scene on frame 61.
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+UnloadTime: 0.176162 ms
+RemoteApi: Sending secure ping to https://api.dinopoloclub.com/1/ping/.
+Version: 202510151448 (gamma57)
+Main: Starting platform.
+SteamPlatform: Start().
+Platform: LeaderboardState = WaitingOnInitialization.
+SteamPlatform: Steamworks.SteamAPI.Init().
+[S_API] SteamAPI_Init(): Loaded '/home/velo/.local/share/Steam/linux64/steamclient.so' OK.
+Setting breakpad minidump AppID = 287980
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561198074878337 [API loaded no]
+SteamPlatform: this.started = True.
+Steam: Initialised.
+Platform: LeaderboardState = Available.
+Main: Starting Futile.
+Steam: Default language is english.
+LocaleDatabase: Changing locale to en_US.
+DailyChallenge: Loading challenge from HandleLocaleChanged().
+LocaleDatabase: Loaded locales in 0.1448027s.
+Main: resourceSuffix = 1440
+Loaded Atlases/desktop/1440/fonts-0
+Loaded Atlases/desktop/1440/fonts-1
+Loaded Atlases/desktop/1440/fonts-2
+Loaded Atlases/desktop/1440/fonts-3
+FontDatabase: Loaded fonts for resource suffix '1440' in 0.3166214s.
+Main: DSP time: 1.74933333333333
+AudioSystem: Starting. Sample rate: 48000 kHz.
+AudioDataBank: Loaded audio bank 'core' in 0.02024722s.
+AudioLoadout: Activating loadout ui.
+AudioLoadout: Activating loadout common.
+CityDefinition: Loading london.
+CityDefinition: Loading menu-desktop.
+CityDefinition: Loading tutorial.
+CityDefinition: Loading addisababa.
+CityDefinition: Loading auckland.
+CityDefinition: Loading barcelona.
+CityDefinition: Loading berlin.
+CityDefinition: Loading boston.
+CityDefinition: Loading budapest.
+CityDefinition: Loading cairo.
+CityDefinition: Loading chicago.
+CityDefinition: Loading chongqing.
+CityDefinition: Loading guangzhou.
+CityDefinition: Loading hongkong.
+CityDefinition: Loading istanbul.
+CityDefinition: Loading lagos.
+CityDefinition: Loading lisbon.
+CityDefinition: Loading melbourne.
+CityDefinition: Loading montreal.
+CityDefinition: Loading mumbai.
+CityDefinition: Loading nanjing.
+CityDefinition: Loading nyc.
+CityDefinition: Loading nyc1972.
+CityDefinition: Loading osaka.
+CityDefinition: Loading paris.
+CityDefinition: Loading paris1937.
+CityDefinition: Loading sanfrancisco.
+CityDefinition: Loading santiago.
+CityDefinition: Loading seoul.
+CityDefinition: Loading shanghai.
+CityDefinition: Loading singapore.
+CityDefinition: Loading stockholm.
+CityDefinition: Loading stpetersburg.
+CityDefinition: Loading saopaulo.
+CityDefinition: Loading tashkent.
+CityDefinition: Loading tokyo.
+CityDefinition: Loading warsaw.
+CityDefinition: Loading washingtondc.
+CityDefinition: Loading london1960.
+CityDefinition: Loading canberra.
+CityDefinition: Loading faq.
+CityDatabase: Loaded cities in 0.1971153s.
+CityDatabase: Loaded mod cities in 1.192093E-06s.
+AchievementDatabase: Loading achievements Achievements/achievements.
+ScenarioDatabase: Loading scenarios.
+ScenarioDatabase: Loading scenario 'Scenarios/tutorial'.
+ChallengeDatabase: Loading challenges Challenges/challenges.
+Profile: Attempting to open game archive from legacy path.
+Profile: Failed to open game archive from local path .
+Profile: Loading profile JSON '/home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/profile.json'.
+Profile: Profile not found.
+LocaleDatabase: Changing locale to .
+Steam: Cloud file 'profile.json' not found, or has a length of zero.
+Steam: Cloud file 'savegame.dat' not found, or has a length of zero.
+DailyChallenge: Loading challenge from Main.Start().
+PostFx: Initialised in 0.05401647s.
+AudioLoadout: Activating loadout tutorial.
+AudioLoadout: Activating loadout faq.
+GameController: Starting CLASSIC game on tutorial.
+Main: Controller started in 0.2021052s.
+Main: Startup complete in 1.103s.
+Unloading 170 unused Assets to reduce memory usage. Loaded Objects now: 2014.
+Total: 19.694223 ms (FindLiveObjects: 0.114646 ms CreateObjectMapping: 0.028128 ms MarkObjects: 19.490250 ms  DeleteObjects: 0.060889 ms)
+
+RemoteApi: Ping response received in 0.02249532s. API url set to https://api.dinopoloclub.com.
+DailyChallenge: LoadChallenge(), isGettingChallenge = False.
+DailyChallenge: State = PollingWebsite
+DailyChallenge: Querying daily challenge from https://api.dinopoloclub.com/1/minimetro/challenge/desktop/.
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+DailyChallenge: DayIndex: 2. Expiry: 1762992000 (current timestamp: 1762964830, 27170 seconds remaining).
+DailyChallenge: Loading city auckland on seed 449291632.
+DailyChallenge: PollLeaderboard()
+DailyChallenge: State = PollingLeaderboard
+Steam: Received 10 result(s) for leaderboard 'daily_2025-11-12'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Mattes, Type=GLOBAL, Score=7265, Rank=1, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=fantasmoofrcc, Type=GLOBAL, Score=2117, Rank=2, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Kard2002, Type=GLOBAL, Score=1139, Rank=3, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Tue, Type=GLOBAL, Score=1094, Rank=4, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=cronowing, Type=GLOBAL, Score=1091, Rank=5, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=roman.skokan, Type=GLOBAL, Score=1074, Rank=6, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Hugo, Type=GLOBAL, Score=1067, Rank=7, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=tazi8888, Type=GLOBAL, Score=1062, Rank=8, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Le-Hiboubou, Type=GLOBAL, Score=1060, Rank=9, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=jeannehuy, Type=GLOBAL, Score=1055, Rank=10, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=daily_2025-11-12, DailyChallengeId=daily_2025-11-12, State = Loading].
+Steam: Received 0 result(s) for leaderboard 'daily_2025-11-12'.
+Steam: Received 0 result(s) for leaderboard 'daily_2025-11-12'.
+Platform: SyncPlayerScore for daily_2025-11-12, trusting local score? False
+Platform: Found no local daily challenge result for daily_2025-11-12.
+Platform: SyncPlayerScore(daily_2025-11-12). The player's local score is -1, remote score is -1.
+DailyChallenge: CheckAchievements.
+DailyChallenge: No score on daily_2025-11-10 (day 0).
+DailyChallenge: State = NotYetPlayed
+Steam: Received 10 result(s) for leaderboard 'London'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Святослав, Type=GLOBAL, Score=2121212121, Rank=1, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=76561199250691375, Type=GLOBAL, Score=2100000297, Rank=2, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=donkubasino, Type=GLOBAL, Score=100000024, Rank=3, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=El Grande Womble, Type=GLOBAL, Score=1005137, Rank=4, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Aarna, Type=GLOBAL, Score=120640, Rank=5, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=IIIIISSIIIII, Type=GLOBAL, Score=110486, Rank=6, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Eimi_Fukada, Type=GLOBAL, Score=100021, Rank=7, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=kk, Type=GLOBAL, Score=99987, Rank=8, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Jordi Valies, Type=GLOBAL, Score=98717, Rank=9, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Lavender, Type=GLOBAL, Score=98287, Rank=10, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Steam: Received 0 result(s) for leaderboard 'London'.
+Steam: Received 5 result(s) for leaderboard 'London'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Holy Llama!, Type=FRIEND, Score=1780, Rank=140845, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=ProNoob, Type=FRIEND, Score=1475, Rank=258687, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=LA MORENA, Type=FRIEND, Score=813, Rank=737119, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=nick, Type=FRIEND, Score=608, Rank=863342, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Sman01, Type=FRIEND, Score=342, Rank=979507, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = Loading].
+Platform: SyncPlayerScore for london, trusting local score? False
+Platform: SyncPlayerScore(london). The player's local score is 0, remote score is -1.
+Steam: Received 10 result(s) for leaderboard 'Paris'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Святослав, Type=GLOBAL, Score=2121212121, Rank=1, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=NameUnknown, Type=GLOBAL, Score=1231589, Rank=2, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Finz Inter, Type=GLOBAL, Score=523245, Rank=3, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=El Grande Womble, Type=GLOBAL, Score=265072, Rank=4, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=flow, Type=GLOBAL, Score=143253, Rank=5, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=A321XLR, Type=GLOBAL, Score=114514, Rank=6, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=脑残超人, Type=GLOBAL, Score=61464, Rank=7, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Melanie, Type=GLOBAL, Score=59526, Rank=8, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=grisuhh63, Type=GLOBAL, Score=59293, Rank=9, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Dungbeest, Type=GLOBAL, Score=58147, Rank=10, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Steam: Received 0 result(s) for leaderboard 'Paris'.
+Steam: Received 5 result(s) for leaderboard 'Paris'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Holy Llama!, Type=FRIEND, Score=3167, Rank=6656, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=ProNoob, Type=FRIEND, Score=1725, Rank=82618, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=nick, Type=FRIEND, Score=1406, Rank=174971, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=LA MORENA, Type=FRIEND, Score=931, Rank=385668, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Sman01, Type=FRIEND, Score=577, Rank=532800, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=Paris, DailyChallengeId=, State = Loading].
+Platform: SyncPlayerScore for paris, trusting local score? False
+Platform: SyncPlayerScore(paris). The player's local score is 0, remote score is -1.
+Steam: Received 10 result(s) for leaderboard 'New York City'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Святослав, Type=GLOBAL, Score=2121212121, Rank=1, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Finz Inter, Type=GLOBAL, Score=1214095, Rank=2, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=El Grande Womble, Type=GLOBAL, Score=330041, Rank=3, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Streambear, Type=GLOBAL, Score=271983, Rank=4, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=༺ОШИБКА༻, Type=GLOBAL, Score=154108, Rank=5, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=agm84a, Type=GLOBAL, Score=148014, Rank=6, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Sewei, Type=GLOBAL, Score=143392, Rank=7, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Graves, Type=GLOBAL, Score=135761, Rank=8, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Blodredth, Type=GLOBAL, Score=120139, Rank=9, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Dr.No, Type=GLOBAL, Score=106570, Rank=10, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Steam: Received 0 result(s) for leaderboard 'New York City'.
+Steam: Received 4 result(s) for leaderboard 'New York City'.
+Leaderboard: Adding entry [LeaderboardEntry: Name=Holy Llama!, Type=FRIEND, Score=1618, Rank=50875, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=nick, Type=FRIEND, Score=1069, Rank=229265, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=Sman01, Type=FRIEND, Score=840, Rank=346558, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Leaderboard: Adding entry [LeaderboardEntry: Name=ProNoob, Type=FRIEND, Score=485, Rank=506137, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=New York City, DailyChallengeId=, State = Loading].
+Platform: SyncPlayerScore for nyc, trusting local score? False
+Platform: SyncPlayerScore(nyc). The player's local score is 0, remote score is -1.
+New minimum Carriage / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 2.
+New maximum Hub / Global: 2.
+New minimum Line / Global: 1.
+New maximum Line / Global: 1.
+New minimum Line / Square: 1.
+New maximum Line / Square: 1.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New minimum Locomotive / Global: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 0.
+New minimum Loop / Global: 0.
+New minimum Station / Line: 2.
+New maximum Station / Line: 2.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New minimum Hub / Global: 1.
+New maximum Line / Global: 2.
+New maximum Locomotive / Global: 2.
+RAM: 150MiB
+FTriangleLayer: 4 unused meshes (1200 vertices).
+                allocated 11 meshes (24000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (404 vertices).
+            allocated 4 meshes (808 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 4304950 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	4304950 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New minimum Hub / Global: 0.
+New maximum Line / Global: 3.
+New maximum Line / Square: 2.
+New maximum Locomotive / Global: 3.
+Showing error DuplicateStation, station [Station: Type=SQUARE, Position=(-250.00, 350.00)] on frame 5388
+Hiding error DuplicateStation, station [Station: Type=SQUARE, Position=(-250.00, 350.00)] on frame 5432
+New maximum Station / Line: 3.
+BlurEffect: Testing support!
+Profile: Setting FxSupport to Testing on frame 5950.
+Main: Assuming BlurEffect is supported, frame 5951
+Profile: Setting FxSupport to Supported on frame 5951.
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Line: 1.
+New maximum Crossing / Global: 1.
+New maximum Line / Crossing: 1.
+RAM: 160MiB
+FTriangleLayer: 8 unused meshes (26700 vertices).
+                allocated 4 meshes (25500 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 1 meshes (400 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 8107688 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	8107688 bytes allocated in total.
+RAM: 160MiB
+FTriangleLayer: 8 unused meshes (26700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 8110862 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	8110862 bytes allocated in total.
+RAM: 158MiB
+FTriangleLayer: 8 unused meshes (26700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 8110862 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	8110862 bytes allocated in total.
+SteamPlatform::UploadScore(London, 23, 7, False) request queued.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Locomotive), 2 available.
+AssetDatabase: ReleaseAsset(Line), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Locomotive), 3 available.
+AudioLoadout: Deactivating loadout tutorial.
+AudioLoadout: Activating loadout london.
+SteamPlatform::StartLeaderboardRequest(325559, 23)
+Leaderboard: Adding entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=23, Rank=1090632, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = NotReady].
+New minimum Carriage / Global: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 3.
+New maximum Hub / Global: 3.
+New minimum Line / Global: 0.
+New minimum Line / Square: 0.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Global: 0.
+New minimum Loop / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 0.
+New minimum Hub / Global: 2.
+New maximum Line / Global: 1.
+New maximum Line / Square: 1.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 0.
+New minimum Station / Line: 2.
+New maximum Station / Line: 2.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New minimum Hub / Global: 1.
+New maximum Line / Global: 2.
+New maximum Locomotive / Global: 2.
+RAM: 163MiB
+FTriangleLayer: 10 unused meshes (30000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 4 unused meshes (1204 vertices).
+            allocated 2 meshes (800 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10675924 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10675924 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New maximum Line / Global: 3.
+New maximum Locomotive / Global: 3.
+New maximum Station / Line: 3.
+SteamPlatform::UploadScore(London, 3, 1, False) request queued.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ReleaseAsset(Line), 2 available.
+AssetDatabase: ReleaseAsset(Locomotive), 2 available.
+AudioLoadout: Deactivating loadout london.
+AudioLoadout: Activating loadout london.
+SteamPlatform::StartLeaderboardRequest(325559, 3)
+New minimum Carriage / Global: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 3.
+New maximum Hub / Global: 3.
+New minimum Line / Global: 0.
+New minimum Line / Square: 0.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Global: 0.
+New minimum Loop / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 0.
+New minimum Hub / Global: 2.
+New maximum Line / Global: 1.
+New maximum Line / Square: 1.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 0.
+New minimum Station / Line: 2.
+New maximum Station / Line: 2.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+New maximum Crossing / Line: 1.
+New maximum Crossing / Global: 1.
+New maximum Line / Crossing: 1.
+New maximum Station / Line: 3.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error NoCrossing, station  on frame 20156
+Showing error DuplicateStation, station [Station: Type=SQUARE, Position=(-100.00, 0.00)] on frame 20187
+Hiding error DuplicateStation, station [Station: Type=SQUARE, Position=(-100.00, 0.00)] on frame 20208
+Hiding error NoCrossing, station  on frame 20214
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New maximum Crossing / Line: 2.
+New maximum Crossing / Global: 3.
+New maximum Line / Global: 2.
+New maximum Line / Square: 2.
+New maximum Line / Crossing: 2.
+New maximum Locomotive / Global: 2.
+SteamPlatform::UploadScore(London, 1, 1, False) request queued.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ReleaseAsset(Line), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Locomotive), 2 available.
+AudioLoadout: Deactivating loadout london.
+AudioLoadout: Activating loadout london.
+SteamPlatform::StartLeaderboardRequest(325559, 1)
+New minimum Carriage / Global: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 3.
+New maximum Hub / Global: 3.
+New minimum Line / Global: 0.
+New minimum Line / Square: 0.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Global: 0.
+New minimum Loop / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 1.
+New maximum Crossing / Line: 1.
+New maximum Crossing / Global: 1.
+New maximum Line / Global: 1.
+New maximum Line / Square: 1.
+New maximum Line / Crossing: 1.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 0.
+New minimum Station / Line: 3.
+New maximum Station / Line: 3.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+RAM: 169MiB
+FTriangleLayer: 10 unused meshes (31200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 2 meshes (800 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 16374306 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	16374306 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+New minimum Crossing / Line: 0.
+New minimum Hub / Global: 2.
+New minimum Station / Line: 2.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New minimum Hub / Global: 1.
+New maximum Line / Global: 2.
+New maximum Locomotive / Global: 2.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New maximum Crossing / Global: 2.
+New minimum Hub / Global: 0.
+New maximum Line / Global: 3.
+New maximum Line / Square: 2.
+New maximum Line / Crossing: 2.
+New maximum Locomotive / Global: 3.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+New maximum Crossing / Line: 2.
+New maximum Station / Line: 4.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+New maximum Hub / Global: 4.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+RAM: 172MiB
+FTriangleLayer: 11 unused meshes (31500 vertices).
+                allocated 1 meshes (1500 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 7726950 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	7726950 bytes allocated in total.
+New maximum Loop / Line: 1.
+New maximum Loop / Global: 1.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 26335
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 26387
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 26655
+Hiding error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 26673
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 26770
+Hiding error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 26780
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 27225
+Hiding error DuplicateStation, station [Station: Type=SQUARE, Position=(-200.00, 50.00)] on frame 27266
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+New minimum Locomotive / Line: 0.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+New maximum Station / Line: 5.
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 27938
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 27944
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 27958
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 28009
+RAM: 180MiB
+FTriangleLayer: 11 unused meshes (30000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 4 unused meshes (1204 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12344758 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12344758 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Global: 3.
+Showing error NoCrossing, station  on frame 29889
+Hiding error NoCrossing, station  on frame 30021
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 30023
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(100.00, 50.00)] on frame 30025
+Showing error NoCrossing, station  on frame 30537
+Hiding error NoCrossing, station  on frame 30621
+SteamPlatform::UploadScore(London, 57, 8, False) request queued.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ReleaseAsset(Line), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 2 available.
+AssetDatabase: ReleaseAsset(Line), 3 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Locomotive), 3 available.
+AudioLoadout: Deactivating loadout london.
+AudioLoadout: Activating loadout london.
+SteamPlatform::StartLeaderboardRequest(325559, 57)
+Leaderboard: Adding entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=57, Rank=1070424, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = OutOfDate].
+New minimum Carriage / Global: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 3.
+New maximum Hub / Global: 3.
+New minimum Line / Global: 0.
+New minimum Line / Square: 0.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Global: 0.
+New minimum Loop / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 2.
+New maximum Crossing / Line: 2.
+New maximum Crossing / Global: 2.
+New maximum Line / Global: 1.
+New maximum Line / Square: 1.
+New maximum Line / Crossing: 1.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 1.
+New maximum Loop / Line: 1.
+New maximum Loop / Global: 1.
+New minimum Station / Line: 3.
+New maximum Station / Line: 3.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+New minimum Crossing / Line: 1.
+New minimum Loop / Line: 0.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New minimum Hub / Global: 1.
+New maximum Line / Global: 2.
+New maximum Line / Crossing: 2.
+New maximum Locomotive / Global: 2.
+New minimum Station / Line: 2.
+RAM: 184MiB
+FTriangleLayer: 11 unused meshes (31500 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 18849670 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	18849670 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Global: 3.
+New maximum Station / Line: 4.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+Showing error NoCrossing, station  on frame 35145
+Hiding error NoCrossing, station  on frame 35205
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New minimum Crossing / Line: 0.
+New minimum Hub / Global: 0.
+New maximum Line / Global: 3.
+New maximum Line / Square: 2.
+New maximum Locomotive / Global: 3.
+RAM: 174MiB
+FTriangleLayer: 11 unused meshes (30000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 5644416 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	5644416 bytes allocated in total.
+RAM: 162MiB
+FTriangleLayer: 9 unused meshes (26400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 5 unused meshes (1604 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 6179256 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	6179256 bytes allocated in total.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Showing error NoCrossing, station  on frame 42018
+Hiding error NoCrossing, station  on frame 42096
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error NoCrossing, station  on frame 42288
+Hiding error NoCrossing, station  on frame 42385
+Showing error NoCrossing, station  on frame 42389
+Hiding error NoCrossing, station  on frame 42396
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Showing error NoCrossing, station  on frame 42630
+Hiding error NoCrossing, station  on frame 42704
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+RAM: 162MiB
+FTriangleLayer: 9 unused meshes (29400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 6591736 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	6591736 bytes allocated in total.
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(750.00, -100.00)] on frame 43483
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(750.00, -100.00)] on frame 43534
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(750.00, -100.00)] on frame 43792
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(750.00, -100.00)] on frame 43930
+Showing error NoLine, station  on frame 44339
+Hiding error NoLine, station  on frame 44482
+Showing error NoLine, station  on frame 44509
+Hiding error NoLine, station  on frame 44545
+Showing error NoLine, station  on frame 44604
+Hiding error NoLine, station  on frame 44641
+Showing error NoLine, station  on frame 44803
+Hiding error NoLine, station  on frame 44859
+Showing error NoLine, station  on frame 44968
+Hiding error NoLine, station  on frame 45047
+Showing error NoLine, station  on frame 45319
+Hiding error NoLine, station  on frame 45393
+Showing error NoLine, station  on frame 45717
+Hiding error NoLine, station  on frame 45727
+Showing error NoLine, station  on frame 45841
+Hiding error NoLine, station  on frame 45960
+Showing error NoLine, station  on frame 46103
+Hiding error NoLine, station  on frame 46151
+Showing error NoCrossing, station  on frame 46274
+Hiding error NoCrossing, station  on frame 46337
+Showing error NoCrossing, station  on frame 46367
+Hiding error NoCrossing, station  on frame 46421
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetBuilder: NewAsset(Carriage, 6, (-211.20, -356.98), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((25.26, -435.64))
+ ... cancelled, failed to apply asset.
+AssetBuilder: NewAsset(Carriage, 6, (-201.96, -346.31), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((301.11, -68.22))
+AssetDatabase: ConsumeAsset(Carriage), 0 remaining.
+ ... success!
+New maximum Carriage / Train: 1.
+New maximum Carriage / Line: 1.
+New maximum Carriage / Global: 1.
+RAM: 166MiB
+FTriangleLayer: 12 unused meshes (31500 vertices).
+                allocated 1 meshes (3000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 11431702 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	11431702 bytes allocated in total.
+AssetBuilder: NewAsset(Locomotive, 6, (-280.89, -359.82), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((157.27, 45.52))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Line: 2.
+New maximum Locomotive / Global: 4.
+New maximum Station / Line: 5.
+New maximum Loop / Global: 2.
+Showing error NoCrossing, station  on frame 47397
+Hiding error NoCrossing, station  on frame 47450
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Showing error NoCrossing, station  on frame 48059
+Hiding error NoCrossing, station  on frame 48112
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+New maximum Line / Square: 3.
+New minimum Locomotive / Line: 0.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Showing error NoLine, station  on frame 48486
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Hiding error NoLine, station  on frame 48537
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+Showing error NoLine, station  on frame 48624
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Hiding error NoLine, station  on frame 48657
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Showing error NoLine, station  on frame 49562
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Hiding error NoLine, station  on frame 49626
+Showing error NoLine, station  on frame 49662
+Hiding error NoLine, station  on frame 49667
+Showing error NoLine, station  on frame 49715
+Hiding error NoLine, station  on frame 49858
+Showing error NoLine, station  on frame 49940
+Hiding error NoLine, station  on frame 50037
+Showing error NoLine, station  on frame 50119
+Hiding error NoLine, station  on frame 50202
+RAM: 170MiB
+FTriangleLayer: 10 unused meshes (29700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12153650 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12153650 bytes allocated in total.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+Uploading Crash Report
+NullReferenceException: Object reference not set to an instance of an object
+  at SimpleSound.OnAudioEvent (AudioEvent e) [0x00018] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at ImmediateAudioModule.OnDefaultAudioEvent (AudioEvent audioEvent) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AudioSystem.ScheduleEvent (AudioEvent audioEvent) [0x0003c] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetToolbar.DoAction (AssetToolbar+Action action) [0x001d3] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetToolbar.Update (TimeInterval time) [0x0005b] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetPanel.Update (TimeInterval time) [0x00010] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at HudScreen.Update (TimeInterval time) [0x00028] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Game.Update (System.Single deltaTime) [0x00dc7] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at GameController.Update (System.Single deltaTime) [0x00008] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Main.FutileUpdate () [0x00201] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at (wrapper delegate-invoke) <Module>.invoke_void()
+  at Futile.Update () [0x00035] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+Assertion failed!
+  at System.Environment.get_StackTrace () [0x00000] in <95bb62b4a0714938add855e520941d6f>:0 
+  at Metro.Debug.Assert (System.Boolean condition) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetToolbar.AddAction (AssetToolbar+Action action) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetToolbar.SetLineOpen (System.Int32 lineIndex, System.Boolean isOpen) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at AssetPanel.SetLineOpen (System.Int32 lineIndex, System.Boolean isOpen) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Game.HandleLineClosed (Line line) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at City.HandleLineClosed (Line line) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Line.Release () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at City.RemoveLine (Line line) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Line.Remove () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Line.Mothball () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at LineBuilder.HandleTouchEnded () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Game.HandleTouchEnded (UnityEngine.Vector2 position) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Game.HandleSmartTouchEnded (System.Int32 slotIndex, FTouch touch) [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at FTouchManager.Update () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+  at Futile.Update () [0x00000] in <71be099b45d64f30a9226dd2b3d3b316>:0 
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+RAM: 167MiB
+FTriangleLayer: 11 unused meshes (30000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 14963056 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	14963056 bytes allocated in total.
+New maximum Station / Line: 6.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ReleaseAsset(Carriage), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Showing error NoLine, station  on frame 54525
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+Hiding error NoLine, station  on frame 54582
+Profile: Archived game to cloud.
+Profile: Archive game to local path /home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/savegame.dat.
+SteamPlatform::UploadScore(London, 79, 12, False) request queued.
+MenuController: Starting menu.
+AudioLoadout: Activating loadout menu.
+DailyChallengeScreen: DailyChallenge.State = NotYetPlayed, IsLoaded = True.
+Menu: Setting option to City.
+SteamPlatform: Stopped tracking playtime for 0 UGC items
+SteamPlatform::StartLeaderboardRequest(325559, 79)
+Leaderboard: Adding entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=79, Rank=1061256, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = OutOfDate].
+Leaderboard: Replacing existing local entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=57, Rank=1070424, Date=01/01/0001 00:00:00, DailyChallengeId=].
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 1 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ReleaseAsset(Locomotive), 2 available.
+AssetDatabase: ReleaseAsset(Line), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Locomotive), 3 available.
+AudioLoadout: Deactivating loadout london.
+RAM: 183MiB
+FTriangleLayer: 15 unused meshes (45000 vertices).
+                allocated 1 meshes (3000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 1 meshes (16000 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19734668 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19734668 bytes allocated in total.
+RAM: 181MiB
+FTriangleLayer: 15 unused meshes (45000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (2004 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19734668 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19734668 bytes allocated in total.
+Menu: Setting option to Mode.
+RAM: 186MiB
+FTriangleLayer: 16 unused meshes (48000 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (18000 vertices).
+            allocated 0 meshes (0 vertices)
+            released 1 meshes (4 vertices).
+AudioDataBank: 19814066 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19814066 bytes allocated in total.
+Menu: Setting option to City.
+AudioLoadout: Activating loadout london.
+AudioLoadout: Deactivating loadout menu.
+GameController: Starting CLASSIC game on london.
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+Futile: Warning! You're probably trying to use GlobalToLocal/LocalToLocal with an object that isn't currently part of the display list
+New minimum Carriage / Global: 0.
+AssetDatabase: ConsumeAsset(Line), 2 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ConsumeAsset(Locomotive), 2 remaining.
+New minimum Crossing / Line: 0.
+New minimum Crossing / Global: 0.
+New minimum Hub / Global: 2.
+New maximum Hub / Global: 2.
+New minimum Line / Global: 1.
+New maximum Line / Global: 1.
+New minimum Line / Square: 0.
+New minimum Line / Crossing: 0.
+New minimum Locomotive / Line: 1.
+New maximum Locomotive / Line: 1.
+New minimum Locomotive / Global: 1.
+New maximum Locomotive / Global: 1.
+New minimum Loop / Line: 0.
+New minimum Loop / Global: 0.
+New minimum Station / Line: 2.
+New maximum Station / Line: 2.
+New minimum Carriage / Train: 0.
+New minimum Carriage / Line: 0.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+New maximum Crossing / Line: 1.
+New maximum Crossing / Global: 1.
+New maximum Hub / Global: 3.
+New maximum Line / Square: 1.
+New maximum Line / Crossing: 1.
+New maximum Station / Line: 3.
+RAM: 188MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 6 unused meshes (18000 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+RAM: 186MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 6 meshes (18000 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+RAM: 173MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+RAM: 169MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+RAM: 174MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+RAM: 169MiB
+FTriangleLayer: 11 unused meshes (35400 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 10205882 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	10205882 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 1 remaining.
+New minimum Hub / Global: 1.
+New maximum Line / Global: 2.
+New maximum Locomotive / Global: 2.
+RAM: 171MiB
+FTriangleLayer: 11 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 0 unused meshes (0 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12609510 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12609510 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New minimum Hub / Global: 0.
+New maximum Line / Global: 3.
+New maximum Line / Square: 2.
+New maximum Locomotive / Global: 3.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New maximum Station / Line: 4.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+New maximum Crossing / Global: 2.
+New maximum Line / Crossing: 2.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Global: 3.
+New maximum Line / Crossing: 3.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+AssetBuilder: NewAsset(Locomotive, 6, (-205.51, -347.02), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-615.50, -539.57))
+ ... cancelled, failed to apply asset.
+AssetBuilder: NewAsset(Locomotive, 6, (-204.80, -347.73), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+RAM: 180MiB
+FTriangleLayer: 11 unused meshes (32700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 2 meshes (800 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 20089426 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	20089426 bytes allocated in total.
+AssetBuilder: ApplyAsset((-543.58, -447.25))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Line: 2.
+New maximum Locomotive / Global: 4.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+New maximum Station / Line: 5.
+RAM: 186MiB
+FTriangleLayer: 11 unused meshes (32700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 11963988 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	11963988 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(-200.00, -150.00)] on frame 99027
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(-200.00, -150.00)] on frame 99032
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 3 available.
+AssetDatabase: ConsumeAsset(Crossing), 3 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 3 available.
+AssetDatabase: ConsumeAsset(Crossing), 3 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 3 available.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 3 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+RAM: 181MiB
+FTriangleLayer: 9 unused meshes (31200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 11963988 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	11963988 bytes allocated in total.
+AssetDatabase: ReleaseAsset(Crossing), 2 available.
+AssetDatabase: ReleaseAsset(Crossing), 3 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 4 available.
+AssetDatabase: ConsumeAsset(Crossing), 4 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 4 available.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+RAM: 189MiB
+FTriangleLayer: 10 unused meshes (35100 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12368506 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12368506 bytes allocated in total.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+RAM: 182MiB
+FTriangleLayer: 9 unused meshes (34800 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 2 unused meshes (800 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12368506 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12368506 bytes allocated in total.
+AssetDatabase: ReleaseAsset(Line), 1 available.
+AssetDatabase: ConsumeAsset(Line), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 4 remaining.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 3 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 2 remaining.
+New maximum Crossing / Line: 2.
+New minimum Locomotive / Line: 0.
+New maximum Station / Line: 6.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+AssetDatabase: ReleaseAsset(Locomotive), 0 available.
+New maximum Line / Square: 3.
+New maximum Station / Line: 7.
+RAM: 177MiB
+FTriangleLayer: 11 unused meshes (32700 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 1 meshes (4 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 14700050 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	14700050 bytes allocated in total.
+AssetBuilder: NewAsset(Locomotive, 6, (-212.62, -339.20), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-415.76, -360.38))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 1 available.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+New maximum Crossing / Global: 4.
+AssetBuilder: NewAsset(Carriage, 6, (-208.36, -346.31), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-421.51, 50.70))
+AssetDatabase: ConsumeAsset(Carriage), 0 remaining.
+ ... success!
+New maximum Carriage / Train: 1.
+New maximum Carriage / Line: 1.
+New maximum Carriage / Global: 1.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Global: 5.
+RAM: 181MiB
+FTriangleLayer: 11 unused meshes (28200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 16126794 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	16126794 bytes allocated in total.
+AssetBuilder: NewAsset(Locomotive, 6, (-272.36, -338.49), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-646.42, -575.41))
+ ... cancelled, failed to apply asset.
+New maximum Station / Line: 8.
+RAM: 184MiB
+FTriangleLayer: 9 unused meshes (27600 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 18085980 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	18085980 bytes allocated in total.
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(-550.00, -450.00)] on frame 118604
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(-550.00, -450.00)] on frame 118616
+Showing error DuplicateStation, station [Station: Type=CIRCLE, Position=(-550.00, -450.00)] on frame 118631
+Hiding error DuplicateStation, station [Station: Type=CIRCLE, Position=(-550.00, -450.00)] on frame 118641
+New maximum Station / Line: 9.
+Showing error NoCrossing, station  on frame 120027
+Hiding error NoCrossing, station  on frame 120091
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+AssetDatabase: ReleaseAsset(Crossing), 0 available.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+Met goal for achievement london1, checking restrictions ...
+ ... succeeded! Awarding achievement.
+Profile: Completing achievement london1 locally.
+Profile: Completing achievement london1 remotely.
+Steam: Completing achievement 'london1'.
+AssetBuilder: NewAsset(Locomotive, 6, (-265.24, -340.62), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((75.20, -306.31))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Global: 5.
+New maximum Station / Line: 11.
+RAM: 184MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 1 meshes (6000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 1 unused meshes (4 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 20817184 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	20817184 bytes allocated in total.
+AssetBuilder: NewAsset(Locomotive, 6, (-295.11, -344.89), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-246.31, -196.18))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Line: 3.
+New maximum Locomotive / Global: 6.
+RAM: 188MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 11444424 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	11444424 bytes allocated in total.
+New maximum Station / Line: 12.
+AssetDatabase: ConsumeAsset(Crossing), 1 remaining.
+New maximum Crossing / Global: 6.
+AssetDatabase: ConsumeAsset(Crossing), 0 remaining.
+New maximum Crossing / Line: 3.
+New maximum Crossing / Global: 7.
+New maximum Station / Line: 13.
+AssetBuilder: NewAsset(Carriage, 6, (-213.33, -350.58), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+RAM: 180MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 18373596 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	18373596 bytes allocated in total.
+AssetBuilder: ApplyAsset((-309.89, -298.70))
+AssetDatabase: ConsumeAsset(Carriage), 0 remaining.
+ ... success!
+New maximum Carriage / Global: 2.
+AssetBuilder: NewAsset(Locomotive, 6, (-273.07, -348.44), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-872.88, 30.99))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Global: 7.
+Showing error NoLine, station  on frame 130072
+Hiding error NoLine, station  on frame 130122
+New maximum Station / Line: 14.
+AssetBuilder: NewAsset(Locomotive, 6, (-457.96, 17.07), Locomotive)
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-947.02, -50.50))
+New minimum Carriage / Train: -1.
+ ... success!
+RAM: 184MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19037592 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19037592 bytes allocated in total.
+RAM: 181MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19037592 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19037592 bytes allocated in total.
+RAM: 189MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19037592 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19037592 bytes allocated in total.
+RAM: 185MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19037592 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19037592 bytes allocated in total.
+RAM: 186MiB
+FTriangleLayer: 12 unused meshes (34200 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 19347404 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	19347404 bytes allocated in total.
+Game: audioTimeScale set to 0.8343258 (hit pulse 18 at hour 18.16567).
+New maximum Station / Line: 15.
+Showing error NoCrossing, station  on frame 150582
+Hiding error NoCrossing, station  on frame 150666
+RAM: 183MiB
+FTriangleLayer: 13 unused meshes (40200 vertices).
+                allocated 1 meshes (9000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 12966204 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	12966204 bytes allocated in total.
+AssetBuilder: NewAsset(Locomotive, 6, (-280.18, -351.29), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((-235.67, -197.97))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Line: 4.
+New maximum Locomotive / Global: 8.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+Showing error NoCrossing, station  on frame 152351
+Hiding error NoCrossing, station  on frame 152527
+AssetDatabase: ReleaseAsset(Line), 0 available.
+AssetDatabase: ConsumeAsset(Line), 0 remaining.
+New maximum Line / Global: 4.
+New maximum Line / Square: 4.
+Showing error NoLine, station  on frame 154249
+Hiding error NoLine, station  on frame 154292
+RAM: 181MiB
+FTriangleLayer: 14 unused meshes (49200 vertices).
+                allocated 1 meshes (12000 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 0 meshes (0 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 17285986 bytes allocated for playing samples, 0 bytes allocated for 0 free sample buffers.
+	17285986 bytes allocated in total.
+New maximum Station / Line: 16.
+AssetBuilder: NewAsset(Interchange, 6, (-221.16, -344.18), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((410.18, 146.26))
+AssetDatabase: ConsumeAsset(Interchange), 0 remaining.
+ ... success!
+AssetBuilder: NewAsset(Locomotive, 6, (-352.71, -356.27), )
+AssetBuilder: ReleaseAsset()
+ ... null asset.
+AssetBuilder: ApplyAsset((280.90, 51.74))
+AssetDatabase: ConsumeAsset(Locomotive), 0 remaining.
+ ... success!
+New maximum Locomotive / Global: 9.
+Station overflow; game over at station CIRCLE
+AudioDatabase: Failed to find data for sample 'chordTone_A'.
+The sample 'chordTone_A' is null.
+Not allowing user rating, no rate URL.
+SteamPlatform::UploadScore(London, 721, 43, False) request queued.
+SteamPlatform::StartLeaderboardRequest(325559, 721)
+Leaderboard: Adding entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=721, Rank=795644, Date=01/01/0001 00:00:00, DailyChallengeId=] to leaderboard [Leaderboard: Id=London, DailyChallengeId=, State = OutOfDate].
+Leaderboard: Replacing existing local entry [LeaderboardEntry: Name=Velo, Type=LOCAL, Score=79, Rank=1061256, Date=01/01/0001 00:00:00, DailyChallengeId=].
+RAM: 190MiB
+FTriangleLayer: 11 unused meshes (44100 vertices).
+                allocated 0 meshes (0 vertices)
+                released 0 meshes (0 vertices).
+FQuadLayer: 3 unused meshes (804 vertices).
+            allocated 1 meshes (400 vertices)
+            released 0 meshes (0 vertices).
+AudioDataBank: 18040724 bytes allocated for playing samples, 3346092 bytes allocated for 23 free sample buffers.
+	21386816 bytes allocated in total.
+Profile: Archived game to cloud.
+Profile: Archive game to local path /home/velo/.config/unity3d/Dinosaur Polo Club/Mini Metro/savegame.dat.
+Steam: Shutting down.

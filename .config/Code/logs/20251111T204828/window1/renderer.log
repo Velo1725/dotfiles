@@ -1,0 +1,76 @@
+2025-11-11 20:48:30.347 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-11-11 20:48:30.517 [info] Started local extension host with pid 74236.
+2025-11-11 20:48:30.592 [info] Started initializing default profile extensions in extensions installation folder. file:///home/velo/.vscode/extensions
+2025-11-11 20:48:30.804 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/velo/.vscode/extensions
+2025-11-11 20:48:31.386 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-11 20:48:31.885 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-11-11 20:48:33.678 [info] [perf] Render performance baseline is 44ms
+2025-11-11 20:52:03.400 [info] Started local extension host with pid 75217.
+2025-11-11 20:52:04.249 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-11 20:52:04.286 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-11-11 20:52:06.061 [info] [perf] Render performance baseline is 26ms
+2025-11-11 20:52:35.351 [info] Settings Sync: Updated current session dc713b98d334d7c6
+2025-11-11 20:52:35.357 [info] Settings Sync: Account status changed from unavailable to available
+2025-11-11 20:58:17.987 [info] Started local extension host with pid 79474.
+2025-11-11 20:58:18.449 [warning] [ms-toolsai.vscode-jupyter-cell-tags]: View container 'jupyter-variables' does not exist and all views registered to it will be added to 'Explorer'.
+2025-11-11 20:58:19.095 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-11 20:58:19.517 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-11 20:58:20.532 [error] [Extension Host] (node:79474) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-11 20:58:30.440 [error] Error while getting the latest version for the extension aykutsarac.jsoncrack-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.443 [error] Error while getting the latest version for the extension bilalekrem.scenebuilderextension from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.444 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.446 [error] Error while getting the latest version for the extension grapecity.gc-excelviewer from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.447 [error] Error while getting the latest version for the extension mechatroner.rainbow-csv from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.448 [error] Error while getting the latest version for the extension ms-azuretools.vscode-containers from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.449 [error] Error while getting the latest version for the extension ms-dotnettools.vscode-dotnet-runtime from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.450 [error] Error while getting the latest version for the extension ms-python.black-formatter from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.451 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.453 [error] Error while getting the latest version for the extension ms-toolsai.jupyter-keymap from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.454 [error] Error while getting the latest version for the extension ms-toolsai.vscode-jupyter-cell-tags from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.455 [error] Error while getting the latest version for the extension ms-toolsai.vscode-jupyter-slideshow from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.456 [error] Error while getting the latest version for the extension ms-vscode-remote.remote-wsl from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.458 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.459 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.460 [error] Error while getting the latest version for the extension ms-vscode.makefile-tools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.461 [error] Error while getting the latest version for the extension pkief.material-icon-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.462 [error] Error while getting the latest version for the extension redhat.fabric8-analytics from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.463 [error] Error while getting the latest version for the extension reditorsupport.r from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.464 [error] Error while getting the latest version for the extension reditorsupport.r-syntax from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.465 [error] Error while getting the latest version for the extension tomoki1207.pdf from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.466 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.467 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.468 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.469 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.470 [error] Error while getting the latest version for the extension vscjava.vscode-java-test from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-11-11 20:58:30.935 [error] Failed to fetch entitlements Failed to fetch
+2025-11-11 20:58:30.935 [error] Failed to fetch token entitlements Failed to fetch
+2025-11-11 20:58:30.936 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-11-11 20:58:31.479 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-11 20:58:40.442 [error] Error while getting the latest version for the extension aykutsarac.jsoncrack-vscode. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.444 [error] Error while getting the latest version for the extension bilalekrem.scenebuilderextension. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.445 [error] Error while getting the latest version for the extension esbenp.prettier-vscode. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.447 [error] Error while getting the latest version for the extension grapecity.gc-excelviewer. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.448 [error] Error while getting the latest version for the extension mechatroner.rainbow-csv. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.449 [error] Error while getting the latest version for the extension ms-azuretools.vscode-containers. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.450 [error] Error while getting the latest version for the extension ms-dotnettools.vscode-dotnet-runtime. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.452 [error] Error while getting the latest version for the extension ms-python.black-formatter. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.453 [error] Error while getting the latest version for the extension ms-python.vscode-python-envs. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.454 [error] Error while getting the latest version for the extension ms-toolsai.jupyter-keymap. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.455 [error] Error while getting the latest version for the extension ms-toolsai.vscode-jupyter-cell-tags. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.456 [error] Error while getting the latest version for the extension ms-toolsai.vscode-jupyter-slideshow. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.457 [error] Error while getting the latest version for the extension ms-vscode-remote.remote-wsl. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.458 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.460 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.461 [error] Error while getting the latest version for the extension ms-vscode.makefile-tools. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.462 [error] Error while getting the latest version for the extension pkief.material-icon-theme. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.463 [error] Error while getting the latest version for the extension redhat.fabric8-analytics. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.464 [error] Error while getting the latest version for the extension reditorsupport.r. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.465 [error] Error while getting the latest version for the extension reditorsupport.r-syntax. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.466 [error] Error while getting the latest version for the extension tomoki1207.pdf. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.467 [error] Error while getting the latest version for the extension visualstudioexptteam.intellicode-api-usage-examples. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.470 [error] Error while getting the latest version for the extension vscjava.vscode-java-debug. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.470 [error] Error while getting the latest version for the extension vscjava.vscode-java-dependency. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.471 [error] Error while getting the latest version for the extension vscjava.vscode-java-pack. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:40.471 [error] Error while getting the latest version for the extension vscjava.vscode-java-test. Error: Fetch timeout: 10000ms
+2025-11-11 20:58:49.253 [info] [perf] Render performance baseline is 26ms

@@ -1,0 +1,9 @@
+2025-11-11 22:45:22.136 [info] Started local extension host with pid 96080.
+2025-11-11 22:45:22.562 [warning] [ms-toolsai.vscode-jupyter-cell-tags]: View container 'jupyter-variables' does not exist and all views registered to it will be added to 'Explorer'.
+2025-11-11 22:45:23.428 [info] MCP Registry configured: https://api.mcp.github.com/2025-09-15
+2025-11-11 22:45:23.859 [error] [Extension Host] (node:96080) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `exe --trace-warnings ...` to show where the warning was created)
+2025-11-11 22:45:23.950 [info] Settings Sync: Account status changed from uninitialized to available
+2025-11-11 22:45:24.748 [info] [perf] Render performance baseline is 27ms
+2025-11-11 22:45:26.376 [error] chatParticipant must be declared in package.json: claude-code
+2025-11-11 22:45:33.027 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.

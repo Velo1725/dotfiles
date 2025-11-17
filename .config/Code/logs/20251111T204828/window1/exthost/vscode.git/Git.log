@@ -1,0 +1,15 @@
+2025-11-11 20:48:31.593 [info] [main] Log level: Info
+2025-11-11 20:48:31.593 [info] [main] Validating found git in: "git"
+2025-11-11 20:48:31.593 [info] [main] Using git "2.51.2" from "git"
+2025-11-11 20:48:31.594 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-11 20:48:31.594 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-11 20:52:04.270 [info] [main] Log level: Info
+2025-11-11 20:52:04.270 [info] [main] Validating found git in: "git"
+2025-11-11 20:52:04.270 [info] [main] Using git "2.51.2" from "git"
+2025-11-11 20:52:04.270 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-11 20:52:04.270 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-11 20:58:19.874 [info] [main] Log level: Info
+2025-11-11 20:58:19.874 [info] [main] Validating found git in: "git"
+2025-11-11 20:58:19.874 [info] [main] Using git "2.51.2" from "git"
+2025-11-11 20:58:19.874 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-11 20:58:19.874 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)

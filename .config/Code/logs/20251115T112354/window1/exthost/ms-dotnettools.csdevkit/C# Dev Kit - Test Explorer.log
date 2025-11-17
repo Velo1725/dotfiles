@@ -1,0 +1,52 @@
+2025-11-15 11:32:11.639 [info] Created Test Controller
+2025-11-15 11:32:11.639 [info] Log verbosity: Info
+2025-11-15 11:32:22.272 [info] Created Test Controller
+2025-11-15 11:32:22.272 [info] Log verbosity: Info
+2025-11-15 11:32:32.747 [error] unable to create test controller for c# extension Failed to find all versions of .NET Core MSBuild. Call to {0}. There may be more details in stderr.
+2025-11-15 11:32:32.759 [info] Exception occurred while resolving SDK: Path to dotnet executable is not set. 
+The probed variables are: DOTNET_ROOT, DOTNET_HOST_PATH, DOTNET_MSBUILD_SDK_RESOLVER_CLI_DIR and PATH. 
+Make sure, that at least one of the listed variables points to the existing dotnet executable.
+2025-11-15 11:37:48.657 [info] Created Test Controller
+2025-11-15 11:37:48.657 [info] Log verbosity: Info
+2025-11-15 11:37:52.707 [info] Using vstest from dotnet sdk in [/usr/share/dotnet/sdk/9.0.110].
+2025-11-15 11:37:52.708 [info] Initialized Test Explorer Server [11254]
+2025-11-15 11:37:52.759 [info] Test Store Folder: /home/velo/.config/Code/User/workspaceStorage/07ea5fa5a0d0887a4a32bd5ce011d963/ms-dotnettools.csdevkit
+2025-11-15 11:37:52.834 [info] Test data store opened in 0.018 sec.
+2025-11-15 11:37:52.922 [info] Test controller initialized.
+2025-11-15 11:37:53.205 [info] Initialized project system provider.
+2025-11-15 11:37:53.205 [info] Waiting for projects to be detected by Project System...
+2025-11-15 11:37:57.019 [info] 1 projects added, 0 changed, 0 removed.
+2025-11-15 11:37:57.030 [warning] Assembly not found for discovery: /home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/api.tests.dll. A build is required.
+2025-11-15 11:37:57.047 [info] No projects to discover.
+2025-11-15 12:22:49.835 [info] Tests are available, running test discovery: /home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/api.tests.dll
+2025-11-15 12:22:49.837 [info] Scheduling discovery: /home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/api.tests.dll [Last modified: 15/11/2025, 12:22:49]
+2025-11-15 12:22:49.855 [info] No runSettingsPath configured. Falling back to default settings.
+2025-11-15 12:22:49.879 [info] ========== Starting test discovery ==========
+2025-11-15 12:22:50.247 [info] You must install or update .NET to run this application.
+2025-11-15 12:22:50.249 [info] App: /home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/testhost.dll
+2025-11-15 12:22:50.250 [info] Architecture: x64
+2025-11-15 12:22:50.252 [info] Framework: 'Microsoft.NETCore.App', version '8.0.0' (x64)
+2025-11-15 12:22:50.253 [info] .NET location: /usr/share/dotnet/
+2025-11-15 12:22:50.255 [info] The following frameworks were found:
+2025-11-15 12:22:50.256 [info]   9.0.9 at [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+2025-11-15 12:22:50.257 [info] Learn more:
+2025-11-15 12:22:50.259 [info] https://aka.ms/dotnet/app-launch-failed
+2025-11-15 12:22:50.260 [info] To install missing framework, download:
+2025-11-15 12:22:50.263 [info] https://aka.ms/dotnet-core-applaunch?framework=Microsoft.NETCore.App&framework_version=8.0.0&arch=x64&rid=arch-x64&os=cachyos
+2025-11-15 12:22:50.264 [error] Microsoft.VisualStudio.TestPlatform.ObjectModel.TestPlatformException: Testhost process for source(s) '/home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/api.tests.dll' exited with error: You must install or update .NET to run this application.
+App: /home/velo/DTU/Semester-5/RoboRally/api.tests/bin/Debug/net8.0/testhost.dll
+Architecture: x64
+Framework: 'Microsoft.NETCore.App', version '8.0.0' (x64)
+.NET location: /usr/share/dotnet/
+The following frameworks were found:
+  9.0.9 at [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+Learn more:
+https://aka.ms/dotnet/app-launch-failed
+To install missing framework, download:
+https://aka.ms/dotnet-core-applaunch?framework=Microsoft.NETCore.App&framework_version=8.0.0&arch=x64&rid=arch-x64&os=cachyos
+. Please check the diagnostic logs for more information.
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyOperationManager.ThrowOnTestHostExited(IEnumerable`1 sources, Boolean testHostExited) in /build/dotnet-core/src/dotnet/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyOperationManager.cs:line 524
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyOperationManager.SetupChannel(IEnumerable`1 sources, String runSettings) in /build/dotnet-core/src/dotnet/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyOperationManager.cs:line 293
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyDiscoveryManager.InitializeDiscovery(DiscoveryCriteria discoveryCriteria, ITestDiscoveryEventsHandler2 eventHandler, Boolean skipDefaultAdapters) in /build/dotnet-core/src/dotnet/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyDiscoveryManager.cs:line 147
+2025-11-15 12:22:50.307 [info] ========== Test discovery aborted: 0 Tests found in 431 ms ==========
+2025-11-15 12:22:50.315 [info] 0 tests discovered from  in 431.0432 ms
